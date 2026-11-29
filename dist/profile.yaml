@@ -115,15 +115,6 @@ proxy-groups:
   interval: 300
   timeout: 5000
   tolerance: 200
-- name: SRC-shaoyouvip
-  type: url-test
-  use:
-  - shaoyouvip
-  url: https://www.youtube.com/generate_204
-  expected-status: 204
-  interval: 300
-  timeout: 5000
-  tolerance: 200
 - name: SRC-leilaomi
   type: url-test
   use:
@@ -133,13 +124,22 @@ proxy-groups:
   interval: 300
   timeout: 5000
   tolerance: 200
+- name: SRC-wzmfree
+  type: url-test
+  use:
+  - wzmfree
+  url: https://www.youtube.com/generate_204
+  expected-status: 204
+  interval: 300
+  timeout: 5000
+  tolerance: 200
 - name: AUTO
   type: url-test
   proxies:
-  - SRC-zhuhaiuk
   - SRC-leilaomi
-  - SRC-ruk1ng001
   - SRC-ssrsub
+  - SRC-zhuhaiuk
+  - SRC-ruk1ng001
   url: https://www.youtube.com/generate_204
   expected-status: 204
   interval: 120
@@ -149,8 +149,9 @@ proxy-groups:
   type: url-test
   use:
   - SRCFL-leilaomi
-  - SRCFL-ruk1ng001
   - SRCFL-ssrsub
+  - SRCFL-wzmfree
+  - SRCFL-zhuhaiuk
   url: https://www.youtube.com/generate_204
   expected-status: 204
   interval: 300
@@ -159,9 +160,9 @@ proxy-groups:
 - name: 备用
   type: select
   proxies: &id001
-  - SRC-shaoyouvip
   - SRC-passcro
   - SRC-anaer
+  - SRC-wzmfree
   - 不稳定
 - name: 观察
   type: select
@@ -175,8 +176,8 @@ proxy-groups:
   - SRC-zhuhaiuk
   - SRC-ssrsub
   - SRC-ruk1ng001
-  - SRC-shaoyouvip
   - SRC-leilaomi
+  - SRC-wzmfree
   url: https://www.youtube.com/generate_204
   expected-status: 204
   interval: 60
@@ -194,8 +195,8 @@ proxy-groups:
   - SRC-zhuhaiuk
   - SRC-ssrsub
   - SRC-ruk1ng001
-  - SRC-shaoyouvip
   - SRC-leilaomi
+  - SRC-wzmfree
 - name: Claude
   type: select
   use:
@@ -204,8 +205,8 @@ proxy-groups:
   - zhuhaiuk
   - ssrsub
   - ruk1ng001
-  - shaoyouvip
   - leilaomi
+  - wzmfree
   proxies:
   - PROXY
 - name: Gemini
@@ -216,8 +217,8 @@ proxy-groups:
   - zhuhaiuk
   - ssrsub
   - ruk1ng001
-  - shaoyouvip
   - leilaomi
+  - wzmfree
   proxies:
   - PROXY
 rule-providers:
@@ -579,10 +580,10 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  shaoyouvip:
+  leilaomi:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/shaoyouvip.yaml
-    path: ./providers/shaoyouvip.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/leilaomi.yaml
+    path: ./providers/leilaomi.yaml
     interval: 3600
     exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
     health-check:
@@ -591,10 +592,10 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  leilaomi:
+  wzmfree:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/leilaomi.yaml
-    path: ./providers/leilaomi.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/wzmfree.yaml
+    path: ./providers/wzmfree.yaml
     interval: 3600
     exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
     health-check:
@@ -615,10 +616,22 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  SRCFL-ruk1ng001:
+  SRCFL-ssrsub:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/ruk1ng001--flaky.yaml
-    path: ./providers/SRCFL-ruk1ng001.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/ssrsub--flaky.yaml
+    path: ./providers/SRCFL-ssrsub.yaml
+    interval: 3600
+    exclude-filter: 机场推荐:dafei\.de 德国 07|🇨🇳CN_[0-9]
+    health-check:
+      enable: true
+      url: https://www.youtube.com/generate_204
+      interval: 300
+      timeout: 5000
+      expected-status: 204
+  SRCFL-wzmfree:
+    type: http
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/wzmfree--flaky.yaml
+    path: ./providers/SRCFL-wzmfree.yaml
     interval: 3600
     exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
     health-check:
@@ -627,12 +640,12 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  SRCFL-ssrsub:
+  SRCFL-zhuhaiuk:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/ssrsub--flaky.yaml
-    path: ./providers/SRCFL-ssrsub.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/zhuhaiuk--flaky.yaml
+    path: ./providers/SRCFL-zhuhaiuk.yaml
     interval: 3600
-    exclude-filter: 机场推荐:dafei\.de 德国 07|🇨🇳CN_[0-9]
+    exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
     health-check:
       enable: true
       url: https://www.youtube.com/generate_204
