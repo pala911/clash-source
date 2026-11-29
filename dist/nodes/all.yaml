@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 全源合并，共 544 节点（名字带源前缀）
+# clash-source 自动生成 —— 全源合并，共 507 节点（名字带源前缀）
 # 供多源合并场景使用；profile.yaml 默认按源分文件挂载
 proxies:
 - name: anaer_其他-001
@@ -140,12 +140,6 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
-- name: anaer_美国-003 |1.0MB/s|TK-US|GPT⁺-US
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  skip-cert-verify: true
-  tls: true
 - name: anaer_荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   type: http
   server: 84.17.47.150
@@ -272,109 +266,53 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: zhuhaiuk_IN - zhuhai.uk
+- name: zhuhaiuk_FR - zhuhai.uk
   type: http
-  server: 139.59.87.113
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: 8b3b5771.acsnet.co
-- name: zhuhaiuk_IT - zhuhai.uk
-  type: http
-  server: 185.183.105.130
-  port: 443
-  tls: true
-  sni: 185.183.105.130
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_PH - zhuhai.uk
-  type: socks5
-  server: 103.18.230.167
-  port: 42000
-  username: upnti4lz
-  password: 1ivrel5u
-- name: zhuhaiuk_US - zhuhai.uk 02
-  type: socks5
-  server: 23.230.200.250
-  port: 62000
-  username: kingstar123
-  password: kingstar123++
-- name: zhuhaiuk_US - zhuhai.uk 03
-  type: http
-  server: 137.175.22.56
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 04
-  type: http
-  server: 162.243.146.243
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
-- name: zhuhaiuk_LT - zhuhai.uk
-  type: http
-  server: 89.124.11.9
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_CA - zhuhai.uk
-  type: anytls
-  server: im.lovehk.xyz
-  port: 443
-  password: b93df55e-1b7e-440d-a5cc-681a7d3ece5b
-  udp: true
-  sni: im.lovehk.xyz
-- name: zhuhaiuk_US - zhuhai.uk 05
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 06
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 07
-  type: hysteria2
-  server: fanvpn.634570.xyz
-  port: 34567
-  password: fanvpn.net
-  sni: fanvpn.634570.xyz
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 08
-  type: http
-  server: 38.28.193.188
-  port: 443
+  server: 87.98.174.157
+  port: 6103
   username: 'null'
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: zhuhaiuk_FR - zhuhai.uk
+- name: zhuhaiuk_US - zhuhai.uk
   type: http
-  server: 82.64.255.151
+  server: 137.175.22.45
   port: 443
   tls: true
   skip-cert-verify: true
-- name: zhuhaiuk_HK - zhuhai.uk
+- name: zhuhaiuk_US - zhuhai.uk 02
   type: http
-  server: fan.240104.xyz
-  port: 443
+  server: 138.199.35.198
+  port: 9002
   tls: true
-  sni: fan.240104.xyz
-- name: zhuhaiuk_US - zhuhai.uk 09
-  type: http
-  server: 71.43.26.234
+  skip-cert-verify: true
+- name: zhuhaiuk_IT - zhuhai.uk
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: zhuhaiuk_JP - zhuhai.uk
+  type: vless
+  server: 172.237.27.143
   port: 443
+  uuid: f17019c8-b994-4913-b6f6-a443786349c9
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  reality-opts:
+    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
+    short-id: 27bb3638
+- name: zhuhaiuk_US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.220
+  port: 9002
   tls: true
   skip-cert-verify: true
 - name: zhuhaiuk_FR - zhuhai.uk 02
@@ -384,33 +322,107 @@ proxies:
   tls: true
   sni: 87.98.174.157
   skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 10
+- name: zhuhaiuk_TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.113
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: zhuhaiuk_LT - zhuhai.uk
   type: http
-  server: 137.175.22.84
+  server: 89.124.11.9
   port: 443
   tls: true
   skip-cert-verify: true
-- name: zhuhaiuk_IN - zhuhai.uk 02
+- name: zhuhaiuk_ID - zhuhai.uk
+  type: http
+  server: 103.86.117.202
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 103.86.117.202
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 04
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  servername: v1n6.11676767.xyz
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /documents/document/ad
+    headers:
+      Host: v1n6.11676767.xyz
+- name: zhuhaiuk_US - zhuhai.uk 05
+  type: http
+  server: 38.28.185.222
+  port: 443
+  tls: true
+  sni: 38.28.185.222
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 07
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: zhuhaiuk_HK - zhuhai.uk
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_IT - zhuhai.uk 02
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: zhuhaiuk_US - zhuhai.uk 08
+  type: http
+  server: 23.133.176.14
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_JP - zhuhai.uk 02
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: zhuhaiuk_JP - zhuhai.uk 03
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+- name: zhuhaiuk_IN - zhuhai.uk
   type: vless
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
   port: 443
   uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
   tls: true
   servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  skip-cert-verify: true
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /0175469f14317d82
-- name: zhuhaiuk_US - zhuhai.uk 11
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_JP - zhuhai.uk
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+- name: zhuhaiuk_SG - zhuhai.uk
   type: vless
-  server: 172.104.86.181
+  server: 172.104.48.162
   port: 443
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
   tls: true
   servername: itunes.apple.com
   client-fingerprint: chrome
@@ -420,8 +432,16 @@ proxies:
     headers:
       Host: itunes.apple.com
   reality-opts:
-    public-key: ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk
-    short-id: c8559ca1
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: 9360f0d0
+- name: zhuhaiuk_NL - zhuhai.uk
+  type: http
+  server: 103.97.88.154
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: zhuhaiuk_KR - zhuhai.uk
   type: http
   server: 152.69.230.221
@@ -429,44 +449,10 @@ proxies:
   tls: true
   skip-cert-verify: true
 - name: zhuhaiuk_KR - zhuhai.uk 02
-  type: hysteria2
-  server: 54.116.63.226
-  port: 443
-  password: mofa2026vpn
-  sni: b.meng.mom
-- name: zhuhaiuk_SG - zhuhai.uk
   type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: zhuhaiuk_SG - zhuhai.uk 02
-  type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_RU - zhuhai.uk 03
-  type: vless
-  server: 201.51.12.98
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
+  server: 59.11.209.162
+  port: 1080
 - name: zhuhaiuk_RU - zhuhai.uk 01
-  type: vless
-  server: 201.24.116.192
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-- name: zhuhaiuk_RU - zhuhai.uk 04
   type: vless
   server: vps3.nemnogogo.com
   port: 443
@@ -475,17 +461,21 @@ proxies:
   network: grpc
   tls: true
   servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-- name: zhuhaiuk_RU - zhuhai.uk 02
+  skip-cert-verify: true
+- name: zhuhaiuk_NL - zhuhai.uk 01
   type: vless
-  server: leviko-ru0640.shopingggg.ir
+  server: 153.56.231.73
   port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   network: grpc
   tls: true
-  servername: vps3.nemnogogo.com
+  servername: 717252g.nl8.h1clayd.click
   client-fingerprint: firefox
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
 - name: ssrsub_🇮🇩 机场推荐:dafei.de 印尼 01
   type: http
   server: sr2-id.freeconnect.link
@@ -714,13 +704,6 @@ proxies:
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   sni: de1-balance.rezproffx.ru
   udp: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 23
-  type: ss
-  server: 18.193.102.118
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 24
   type: vless
   server: free.fugui.lol
@@ -773,6 +756,13 @@ proxies:
   password: ''
   skip-cert-verify: true
   username: ''
+  udp: true
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 29
+  type: ss
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 01
   type: http
@@ -861,30 +851,13 @@ proxies:
   tls: true
   udp: true
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 11
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  alterId: '0'
-  cipher: auto
-  network: ws
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  xudp: true
-  servername: guanwang.awsno.com
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 12
   type: http
   server: 121.127.34.82
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 13
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 12
   type: http
   server: 23.133.176.14
   port: 443
@@ -893,7 +866,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 14
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 13
   type: http
   server: 172.64.69.89
   port: 443
@@ -902,21 +875,21 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 15
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 14
   type: http
   server: 198.44.135.27
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 16
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 15
   type: http
   server: 24.225.10.211
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 17
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 16
   type: http
   server: dl1-us.freeconnect.link
   port: 9251
@@ -925,14 +898,14 @@ proxies:
   tls: true
   username: freeuser1
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 18
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 17
   type: http
   server: 96.5.129.85
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 19
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 18
   type: http
   server: 38.28.193.1
   port: 443
@@ -940,28 +913,28 @@ proxies:
   sni: 38.28.193.1
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 20
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 19
   type: http
   server: 98.101.229.212
   port: 8090
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 21
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 20
   type: http
   server: 12.202.180.118
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 22
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 21
   type: http
   server: 193.239.236.134
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 23
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 22
   type: vmess
   server: www.shopify.com
   port: 443
@@ -976,28 +949,28 @@ proxies:
     path: /hls/cctv5phd.m3u8
   udp: true
   servername: guanwang.awsno.com
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 24
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 23
   type: http
   server: 149.22.88.65
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 25
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 24
   type: http
   server: 162.244.227.36
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 26
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 25
   type: vmess
-  server: 104.18.42.163
+  server: 172.64.145.93
   port: 443
   alterId: 0
   cipher: auto
-  client-fingerprint: chrome
   network: ws
+  skip-cert-verify: true
   tls: true
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   ws-opts:
@@ -1006,7 +979,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
   udp: true
   servername: guanwang.awsno.com
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 27
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 26
   type: http
   server: 38.95.111.226
   port: 9443
@@ -1015,14 +988,14 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 28
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 27
   type: http
   server: 38.28.193.188
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 29
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 28
   type: vmess
   server: 188.114.99.137
   port: 443
@@ -1038,7 +1011,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
   udp: true
   servername: guanwang.awsno.com
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 30
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 29
   type: http
   server: 149.34.248.65
   port: 443
@@ -1046,21 +1019,21 @@ proxies:
   sni: 149.34.248.65
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 31
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 30
   type: http
   server: fan.226278.xyz
   port: 443
   sni: fan.226278.xyz
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 32
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 31
   type: http
   server: 149.88.21.129
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 33
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 32
   type: http
   server: usgp1-cdn-route.couldflare-cdn.com
   port: 443
@@ -1069,7 +1042,7 @@ proxies:
   tls: true
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 34
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 33
   type: http
   server: 198.44.135.19
   port: 9443
@@ -1077,49 +1050,49 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 35
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 34
   type: http
   server: 38.28.185.224
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 36
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 35
   type: http
   server: 162.217.114.50
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 37
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 36
   type: http
   server: 38.28.185.222
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 38
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 37
   type: http
   server: 68.235.56.59
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 39
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 38
   type: http
   server: 149.88.21.140
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 40
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 39
   type: http
   server: 167.88.60.242
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 41
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 40
   type: socks5
   server: 69.55.49.177
   port: 38182
@@ -1127,77 +1100,77 @@ proxies:
   skip-cert-verify: true
   username: ''
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 42
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 41
   type: socks5
   server: 66.253.2.69
   port: 62000
   password: l1tlrdx52v
   username: u_rb1dba2
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 43
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 42
   type: http
   server: 38.28.185.152
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 44
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 43
   type: http
   server: 38.28.185.205
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 45
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 44
   type: http
   server: 38.28.185.207
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 46
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 45
   type: http
   server: 38.28.185.163
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 47
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 46
   type: http
   server: 38.28.185.143
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 48
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 47
   type: socks5
   server: 23.230.200.250
   port: 62000
   password: kingstar123++
   username: kingstar123
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 49
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 48
   type: http
   server: 38.28.193.39
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 50
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 49
   type: http
   server: 38.28.185.166
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 51
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 50
   type: http
   server: 137.175.77.35
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 52
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 51
   type: http
   server: 138.199.35.218
   port: 9002
@@ -1205,14 +1178,14 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 53
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 52
   type: http
   server: 152.233.50.145
   port: 9443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 54
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 53
   type: http
   server: 138.199.35.216
   port: 9002
@@ -1221,7 +1194,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 55
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 54
   type: http
   server: 138.199.35.206
   port: 9002
@@ -1229,7 +1202,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 56
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 55
   type: http
   server: 138.199.35.211
   port: 9002
@@ -1237,7 +1210,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 57
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 56
   type: http
   server: 138.199.35.204
   port: 9002
@@ -1245,28 +1218,28 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 58
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 57
   type: socks5
   server: 216.132.114.27
   port: 62000
   password: 75bPoRcB
   udp: true
   username: JzufiJ62
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 59
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 58
   type: http
   server: 38.28.185.247
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 60
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 59
   type: http
   server: 66.153.187.90
   port: 8090
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 61
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 60
   type: http
   server: 162.191.87.112
   port: 8443
@@ -1274,7 +1247,7 @@ proxies:
   sni: 162.191.87.112
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 62
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 61
   type: http
   server: 107.151.238.27
   port: 443
@@ -1283,7 +1256,7 @@ proxies:
   tls: true
   udp: true
   username: testuser1
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 63
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 62
   type: http
   server: 23.169.224.34
   port: 9443
@@ -1292,7 +1265,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 65
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 64
   type: http
   server: 138.199.35.200
   port: 9002
@@ -1300,14 +1273,14 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 66
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 65
   type: http
   server: 24.142.229.178
   port: 8090
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 67
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 66
   type: http
   server: 138.199.35.219
   port: 9002
@@ -1317,7 +1290,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 70
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 69
   type: http
   server: 138.199.35.220
   port: 9002
@@ -1326,7 +1299,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 71
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 70
   type: http
   server: 138.199.35.201
   port: 9002
@@ -1335,7 +1308,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 72
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 71
   type: http
   server: 138.199.35.196
   port: 9002
@@ -1344,7 +1317,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 73
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 72
   type: vless
   server: 162.35.101.177
   port: 443
@@ -1357,7 +1330,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   servername: 0592efg.us8.h1clayd.click
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 74
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 73
   type: vless
   server: 153.56.230.6
   port: 443
@@ -1370,7 +1343,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   servername: 0592efg.us8.h1clayd.click
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 75
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 74
   type: http
   server: 138.199.35.199
   port: 9002
@@ -1378,7 +1351,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 76
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 75
   type: http
   server: 138.199.35.202
   port: 9002
@@ -1387,7 +1360,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 77
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 76
   type: http
   server: 138.199.35.215
   port: 9002
@@ -1395,7 +1368,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 78
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 77
   type: anytls
   server: sdf65h46wr.df6h451rh.xin
   port: 443
@@ -1403,7 +1376,7 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: sdf65h46wr.df6h451rh.xin
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 79
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 78
   type: http
   server: 138.199.35.214
   port: 9002
@@ -1412,7 +1385,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 81
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 80
   type: vless
   server: 196.196.149.34
   port: 443
@@ -1426,7 +1399,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   xudp: true
   servername: 35295cx.us8.h1clayd.click
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 82
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 81
   type: socks5
   server: 23.230.200.176
   port: 62000
@@ -1434,7 +1407,7 @@ proxies:
   skip-cert-verify: true
   username: u1f0cijj
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 83
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 82
   type: socks5
   server: 209.50.255.91
   port: 1080
@@ -1442,7 +1415,7 @@ proxies:
   skip-cert-verify: true
   username: ''
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 84
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 83
   type: http
   server: 138.199.35.209
   port: 9002
@@ -1451,7 +1424,7 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 85
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 84
   type: http
   server: 138.199.35.198
   port: 9002
@@ -1461,7 +1434,7 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 86
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 85
   type: http
   server: 138.199.35.197
   port: 9002
@@ -1470,7 +1443,7 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 87
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 86
   type: http
   server: 138.199.35.207
   port: 9002
@@ -1479,7 +1452,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 88
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 87
   type: http
   server: 138.199.35.195
   port: 9002
@@ -1487,14 +1460,14 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 89
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 88
   type: http
   server: 198.44.138.27
   port: 9443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 90
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 89
   type: vless
   server: s.260920-3.kdns.fr
   port: 443
@@ -1506,7 +1479,7 @@ proxies:
   udp: true
   uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
   servername: s.260920-3.kdns.fr
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 91
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 90
   type: vless
   server: bbbbb.1111-08.ccwu.cc
   port: 443
@@ -1518,7 +1491,7 @@ proxies:
   udp: true
   uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
   servername: bbbbb.1111-08.ccwu.cc
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 92
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 91
   type: vless
   server: dd.260920-1.kdns.fr
   port: 443
@@ -1530,7 +1503,7 @@ proxies:
   udp: true
   uuid: da988d4c-540f-4719-896e-a878812bad69
   servername: dd.260920-1.kdns.fr
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 93
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 92
   type: vless
   server: qqq.99944444.xyz
   port: 443
@@ -1542,7 +1515,7 @@ proxies:
   udp: true
   uuid: d2f2639b-ff62-4553-abce-d75e231b300c
   servername: qqq.99944444.xyz
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 94
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 93
   type: socks5
   server: 104.168.249.36
   port: 1080
@@ -1550,7 +1523,7 @@ proxies:
   skip-cert-verify: true
   username: test123
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 95
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 94
   type: vless
   server: 109.172.87.68
   port: 443
@@ -1562,7 +1535,7 @@ proxies:
   udp: true
   uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
   servername: rusamicro67.richhoodfoc.com
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 96
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 95
   type: anytls
   server: signal.lovehk.xyz
   port: 443
@@ -1570,7 +1543,7 @@ proxies:
   skip-cert-verify: true
   sni: signal.lovehk.xyz
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 97
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 96
   type: http
   server: 138.199.35.212
   port: 9002
@@ -1579,14 +1552,14 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 99
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 98
   type: http
   server: 138.199.35.213
   port: 9002
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 100
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 99
   type: http
   server: 104.244.210.50
   port: 9443
@@ -1595,14 +1568,14 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 101
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 100
   type: http
   server: 12.202.180.10
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 102
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 101
   type: http
   server: 138.199.35.208
   port: 9002
@@ -1610,7 +1583,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 103
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 102
   type: http
   server: 138.199.35.203
   port: 9002
@@ -1619,7 +1592,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 104
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 103
   type: http
   server: 138.199.35.205
   port: 9002
@@ -1628,7 +1601,7 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 106
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 105
   type: vless
   server: 188.114.98.0
   port: 443
@@ -2239,20 +2212,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 03
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 04
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 05
   type: ss
   server: 202.50.253.36
@@ -2267,16 +2226,16 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 08
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 10
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 10
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 13
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2697,6 +2656,13 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
+  udp: true
+- name: ssrsub_🇭🇰 机场推荐:dafei.de 香港 03
+  type: ss
+  server: 143.20.71.68
+  port: 28014
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   udp: true
 - name: ssrsub_🇭🇰 机场推荐:dafei.de 香港 04
   type: vless
@@ -3830,6 +3796,12 @@ proxies:
   tls: true
   udp: true
   username: ''
+- name: ruk1ng001_D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_185196af
+  type: http
+  server: 154.26.139.24
+  port: 443
+  skip-cert-verify: true
+  tls: true
 - name: ruk1ng001_A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_8a208f4c
   type: vless
   server: 196.196.148.85
@@ -3889,198 +3861,120 @@ proxies:
   skip-cert-verify: true
   sni: xship.top
   udp: true
-- name: leilaomi_[256.2ms +/-0ms] http-172.64.69.89
+- name: leilaomi_[197.7ms +/-2ms] http-138.199.35.200
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[325.4ms +/-1ms] http-38.95.111.226
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[187.4ms +/-6ms] http-172.64.69.89
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
-- name: leilaomi_🇺🇸 [288.9ms +/-0ms] vless-1835128666
-  type: vless
-  server: 45.63.53.81
-  port: 443
-  uuid: c512dcbd-1847-40a2-9c99-989c8bfe4717
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 6nTROV2ELz-3vNUl0A00hp378QngpYABrPgjCpUknD0
-    short-id: f436f707
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[375.2ms +/-6ms] http-usgp1-cdn-route.couldfl(…)
+- name: leilaomi_[202.4ms +/-5ms] http-138.199.35.219
   type: http
-  server: usgp1-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: leilaomi_🇮🇹 [556.8ms +/-3ms] shadowsocks-1875023009
+- name: leilaomi_[370.2ms +/-1ms] http-23.133.176.14
+  type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[541.5ms +/-1ms] http-149.88.21.129
+  type: http
+  server: 149.88.21.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇮🇹 [608.2ms +/-4ms] shadowsocks-1875023009
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: leilaomi_[337.7ms +/-0ms] 4FreeIran-484be4c6dd
-  type: vless
-  server: 172.235.32.253
-  port: 443
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_🇮🇹 [542.8ms +/-5ms] shadowsocks-1875022929
+- name: leilaomi_🇮🇹 [609.8ms +/-0ms] shadowsocks-1875022929
   type: ss
   server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: leilaomi_🇮🇹 [544.8ms +/-1ms] shadowsocks-1875023019
+- name: leilaomi_🇮🇹 [599.4ms +/-1ms] shadowsocks-1875023019
   type: ss
   server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: leilaomi_[364.0ms +/-0ms] 4Kian-01db735cba
-  type: vless
-  server: 172.233.139.98
-  port: 443
-  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
-    short-id: 4d3f31a1
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[350.5ms +/-1ms] 4Nika-56f5e99d69
-  type: vless
-  server: 172.236.239.126
-  port: 443
-  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
-    short-id: 357a37e1
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: leilaomi_[396.1ms +/-2ms] 4Sarina-7fed7cf63d
-  type: vless
-  server: 172.235.49.52
-  port: 443
-  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
-    short-id: 270d474c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[586.6ms +/-2ms] http-149.36.50.1
-  type: http
-  server: 149.36.50.1
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[605.7ms +/-1ms] http-212.102.63.31
-  type: http
-  server: 212.102.63.31
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[601.1ms +/-1ms] http-34.249.214.108
-  type: http
-  server: 34.249.214.108
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[573.7ms +/-4ms] http-84.17.47.149
-  type: http
-  server: 84.17.47.149
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[577.3ms +/-1ms] http-84.17.47.124
-  type: http
-  server: 84.17.47.124
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[610.1ms +/-1ms] http-18.200.158.139
+- name: leilaomi_[633.1ms +/-0ms] http-18.200.158.139
   type: http
   server: 18.200.158.139
   port: 443
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[573.4ms +/-5ms] http-84.17.47.123
+- name: leilaomi_[647.9ms +/-2ms] http-34.249.214.108
+  type: http
+  server: 34.249.214.108
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[693.5ms +/-1ms] http-149.36.50.1
+  type: http
+  server: 149.36.50.1
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[694.0ms +/-1ms] http-84.17.47.123
   type: http
   server: 84.17.47.123
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[582.1ms +/-10ms] http-84.17.47.125
+- name: leilaomi_[689.0ms +/-10ms] http-158.173.154.5
   type: http
-  server: 84.17.47.125
+  server: 158.173.154.5
   port: 9002
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[614.2ms +/-2ms] http-149.36.51.129
+- name: leilaomi_[690.2ms +/-11ms] http-158.173.154.1
   type: http
-  server: 149.36.51.129
-  port: 443
+  server: 158.173.154.1
+  port: 9002
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[586.4ms +/-1ms] http-158.173.154.4
+- name: leilaomi_[702.6ms +/-7ms] http-84.17.47.124
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[704.1ms +/-8ms] http-87.98.174.157
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[701.0ms +/-6ms] http-158.173.154.4
   type: http
   server: 158.173.154.4
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[587.6ms +/-14ms] http-84.17.47.147
+- name: leilaomi_[719.7ms +/-8ms] http-84.17.47.147
   type: http
   server: 84.17.47.147
   port: 9002
@@ -4088,154 +3982,110 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[604.1ms +/-0ms] http-158.173.154.5
+- name: leilaomi_[717.7ms +/-7ms] http-84.17.47.149
   type: http
-  server: 158.173.154.5
+  server: 84.17.47.149
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[614.3ms +/-2ms] http-84.17.47.148
+- name: leilaomi_[703.3ms +/-14ms] http-84.17.47.148
   type: http
   server: 84.17.47.148
   port: 9002
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[604.0ms +/-6ms] http-158.173.154.1
+- name: leilaomi_[763.9ms +/-0ms] http-212.102.63.31
   type: http
-  server: 158.173.154.1
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[724.0ms +/-1ms] http-146.70.123.98
-  type: http
-  server: 146.70.123.98
+  server: 212.102.63.31
   port: 443
   tls: true
   skip-cert-verify: true
-- name: leilaomi_🇺🇸 [510.9ms +/-2ms] 🇺🇸
+- name: leilaomi_🇺🇸 [589.6ms +/-2ms] 🇺🇸
   type: hysteria2
   server: 135.126.21.107
   port: 443
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   sni: de2-balance.rezproffx.ru
   skip-cert-verify: true
-- name: leilaomi_[793.2ms +/-2ms] http-152.233.16.174
+- name: leilaomi_[773.3ms +/-7ms] http-84.17.47.125
+  type: http
+  server: 84.17.47.125
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇮🇹 [605.7ms +/-0ms] shadowsocks-1875022946
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: leilaomi_🇮🇹 [619.3ms +/-3ms] shadowsocks-1875023048
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: leilaomi_[851.7ms +/-5ms] http-146.70.123.98
+  type: http
+  server: 146.70.123.98
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[882.8ms +/-5ms] http-149.36.51.129
+  type: http
+  server: 149.36.51.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[858.2ms +/-7ms] http-193.176.84.31
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[919.2ms +/-13ms] http-152.233.16.174
   type: http
   server: 152.233.16.174
   port: 9443
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[493.6ms +/-0ms] 4Nika-2461405981
-  type: vless
-  server: 172.237.14.205
-  port: 443
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[818.7ms +/-4ms] http-87.98.174.157
+- name: leilaomi_[935.1ms +/-3ms] http-193.176.84.36
   type: http
-  server: 87.98.174.157
-  port: 6103
+  server: 193.176.84.36
+  port: 9002
   tls: true
   skip-cert-verify: true
-- name: leilaomi_🇮🇹 [561.8ms +/-2ms] ᴛᴇʟᴇɢʀᴀᴍ
+- name: leilaomi_[915.6ms +/-8ms] http-193.176.84.24
+  type: http
+  server: 193.176.84.24
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[995.5ms +/-1ms] http-149.34.248.65
+  type: http
+  server: 149.34.248.65
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇮🇹 [607.4ms +/-0ms] vpnbaz
   type: ss
-  server: 202.50.253.81
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: leilaomi_🇮🇹 [543.7ms +/-1ms] ⚜️𝗝𝗼𝗶𝗻
+- name: leilaomi_🇮🇹 [611.1ms +/-2ms] ⚜️𝗝𝗼𝗶𝗻
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: leilaomi_[892.0ms +/-35ms] http-193.176.84.24
-  type: http
-  server: 193.176.84.24
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[681.1ms +/-1ms] 4Jadi-ea9c300f1e
-  type: vless
-  server: 139.180.221.53
-  port: 443
-  uuid: 2b30d0df-6ebe-4aed-9bad-b7c554e35e1d
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: plfXwkb-ewI6iibJBTRmPnf8eqPId1BfdArMIm3_mB4
-    short-id: 2f6f6f87
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[757.5ms +/-9ms] ᴛᴇʟᴇɢʀᴀᴍ
-  type: vless
-  server: 135.126.12.14
-  port: 8443
-  uuid: 9f97497b-d882-4187-b33f-16d2b3e3789c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: it.nvidia.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0
-    short-id: aace430d
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-- name: leilaomi_[806.5ms +/-0ms] 🇳🇱
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- name: leilaomi_[768.2ms +/-5ms] 4Jadi-3b36d47d8c
-  type: vless
-  server: 217.60.14.70
-  port: 6789
-  uuid: 4748fc40-2026-4d6a-a64d-5dba4f7f6ef8
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: orvexe.app
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-- name: leilaomi_🇻🇳 [828.9ms +/-3ms] 🇻🇳
+- name: leilaomi_🇻🇳 [682.6ms +/-3ms] 🇻🇳
   type: vless
   server: 221.133.21.135
   port: 8444
@@ -4250,38 +4100,44 @@ proxies:
     path: /tk
     headers:
       Host: 221.133.21.135
-- name: leilaomi_[854.0ms +/-1ms] 🇩🇪233156
-  type: vless
-  server: 89.167.80.209
-  port: 443
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  udp: true
-  tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: true
-- name: leilaomi_🇺🇸 [904.5ms +/-39ms] 4Sarina-593ca8eaaa
-  type: vless
-  server: 162.35.101.177
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  skip-cert-verify: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: grpc
-- name: leilaomi_[884.1ms +/-9ms] 4Mohsen-54ee754315
+- name: leilaomi_🇩🇪 [763.5ms +/-35ms] ᴛᴇʟᴇɢʀᴀᴍ
   type: ss
-  server: 47.254.171.1
+  server: 18.193.102.118
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: leilaomi_[1451.2ms +/-1ms] 🇫🇷
+- name: leilaomi_[1068.2ms +/-163ms] vless-1856200577
+  type: vless
+  server: 172.67.217.240
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: leilaomi_[1082.8ms +/-64ms] 🇷🇺233342
+  type: vless
+  server: 168.113.141.142
+  port: 443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: frames.larchstatic.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: leilaomi_[1460.4ms +/-2ms] 🇫🇷
   type: vless
   server: 108.158.198.2
   port: 443
@@ -4296,264 +4152,40 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: leilaomi_🇭🇰 [587.5ms +/-587ms] 🇭🇰
-  type: ss
-  server: 143.20.71.68
-  port: 28014
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  udp: true
-- name: leilaomi_[1061.5ms +/-3ms] 4Sarina-4bbc6dc2be
+- name: leilaomi_[1054.3ms +/-729ms] vless-1827152152
   type: vless
-  server: 172.64.150.43
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: true
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
-- name: leilaomi_[1618.6ms +/-1ms] 4Mohsen-8a8fcb2b99
+      Host: jp3.yohototo.top
+- name: leilaomi_[1498.9ms +/-105ms] Channel
   type: vless
-  server: 104.26.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 104.27.97.42
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
   udp: true
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /
     headers:
-      Host: eu02.123450908.xyz
-- name: leilaomi_[1625.8ms +/-8ms] 4Jadi-d1a32a8177
-  type: vless
-  server: 104.18.0.181
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: leilaomi_[1433.2ms +/-45ms] 4Jadi-4417f257ed
-  type: vless
-  server: 104.21.63.142
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: leilaomi_[1195.6ms +/-23ms] 🇺🇸 美国 | USA 2
+      Host: free.sahanwickramasinghe.com
+- name: leilaomi_[748.4ms +/-394ms] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
   type: anytls
-  server: signal.lovehk.xyz
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
-  password: e747a3a6-1759-4211-a759-75e0ef2ea52b
-  sni: signal.lovehk.xyz
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
-  type: http
-  server: 193.176.84.23
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_beaebbc0
-  type: http
-  server: 193.176.84.19
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  username: 'null'
-- name: wzmfree_U⚪🇳🇱ukn[🤖💬🔮🧩]_dokng.com_1b492461
-  type: http
-  server: nl205.freeconnect.link
-  port: 9251
-  password: freeuser1
-  sni: nl205.freeconnect.link
-  tls: true
-  username: freeuser1
-- name: wzmfree_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_47dbdd00
-  type: http
-  server: 84.17.47.147
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  sni: 84.17.47.147
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
-  type: http
-  server: 193.176.84.27
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇺🇸hos[📺🎭🎵🎞️]_dokng.com_7e2a1103
-  type: http
-  server: 38.95.111.226
-  port: 9443
-  skip-cert-verify: true
-  tls: true
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_9d3ee5ab
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  tls: true
-- name: wzmfree_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a6052a43
-  type: socks5
-  server: 66.253.2.69
-  port: 62000
-  password: l1tlrdx52v
-  username: u_rb1dba2
-- name: wzmfree_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486
-  type: http
-  server: fan.365747.xyz
-  port: 443
-  password: 'null'
-  sni: fan.365747.xyz
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947
-  type: http
-  server: 193.176.84.36
-  port: 9002
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-- name: wzmfree_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6
-  type: http
-  server: 193.176.84.35
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  sni: 193.176.84.35
-  tls: true
-  username: 'null'
-- name: wzmfree_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8ed40d75
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: wzmfree_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_c23341c5
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  skip-cert-verify: false
-  tls: false
-  udp: true
-- name: wzmfree_D🔴🇮🇹hos[🤖💬🔮📺]_dokng.com_d027a441
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: wzmfree_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_92c172b4
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: wzmfree_A🟢🇹🇭res[💬🐙🔍]_dokng.com_441fecdf
-  type: socks5
-  server: 151.246.108.69
-  port: 42000
-  password: fAgE2jqK
-  username: h87527jJ
-- name: wzmfree_C🟠🇺🇸hos[🤖💬🎮✈️]_dokng.com_c8aee3e4
-  type: hysteria2
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.2fa.cat
-  skip-cert-verify: true
-  sni: xship.top
-- name: wzmfree_C🟠🇳🇱hos[🤖💬🔮🎵]_dokng.com_5d45780e
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-  servername: 8a2e72t.nl20.h1clayd.shop
-  tls: true
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- name: wzmfree_A🟢🇹🇭res_dokng.com_bf81894b
-  type: socks5
-  server: 151.246.109.158
-  port: 42000
-  password: 1pB7HV6u
-  username: AJ3d9gJw
-- name: wzmfree_A🟢🇸🇬res_dokng.com_903162eb
-  type: http
-  server: 149.88.99.209
-  port: 9443
-  password: ''
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
-- name: wzmfree_U⚪🏳️ukn_dokng.com_568f056a
-  type: http
-  server: 149.34.248.65
-  port: 443
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-- name: wzmfree_C🟠🇺🇸hos[💬🎵🎮🐙]_dokng.com_08d7e43e
-  type: hysteria2
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.best
-  skip-cert-verify: true
-  sni: xship.top
-  udp: true
-- name: wzmfree_A🟢🇳🇱res[🤖💬🔮📺]_dokng.com_e0876948
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  client-fingerprint: firefox
-  network: tcp
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: wzmfree_A🟢🇹🇭res_dokng.com_021435aa
-  type: socks5
-  server: 87.84.49.245
-  port: 62000
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  username: ks878449260d
-- name: wzmfree_A🟢🇻🇳res_dokng.com_8b68a714
-  type: socks5
-  server: 103.184.113.236
-  port: 62000
-  password: jHsK2gqs
-  username: qT46DZLv
-- name: wzmfree_D🔴🇸🇬hos_dokng.com_731ac5ff
-  type: socks5
-  server: 47.236.168.243
-  port: 1080
-  password: '8888'
-  username: '8888'
