@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:31:48Z",
+  "generated_at": "2026-11-30T08:23:20Z",
   "owner": "pala911",
   "repo": "clash-source",
   "pages_base": "https://pala911.github.io/clash-source",
@@ -8,8 +8,8 @@
     "auto": [
       "leilaomi",
       "ssrsub",
-      "zhuhaiuk",
-      "ruk1ng001"
+      "ruk1ng001",
+      "zhuhaiuk"
     ],
     "备用": [
       "passcro",
@@ -17,34 +17,34 @@
     ],
     "观察": [],
     "不稳定": [
-      "SRCFL-leilaomi",
+      "SRCFL-ruk1ng001",
       "SRCFL-ssrsub"
     ],
     "degraded": "",
     "detail": {
       "anaer": {
-        "rate": 37.02428571428572,
-        "why": "本机 37.0%（达标，但 AUTO 只取前 4）"
+        "rate": 50.011428571428574,
+        "why": "本机 50.0%（达标，但 AUTO 只取前 4）"
       },
       "passcro": {
-        "rate": 44.49,
-        "why": "本机 44.5%（达标，但 AUTO 只取前 4）"
+        "rate": 53.674285714285716,
+        "why": "本机 53.7%（达标，但 AUTO 只取前 4）"
       },
       "zhuhaiuk": {
-        "rate": 60.89428571428572,
-        "why": "本机 60.9%"
+        "rate": 60.651428571428575,
+        "why": "本机 60.7%"
       },
       "ssrsub": {
-        "rate": 60.949999999999996,
-        "why": "本机 60.9%"
+        "rate": 61.915714285714294,
+        "why": "本机 61.9%"
       },
       "ruk1ng001": {
-        "rate": 59.33142857142856,
-        "why": "本机 59.3%"
+        "rate": 61.51,
+        "why": "本机 61.5%"
       },
       "leilaomi": {
-        "rate": 62.97000000000001,
-        "why": "本机 63.0%"
+        "rate": 65.74857142857144,
+        "why": "本机 65.7%"
       }
     }
   },
@@ -52,41 +52,41 @@
     {
       "name": "anaer",
       "raw": 33,
-      "kept": 22,
+      "kept": 25,
       "bytes": 6040,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
-      "dup_removed": 7,
+      "dup_removed": 4,
       "error": null
     },
     {
       "name": "passcro",
       "raw": 32,
-      "kept": 14,
+      "kept": 13,
       "bytes": 28051,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
-      "dup_removed": 14,
+      "dup_removed": 15,
       "error": null
     },
     {
       "name": "zhuhaiuk",
-      "raw": 26,
-      "kept": 25,
-      "bytes": 5475,
+      "raw": 29,
+      "kept": 29,
+      "bytes": 5526,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
-      "dup_removed": 1,
+      "dup_removed": 0,
       "error": null
     },
     {
       "name": "ssrsub",
-      "raw": 387,
-      "kept": 367,
-      "bytes": 101573,
+      "raw": 412,
+      "kept": 393,
+      "bytes": 110158,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
@@ -95,20 +95,20 @@
     },
     {
       "name": "ruk1ng001",
-      "raw": 50,
-      "kept": 36,
-      "bytes": 36100,
+      "raw": 47,
+      "kept": 33,
+      "bytes": 34501,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
-      "dup_removed": 10,
+      "dup_removed": 8,
       "error": null
     },
     {
       "name": "leilaomi",
-      "raw": 57,
-      "kept": 43,
-      "bytes": 21043,
+      "raw": 35,
+      "kept": 34,
+      "bytes": 11798,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
@@ -117,20 +117,20 @@
     },
     {
       "name": "wzmfree",
-      "raw": 55,
+      "raw": 52,
       "kept": 0,
-      "bytes": 34238,
+      "bytes": 32820,
       "mirror": false,
       "ai_dropped": 0,
       "ai_dropped_clusters": 0,
-      "dup_removed": 47,
+      "dup_removed": 42,
       "error": null
     }
   ],
   "totals": {
-    "kept": 507,
-    "merged": 507,
-    "dup_removed": 87,
+    "kept": 527,
+    "merged": 527,
+    "dup_removed": 77,
     "ai_reviewed": 0
   },
   "ai_scope": "mixed",
@@ -143,27 +143,33 @@
   },
   "mobile": {
     "provider": "mobile",
-    "nodes": 114,
+    "nodes": 120,
     "cap": 120,
     "sources": [
       "leilaomi",
       "ssrsub",
-      "zhuhaiuk",
       "ruk1ng001",
+      "zhuhaiuk",
       "passcro",
       "anaer"
     ]
   },
   "video": {
     "provider": "video",
-    "nodes": 0,
+    "nodes": 5,
     "threshold_mbps": 0.6,
     "cap": 40,
     "per_source": 12,
-    "rules": [],
-    "tested_at": "2026-11-29T04:40:39Z",
-    "partial": true,
-    "note": "测速结果里没有 >= 0.6 MB/s 的节点"
+    "rules": [
+      "YouTube",
+      "Netflix",
+      "ProxyMedia",
+      "Bahamut",
+      "BilibiliHMT"
+    ],
+    "tested_at": "2026-11-30T04:37:09Z",
+    "partial": false,
+    "note": ""
   },
   "warnings": [
     "anaer AI 部分批次不可用（相关批次保留全部节点）：全部批次失败",
@@ -173,7 +179,6 @@
     "ruk1ng001 AI 部分批次不可用（相关批次保留全部节点）：全部批次失败",
     "leilaomi AI 部分批次不可用（相关批次保留全部节点）：全部批次失败",
     "wzmfree AI 部分批次不可用（相关批次保留全部节点）：全部批次失败",
-    "wzmfree 全部 47 个节点与更优源内容重复，本轮不挂载该源（sources.yaml 未改；是否换源由联赛/补员决定）",
-    "视频组未生成：测速结果里没有 >= 0.6 MB/s 的节点"
+    "wzmfree 全部 42 个节点与更优源内容重复，本轮不挂载该源（sources.yaml 未改；是否换源由联赛/补员决定）"
   ]
 }
