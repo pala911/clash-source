@@ -1,7 +1,32 @@
-# clash-source 自动生成 —— 全源合并，共 571 节点（名字带源前缀）
+# clash-source 自动生成 —— 全源合并，共 573 节点（名字带源前缀）
 # 供多源合并场景使用；profile.yaml 默认按源分文件挂载
 proxies:
+- name: anaer_俄罗斯联邦-001
+  type: vless
+  server: 201.51.12.98
+  port: 443
+  network: grpc
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  servername: vps3.nemnogogo.com
+  tls: true
+  udp: true
+  client-fingerprint: firefox
 - name: anaer_其他-001
+  type: vless
+  server: 104.26.14.111
+  port: 443
+  network: ws
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=chrome
+  client-fingerprint: chrome
+- name: anaer_其他-002
   type: vless
   server: 104.19.52.70
   port: 8443
@@ -15,7 +40,7 @@ proxies:
     headers:
       Host: edge-fef90023.pages.dev
     path: /fp=chrome
-- name: anaer_其他-002
+- name: anaer_其他-003
   type: vless
   server: ns2.irts.lol
   port: 443
@@ -29,21 +54,52 @@ proxies:
       Host: ns2.irts.lol
     path: /
   client-fingerprint: chrome
-- name: anaer_罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: anaer_哈萨克斯坦-001
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: anaer_哈萨克斯坦-002
+  type: vless
+  server: 196.198.111.181
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: anaer_罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.35
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: anaer_罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.17
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-002 |1.4MB/s
+- name: anaer_罗马尼亚-003 |1.4MB/s
   type: http
   server: 193.176.84.27
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-003 |1.3MB/s
+- name: anaer_罗马尼亚-004 |1.3MB/s
   type: http
   server: 193.176.84.36
   port: 9002
@@ -51,9 +107,9 @@ proxies:
   tls: true
   udp: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: anaer_罗马尼亚-005 |1.2MB/s
   type: http
-  server: 193.176.84.30
+  server: 193.176.84.32
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -65,96 +121,135 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-007 |1.0MB/s
+- name: anaer_罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: anaer_罗马尼亚-009 |1.0MB/s
   type: http
   server: 193.176.84.23
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-009 |1020KB/s
+- name: anaer_罗马尼亚-010 |1020KB/s
   type: http
   server: 193.176.84.22
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-010 |968KB/s
+- name: anaer_罗马尼亚-011 |968KB/s
   type: http
   server: 193.176.84.37
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-011 |943KB/s
+- name: anaer_罗马尼亚-012 |943KB/s
   type: http
   server: 193.176.84.34
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-013 |768KB/s
+- name: anaer_罗马尼亚-014 |768KB/s
   type: http
   server: 193.176.84.24
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-014 |731KB/s
-  type: http
-  server: 193.176.84.19
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: anaer_罗马尼亚-015 |639KB/s
+- name: anaer_罗马尼亚-016 |639KB/s
   type: http
   server: 193.176.84.20
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-016 |622KB/s
+- name: anaer_罗马尼亚-017 |622KB/s
   type: http
   server: 193.176.84.21
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-017 |586KB/s
+- name: anaer_罗马尼亚-018 |586KB/s
   type: http
   server: 193.176.84.25
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-018 |557KB/s
+- name: anaer_罗马尼亚-019 |557KB/s
   type: http
   server: 193.176.84.39
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_罗马尼亚-019 |554KB/s
+- name: anaer_罗马尼亚-020 |554KB/s
   type: http
   server: 193.176.84.38
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: anaer_美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: anaer_美国-001
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: anaer_美国-002
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: anaer_美国-003
+  type: vmess
+  server: 107.172.18.132
+  port: 52080
+  network: http
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: anaer_美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 138.199.35.215
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: anaer_美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: anaer_美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 38.28.193.188
   port: 443
   skip-cert-verify: true
   tls: true
-- name: anaer_美国-003 |1.0MB/s|TK-US|GPT⁺-US
+- name: anaer_美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  type: http
+  server: 209.148.53.153
+  port: 8090
+  skip-cert-verify: true
+  tls: true
+- name: anaer_美国-007 |1.0MB/s|TK-US|GPT⁺-US
   type: http
   server: 138.199.35.198
   port: 9002
@@ -184,6 +279,13 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
+- name: 'anaer_说明-来源: anaer.github.io/Sub'
+  type: trojan
+  server: 127.0.0.1
+  port: 443
+  password: dummy
+  udp: true
+  skip-cert-verify: true
 - name: passcro_DK_speednode_0004
   type: http
   server: 158.173.154.1
@@ -199,17 +301,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
+- name: passcro_DK_speednode_0006
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
 - name: passcro_FR_speednode_0007
   type: http
   server: 87.98.174.157
   port: 6103
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: passcro_IE_speednode_0009
-  type: http
-  server: 34.249.214.108
-  port: 443
   tls: true
   skip-cert-verify: true
   udp: true
@@ -227,17 +329,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: passcro_NL_speednode_0019
+- name: passcro_NL_speednode_0017
   type: http
-  server: 84.17.47.149
+  server: 84.17.47.125
   port: 9002
-  password: None
   tls: true
   skip-cert-verify: true
   udp: true
-- name: passcro_NL_speednode_0020
+- name: passcro_NL_speednode_0021
   type: http
-  server: 84.17.47.123
+  server: 84.17.47.148
   port: 9002
   password: None
   tls: true
@@ -272,170 +373,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 'passcro_说明-来源: zhangkaiitugithub/passcro'
-  type: trojan
-  server: 127.0.0.1
-  port: 443
-  password: dummy
-  udp: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk
+- name: zhuhaiuk_JP - zhuhai.uk
   type: http
-  server: fan.596189.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
+  server: 133.18.200.207
+  port: 343
   tls: true
-  sni: fan.596189.xyz
   skip-cert-verify: true
-- name: zhuhaiuk_TH - zhuhai.uk
-  type: socks5
-  server: 82.47.152.174
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
-- name: zhuhaiuk_TH - zhuhai.uk 02
-  type: socks5
-  server: 192.204.15.135
-  port: 42000
-  username: X3s3JteD
-  password: mpbK00Pl
-- name: zhuhaiuk_TH - zhuhai.uk 03
-  type: socks5
-  server: 87.84.49.245
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
 - name: zhuhaiuk_NL - zhuhai.uk
   type: http
-  server: 84.17.47.148
+  server: 84.17.47.146
   port: 9002
-  tls: true
-  sni: 84.17.47.148
-  skip-cert-verify: true
-- name: zhuhaiuk_IL - zhuhai.uk
-  type: http
-  server: 62.90.77.30
-  port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 62.90.77.30
+  sni: 84.17.47.146
   skip-cert-verify: true
-- name: zhuhaiuk_HK - zhuhai.uk
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: zhuhaiuk_IL - zhuhai.uk 02
-  type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_LV - zhuhai.uk
-  type: http
-  server: 185.219.159.15
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_CZ - zhuhai.uk
-  type: http
-  server: 203.25.108.72
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_MX - zhuhai.uk
-  type: socks5
-  server: 144.225.47.8
-  port: 42000
-  username: Tek2x6av
-  password: DJy1T0dt
-- name: zhuhaiuk_JP - zhuhai.uk
-  type: vless
-  server: 139.162.91.228
-  port: 443
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-- name: zhuhaiuk_US - zhuhai.uk 02
-  type: http
-  server: 138.199.35.220
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_ID - zhuhai.uk
-  type: http
-  server: 103.86.116.118
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_HK - zhuhai.uk 02
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  sni: 119.28.24.235
-  skip-cert-verify: true
-- name: zhuhaiuk_DK - zhuhai.uk
-  type: http
-  server: 185.245.84.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 03
-  type: http
-  server: 38.28.185.152
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_HK - zhuhai.uk 03
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  flow: xtls-rprx-vision
-  tls: true
-  servername: swdist.apple.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-- name: zhuhaiuk_US - zhuhai.uk 04
-  type: http
-  server: fan.596189.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 05
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  sni: 24.142.229.178
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 06
-  type: http
-  server: fan.365747.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: zhuhaiuk_US - zhuhai.uk 07
+- name: zhuhaiuk_US - zhuhai.uk
   type: http
   server: 138.199.35.201
   port: 9002
@@ -444,26 +397,136 @@ proxies:
   tls: true
   sni: 138.199.35.201
   skip-cert-verify: true
-- name: zhuhaiuk_JP - zhuhai.uk 02
+- name: zhuhaiuk_US - zhuhai.uk 02
   type: http
-  server: 133.18.200.207
-  port: 343
+  server: 137.175.22.16
+  port: 443
+  tls: true
+  sni: 137.175.22.16
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: zhuhaiuk_PH - zhuhai.uk
-  type: socks5
-  server: 103.18.230.167
-  port: 42000
-  username: upnti4lz
-  password: 1ivrel5u
+- name: zhuhaiuk_US - zhuhai.uk 04
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  sni: fan.365747.xyz
+- name: zhuhaiuk_US - zhuhai.uk 05
+  type: http
+  server: 172.64.69.89
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_NL - zhuhai.uk 02
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 84.17.47.123
+  skip-cert-verify: true
+- name: zhuhaiuk_IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 06
+  type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 07
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  sni: 162.217.114.50
+  skip-cert-verify: true
+- name: zhuhaiuk_HK - zhuhai.uk
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- name: zhuhaiuk_NL - zhuhai.uk 03
+  type: http
+  server: 5.2.73.112
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: zhuhaiuk_US - zhuhai.uk 08
   type: http
-  server: 138.199.35.219
+  server: 138.199.35.206
   port: 9002
   username: 'null'
   password: None
   tls: true
-  sni: 138.199.35.219
+  skip-cert-verify: true
+- name: zhuhaiuk_IE - zhuhai.uk
+  type: http
+  server: 18.200.158.139
+  port: 443
+  tls: true
+  sni: 18.200.158.139
+  skip-cert-verify: true
+- name: zhuhaiuk_TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.113
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: zhuhaiuk_US - zhuhai.uk 09
+  type: http
+  server: fan.596189.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 10
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_US - zhuhai.uk 11
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- name: zhuhaiuk_US - zhuhai.uk 12
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk_NO - zhuhai.uk
+  type: socks5
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7159
+  username: 06H2RAOKU3OIB2EK2U9LGCTCO35F56VQGCG2CSIC0DI09JS5196TG3UF84
+  password: x
+- name: zhuhaiuk_US - zhuhai.uk 14
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  tls: true
   skip-cert-verify: true
 - name: zhuhaiuk_KR - zhuhai.uk
   type: socks5
@@ -487,15 +550,35 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: zhuhaiuk_IT - zhuhai.uk 02
+- name: zhuhaiuk_US - zhuhai.uk 15
+  type: vless
+  server: caudal-reason.freevideochats.org
+  port: 443
+  uuid: 2c4a1725-5b9e-4759-a792-72c52f12967a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: challenge.worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+- name: zhuhaiuk_JP - zhuhai.uk 02
+  type: vless
+  server: jp10.78b6f218-a566-9905-b660-cd30c9ea0e03.578e7179.the-best-airport.com
+  port: 443
+  uuid: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
+  flow: xtls-rprx-vision
+  tls: true
+  servername: baidu.com
+  skip-cert-verify: true
+- name: zhuhaiuk_IT - zhuhai.uk
   type: ss
-  server: 202.50.253.99
+  server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: zhuhaiuk_DE - zhuhai.uk 03
+- name: zhuhaiuk_DE - zhuhai.uk 01
   type: ss
-  server: 47.254.170.95
+  server: 47.254.171.1
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -511,35 +594,37 @@ proxies:
   tls: true
   servername: glyphs.larchstatic.com
   client-fingerprint: firefox
-  skip-cert-verify: true
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
-- name: zhuhaiuk_EE - zhuhai.uk 01
+- name: zhuhaiuk_NL - zhuhai.uk 01
   type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  server: 185.134.203.106
+  port: 443
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
   reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-- name: zhuhaiuk_RU - zhuhai.uk 01
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: zhuhaiuk_US - zhuhai.uk 01
   type: vless
-  server: vps3.nemnogogo.com
+  server: 83.141.73.90
   port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
-  network: grpc
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: true
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
 - name: ssrsub_🇮🇩 机场推荐:dafei.de 印尼 01
   type: http
   server: sr2-id.freeconnect.link
@@ -785,13 +870,6 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
-  udp: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 24
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 25
   type: hysteria2
@@ -1049,15 +1127,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 26
-  type: http
-  server: 38.95.111.226
-  port: 9443
-  password: ''
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 27
   type: http
   server: 38.28.193.188
@@ -1603,28 +1672,6 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 97
-  type: vmess
-  server: 172.245.106.236
-  port: 23567
-  alterId: 0
-  cipher: auto
-  network: http
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 98
-  type: vmess
-  server: 107.172.18.132
-  port: 52080
-  alterId: 0
-  cipher: auto
-  network: http
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 99
   type: anytls
   server: gg.hua74.ggff.net
@@ -1727,17 +1774,6 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 110
-  type: vmess
-  server: 172.245.106.236
-  port: 52080
-  alterId: 0
-  cipher: auto
-  network: http
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 111
   type: vless
   server: bbbbbbbb.1x7.ccwu.cc
@@ -2399,6 +2435,27 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 03
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 04
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 05
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 06
   type: http
   server: 109.116.41.154
@@ -2406,9 +2463,30 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 07
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 08
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 09
   type: ss
   server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 11
+  type: ss
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2428,20 +2506,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: ssrsub_🇮🇹 机场推荐:dafei.de 意大利 15
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  tls: true
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  servername: glyphs.larchstatic.com
 - name: ssrsub_🇫🇷 机场推荐:dafei.de 法国 01
   type: http
   server: 103.82.101.43
@@ -3902,12 +3966,31 @@ proxies:
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   xudp: true
   servername: usr-6b09ce88-api-v3.alcors.net
-- name: ruk1ng001_D🔴🇸🇬hos_dokng.com_731ac5ff
-  type: socks5
-  server: 47.236.168.243
-  port: 1080
-  password: '8888'
-  username: '8888'
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6
+  type: http
+  server: 193.176.84.35
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  username: 'null'
+- name: ruk1ng001_C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_26edce6c
+  type: hysteria2
+  server: 34.24.25.1
+  port: 443
+  password: 8dOHZ13sx33R1/PQbhTK/w==
+  skip-cert-verify: true
+  sni: bing.com
+- name: ruk1ng001_U⚪🏳️ukn_dokng.com_4cc7e454
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
 - name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
   type: http
   server: 193.176.84.23
@@ -3916,49 +3999,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: 'null'
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_b09c9850
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
-  type: http
-  server: 193.176.84.27
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  username: 'null'
-- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
-  type: http
-  server: 84.17.47.148
-  port: 9002
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0c9de1a9
-  type: http
-  server: 193.176.84.26
-  port: 9002
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_86fd6822
-  type: http
-  server: 84.17.47.125
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e42a580a
-  type: http
-  server: 193.176.84.39
-  port: 9002
-  skip-cert-verify: true
-  tls: true
 - name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b
   type: http
   server: 193.176.84.31
@@ -3967,151 +4007,95 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: 'null'
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d
-  type: http
-  server: 193.176.84.32
-  port: 9002
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947
-  type: http
-  server: 193.176.84.36
-  port: 9002
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-- name: ruk1ng001_C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_74edabdd
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_639f409e
   type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- name: ruk1ng001_D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_0f4839b8
-  type: http
-  server: fan.571589.xyz
+  server: ghosts-spasm.quick-cdn.net
   port: 443
-  password: ''
-  skip-cert-verify: true
-  sni: fan.571589.xyz
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  servername: ghosts-spasm.quick-cdn.net
   tls: true
   udp: true
-  username: ''
-- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_d027a441
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1188f394
+  uuid: 5f3b1a7b-ed44-4f24-af65-8583c8d2664b
+  ws-opts:
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+    path: /ws
+- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_47dbdd00
   type: http
-  server: fan.226278.xyz
-  port: 443
+  server: 84.17.47.147
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 84.17.47.147
   tls: true
-- name: ruk1ng001_A🟢🇹🇭res_dokng.com_8be67b1a
-  type: socks5
-  server: 87.84.49.140
-  port: 62000
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  username: ks878449260d
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2
+  username: 'null'
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
+  type: http
+  server: 193.176.84.27
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0c9de1a9
   type: http
   server: 193.176.84.26
   port: 9002
-  password: 'null'
   skip-cert-verify: true
+  sni: www.bing.com
   tls: true
-  username: 'null'
-- name: ruk1ng001_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_25decbaa
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8ed40d75
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
   type: http
-  server: 193.176.84.34
+  server: 84.17.47.123
   port: 9002
+  password: None
   skip-cert-verify: true
-  tls: true
-- name: ruk1ng001_A🟢🇲🇽res[🤖]_dokng.com_bac8156d
-  type: socks5
-  server: 72.57.228.30
-  port: 62000
-  password: VvUAFi2E
-  username: UBXich0K
-- name: ruk1ng001_A🟢🇹🇭res_dokng.com_da6cca38
-  type: socks5
-  server: 151.246.109.86
-  port: 42000
-  password: 1pB7HV6u
-  username: AJ3d9gJw
-- name: ruk1ng001_U⚪🏳️ukn_dokng.com_568f056a
-  type: http
-  server: 149.34.248.65
-  port: 443
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-- name: ruk1ng001_A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_8a208f4c
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  client-fingerprint: chrome
-  network: tcp
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: ruk1ng001_C🟠🇳🇱hos[🤖💬🔮🎮]_dokng.com_5d45780e
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-  servername: 8a2e72t.nl20.h1clayd.shop
   tls: true
   udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- name: ruk1ng001_U⚪🇳🇱ukn[🤖💬🔮🎵]_dokng.com_1b492461
+- name: ruk1ng001_D🔴🇮🇪hos[🤖💬🧩🎵]_dokng.com_37e4a848
   type: http
-  server: nl205.freeconnect.link
-  port: 9251
-  password: freeuser1
-  sni: nl205.freeconnect.link
+  server: 34.249.214.108
+  port: 443
+  skip-cert-verify: true
   tls: true
-  username: freeuser1
-- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_beaebbc0
+  udp: true
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_847f2db1
   type: http
-  server: 193.176.84.19
+  server: 138.199.35.220
   port: 9002
   password: 'null'
   skip-cert-verify: true
   tls: true
   username: 'null'
-- name: ruk1ng001_U⚪🏳️ukn[💬🔮🎮✈️]_dokng.com_38171dc1
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  servername: 7aa271t.es1.h1clayd.click
+- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
+  type: http
+  server: 84.17.47.149
+  port: 9002
+  password: None
+  skip-cert-verify: true
   tls: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  udp: true
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  username: 'null'
 - name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
   type: http
   server: 138.199.35.206
@@ -4120,289 +4104,247 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: 'null'
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_690c5e10
+  type: http
+  server: 193.176.84.19
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+- name: ruk1ng001_U⚪🏳️ukn_dokng.com_016d9dc7
+  type: http
+  server: 149.88.21.129
+  port: 443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: ruk1ng001_D🔴🇪🇨hos[🤖💬🧩📺]_dokng.com_b7f302f8
+  type: http
+  server: 38.165.231.71
+  port: 9443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
+- name: ruk1ng001_A🟢🇹🇭res_dokng.com_021435aa
+  type: socks5
+  server: 87.84.49.245
+  port: 62000
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  username: ks878449260d
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1188f394
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+  type: http
+  server: 193.176.84.34
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: ruk1ng001_A🟢🇹🇭res_dokng.com_63f8b36e
+  type: socks5
+  server: 82.47.152.151
+  port: 42000
+  password: Ks4Iab43
+  username: userLjVB
+- name: ruk1ng001_D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_b09c9850
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮📺]_dokng.com_a7740ab5
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ruk1ng001_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_7441ad35
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  skip-cert-verify: false
+  tls: false
+  udp: true
+- name: ruk1ng001_C🟠🇲🇽hos_dokng.com_445b01af
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+  password: DJy1T0dt
+  username: Tek2x6av
+- name: ruk1ng001_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_885d389b
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8ed40d75
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972
+  type: http
+  server: 138.199.35.212
+  port: 9002
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: ruk1ng001_A🟢🇹🇭res_dokng.com_441fecdf
+  type: socks5
+  server: 151.246.108.69
+  port: 42000
+  password: fAgE2jqK
+  username: h87527jJ
+- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_48d202d9
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  username: 'null'
+- name: ruk1ng001_C🟠🇺🇸hos[🤖💬🎵🎮]_dokng.com_ff1985fd
+  type: hysteria2
+  server: starlink-ft.251313.xyz
+  port: 443
+  password: https://xship.top
+  skip-cert-verify: true
+  sni: xship.top
+  udp: true
+- name: ruk1ng001_A🟢🇮🇳res[🤖🔮📺🎵]_dokng.com_7ee1890f
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  client-fingerprint: chrome
+  network: ws
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  tls: true
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  ws-opts:
+    path: /0175469f14317d82
+- name: ruk1ng001_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_25decbaa
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ruk1ng001_C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_92c172b4
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ruk1ng001_U⚪🇩🇪ukn[💬🔮🧩🎵]_dokng.com_25791151
+  type: ss
+  server: 47.254.128.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: ruk1ng001_C🟠🇲🇽hos_dokng.com_aff11c5d
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+  password: sZnD8GTz
+  username: DJy1T0dt
+- name: ruk1ng001_C🟠🇳🇱hos[🤖💬🔮🎵]_dokng.com_0d31253b
+  type: vless
+  server: 196.196.148.76
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: 8d0d0679f42ffd98
+  servername: 8a2e72t.nl20.h1clayd.shop
+  tls: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- name: ruk1ng001_D🔴🇺🇸hos_dokng.com_342cda1e
+  type: socks5
+  server: 45.61.188.134
+  port: 44499
+- name: ruk1ng001_A🟢🇳🇱res[🤖💬🔍📚]_dokng.com_2e8886fe
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  client-fingerprint: firefox
+  network: tcp
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  tls: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: ruk1ng001_D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   type: http
   server: 154.26.192.123
   port: 10988
   password: gs4BXwT6SW
   username: fQ67Dpe5dU
-- name: ruk1ng001_D🔴🇺🇸hos_dokng.com_f9f823e2
-  type: socks5
-  server: 168.110.21.56
-  port: 10001
-  password: zgt16161688
-  username: zgt
-- name: ruk1ng001_U⚪🏳️ukn_dokng.com_334192ec
-  type: vmess
-  server: 172.64.145.93
-  port: 443
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  skip-cert-verify: true
-  tls: true
+- name: ruk1ng001_D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_544fdd46
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: ruk1ng001_D🔴🇩🇪hos[🤖💬🎵🎞️]_dokng.com_0ed63a74
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  skip-cert-verify: true
-  tls: true
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🎮]_dokng.com_d2efcc59
+  type: ss
+  server: 172.96.161.152
+  port: 20090
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTE1ZWU4ZTEyZjc3YmEzZA==:ZjQ4NzExMzUtMGYzNy00NA==
   udp: true
-- name: leilaomi_[289.0ms +/-2ms] http-172.64.69.89
-  type: http
-  server: 172.64.69.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[266.2ms +/-2ms] http-38.95.111.226
-  type: http
-  server: 38.95.111.226
-  port: 9443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[296.2ms +/-1ms] http-138.199.35.200
-  type: http
-  server: 138.199.35.200
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[362.9ms +/-1ms] http-138.199.35.219
-  type: http
-  server: 138.199.35.219
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[333.9ms +/-3ms] http-23.133.176.14
-  type: http
-  server: 23.133.176.14
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[276.0ms +/-0ms] 4Nika-374f6c35e6
-  type: vless
-  server: 172.235.32.253
-  port: 443
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[274.7ms +/-4ms] 4Sarina-c7128cda49
-  type: vless
-  server: 172.235.36.11
-  port: 443
-  uuid: a15c47e7-0d24-4e82-a759-891d0e951a01
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: lhkyTN5zj2bK7HhMVfer5RoDz0K67YK8VyiiK8TvkEE
-    short-id: afc7874d
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[271.2ms +/-0ms] 4Sarina-7fed7cf63d
-  type: vless
-  server: 172.235.49.52
-  port: 443
-  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
-    short-id: 270d474c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[276.6ms +/-0ms] 4Sarina-6096a87434
-  type: vless
-  server: 172.236.231.45
-  port: 443
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-    short-id: 8353867a
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[280.1ms +/-0ms] 4Kian-01db735cba
-  type: vless
-  server: 172.233.139.98
-  port: 443
-  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
-    short-id: 4d3f31a1
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[278.0ms +/-1ms] 4FreeIran-00a59e3494
-  type: vless
-  server: 172.235.40.143
-  port: 443
-  uuid: 44fd6b93-9cc5-4ca1-9c2d-77a6497eaf7c
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JbbnGIAzXawujJHGI4QWdKMGDi01uSjyasC3VhpMMQU
-    short-id: f0d46c7f
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[283.7ms +/-3ms] 4Jadi-a54b9513ab
-  type: vless
-  server: 172.233.142.149
-  port: 443
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[293.0ms +/-1ms] 4Kian-7860c010e7
-  type: vless
-  server: 172.236.238.71
-  port: 443
-  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
-    short-id: 2419337b
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[276.4ms +/-2ms] 4Kian-31b9337c46
-  type: vless
-  server: 172.235.50.209
-  port: 443
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_🇺🇸 [301.1ms +/-3ms] 4Sarina-9be07b9439
-  type: vless
-  server: 172.236.227.60
-  port: 443
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[371.8ms +/-1ms] 4Nika-56f5e99d69
-  type: vless
-  server: 172.236.239.126
-  port: 443
-  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
-    short-id: 357a37e1
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: leilaomi_[451.9ms +/-1ms] 4FreeIran-980fa79e9b
+- name: ruk1ng001_C🟠🇺🇸hos[🎮✈️🐙🔍]_dokng.com_3803d1d0
   type: hysteria2
-  server: 34.24.25.1
+  server: starlink-ft.251313.xyz
   port: 443
-  password: 8dOHZ13sx33R1/PQbhTK/w==
-  sni: bing.com
+  password: https://xship.best
   skip-cert-verify: true
-- name: leilaomi_[273.7ms +/-0ms] 4Mohsen-1db801319a
+  sni: xship.top
+- name: leilaomi_🇺🇸 [220.9ms +/-0ms] vless-2041509425
   type: vless
   server: 172.233.129.179
   port: 443
@@ -4421,39 +4363,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_🇮🇹 [619.3ms +/-2ms] shadowsocks-1875023019
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_🇮🇹 [622.4ms +/-1ms] shadowsocks-1875023009
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_🇮🇹 [618.9ms +/-2ms] shadowsocks-1875022929
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_[314.8ms +/-0ms] 4Kian-b4cca66651
+- name: leilaomi_🇺🇸 [227.6ms +/-1ms] vless-2041509401
   type: vless
-  server: 172.236.233.130
+  server: 172.235.40.143
   port: 443
-  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
+  uuid: 44fd6b93-9cc5-4ca1-9c2d-77a6497eaf7c
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
-    short-id: '53908445'
+    public-key: JbbnGIAzXawujJHGI4QWdKMGDi01uSjyasC3VhpMMQU
+    short-id: f0d46c7f
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
@@ -4461,19 +4382,26 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[713.9ms +/-1ms] http-149.88.21.129
-  type: http
-  server: 149.88.21.129
+- name: leilaomi_🇺🇸 [226.1ms +/-2ms] vless-2041509422
+  type: vless
+  server: 172.236.227.60
   port: 443
+  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
+  udp: true
   tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: leilaomi_[640.6ms +/-0ms] http-34.249.214.108
-  type: http
-  server: 34.249.214.108
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[384.9ms +/-82ms] 4FreeIran-a5cf8982ec
+  reality-opts:
+    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
+    short-id: 664c1530
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [230.1ms +/-4ms] vless-2041509439
   type: vless
   server: 172.233.129.172
   port: 443
@@ -4492,31 +4420,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[665.0ms +/-7ms] http-212.102.63.31
-  type: http
-  server: 212.102.63.31
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_🇮🇹 [613.1ms +/-1ms] shadowsocks-1875023048
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_[355.4ms +/-1ms] 4Jadi-b79acf0bf4
+- name: leilaomi_🇺🇸 [232.6ms +/-5ms] vless-2041509383
   type: vless
-  server: 139.162.91.137
+  server: 172.233.142.149
   port: 443
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
@@ -4524,44 +4439,172 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[358.9ms +/-1ms] 4Jadi-abf884b5ff
+- name: leilaomi_🇺🇸 [248.2ms +/-1ms] vless-2041509393
   type: vless
-  server: 172.105.216.21
+  server: 172.236.238.71
   port: 443
-  uuid: 76f1ce49-bcea-4680-b9ef-16592269445b
+  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: Mjv5qe_CrvfHdVwgtyqYbqPesZ-1oko2XYg3dguzvxg
-    short-id: c29f9af4
+    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
+    short-id: 2419337b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [223.7ms +/-17ms] vless-2041509423
+  type: vless
+  server: 172.235.32.253
+  port: 443
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [239.5ms +/-14ms] vless-2041509379
+  type: vless
+  server: 172.235.36.11
+  port: 443
+  uuid: a15c47e7-0d24-4e82-a759-891d0e951a01
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: lhkyTN5zj2bK7HhMVfer5RoDz0K67YK8VyiiK8TvkEE
+    short-id: afc7874d
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [267.1ms +/-1ms] vless-2040006946
+  type: vless
+  server: 172.236.239.126
+  port: 443
+  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
+    short-id: 357a37e1
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [212.3ms +/-1ms] vless-2041509378
+  type: vless
+  server: 172.233.139.98
+  port: 443
+  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
+    short-id: 4d3f31a1
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_[224.5ms +/-3ms] http-172.64.69.89
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[255.5ms +/-1ms] http-172.64.68.89
+  type: http
+  server: 172.64.68.89
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇺🇸 [340.7ms +/-4ms] vless-2041509377
+  type: vless
+  server: 172.235.49.52
+  port: 443
+  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
+    short-id: 270d474c
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇺🇸 [347.6ms +/-38ms] vless-2041509453
+  type: vless
+  server: 172.235.51.71
+  port: 443
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇯🇵 [394.9ms +/-1ms] vless-2074156636
+  type: vless
+  server: 139.162.91.224
+  port: 443
+  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
+    short-id: e5b03494
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
     headers: {}
-- name: leilaomi_[363.2ms +/-2ms] 4Mohsen-dccbc91dde
-  type: vless
-  server: 139.162.91.232
-  port: 443
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[365.9ms +/-1ms] 4Sarina-4e6982826a
+- name: leilaomi_🇯🇵 [393.2ms +/-3ms] vless-2041509403
   type: vless
   server: 172.104.105.212
   port: 443
@@ -4580,64 +4623,25 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[360.0ms +/-1ms] 4Jadi-31d9f4e1cf
+- name: leilaomi_🇯🇵 [396.0ms +/-1ms] vless-2036328860
   type: vless
-  server: 172.105.212.91
+  server: 172.105.216.21
   port: 443
-  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
+  uuid: 76f1ce49-bcea-4680-b9ef-16592269445b
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
-    short-id: '17676229'
+    public-key: Mjv5qe_CrvfHdVwgtyqYbqPesZ-1oko2XYg3dguzvxg
+    short-id: c29f9af4
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[367.5ms +/-1ms] 4Jadi-0ba43d49b4
-  type: vless
-  server: 172.104.86.181
-  port: 443
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk
-    short-id: c8559ca1
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[361.2ms +/-1ms] 4Jadi-b83f1b2f46
-  type: vless
-  server: 172.105.203.15
-  port: 443
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[365.4ms +/-0ms] 4Jadi-542d37b382
+    headers: {}
+- name: leilaomi_🇯🇵 [396.6ms +/-1ms] vless-2041509429
   type: vless
   server: 172.105.197.24
   port: 443
@@ -4656,7 +4660,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[361.4ms +/-10ms] 4Mohsen-ce376f9b65
+- name: leilaomi_🇯🇵 [395.7ms +/-1ms] vless-2041509408
   type: vless
   server: 139.162.91.200
   port: 443
@@ -4675,18 +4679,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[378.5ms +/-0ms] 4Nika-2461405981
+- name: leilaomi_🇯🇵 [399.1ms +/-3ms] vless-2041509442
   type: vless
-  server: 172.237.14.205
+  server: 172.104.86.181
   port: 443
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
+  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
+    public-key: ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk
+    short-id: c8559ca1
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
@@ -4694,7 +4698,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[363.2ms +/-4ms] 4FreeIran-0f77d63040
+- name: leilaomi_🇯🇵 [398.2ms +/-4ms] vless-2050889348
   type: vless
   server: 139.162.91.247
   port: 443
@@ -4713,24 +4717,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[694.9ms +/-1ms] http-18.200.158.139
-  type: http
-  server: 18.200.158.139
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[379.8ms +/-7ms] 4Sarina-28f0c592fe
+- name: leilaomi_🇯🇵 [414.2ms +/-1ms] vless-2041509409
   type: vless
-  server: 139.162.101.74
+  server: 172.237.14.205
   port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
+  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: 7e1e09f4
+    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
+    short-id: da26e5a2
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
@@ -4738,7 +4736,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[395.7ms +/-3ms] 4Jadi-450346117c
+- name: leilaomi_🇯🇵 [411.9ms +/-2ms] vless-2041509417
   type: vless
   server: 172.238.18.103
   port: 443
@@ -4757,45 +4755,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[731.9ms +/-2ms] http-149.36.50.1
-  type: http
-  server: 149.36.50.1
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[714.1ms +/-1ms] http-158.173.154.4
-  type: http
-  server: 158.173.154.4
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[705.8ms +/-12ms] http-84.17.47.124
-  type: http
-  server: 84.17.47.124
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[719.4ms +/-6ms] http-84.17.47.147
-  type: http
-  server: 84.17.47.147
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[737.0ms +/-1ms] http-84.17.47.149
-  type: http
-  server: 84.17.47.149
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[732.4ms +/-4ms] http-158.173.154.5
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[365.0ms +/-7ms] 4Mohsen-ad1a88ab35
+- name: leilaomi_🇯🇵 [393.9ms +/-3ms] vless-2069911775
   type: vless
   server: 139.162.91.182
   port: 443
@@ -4814,52 +4774,98 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_🇮🇹 [614.6ms +/-2ms] shadowsocks-1875022946
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: leilaomi_🇯🇵 [421.8ms +/-14ms] vless-2041509402
+  type: vless
+  server: 139.162.101.74
+  port: 443
+  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
   udp: true
-- name: leilaomi_[763.2ms +/-11ms] http-84.17.47.123
-  type: http
-  server: 84.17.47.123
-  port: 9002
   tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: leilaomi_[784.4ms +/-6ms] http-158.173.154.1
-  type: http
-  server: 158.173.154.1
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[790.2ms +/-8ms] http-84.17.47.125
-  type: http
-  server: 84.17.47.125
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[830.4ms +/-1ms] http-149.34.248.65
-  type: http
-  server: 149.34.248.65
+  reality-opts:
+    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
+    short-id: 7e1e09f4
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_[205.0ms +/-1ms] vless-2076890219
+  type: vless
+  server: 152.232.82.197
   port: 443
+  uuid: 56722b23-ac9f-4fa9-aed1-5893e435aa8f
+  udp: true
+  flow: xtls-rprx-vision
   tls: true
+  servername: api.videobereg.cc
   skip-cert-verify: true
-- name: leilaomi_[832.5ms +/-4ms] http-149.36.51.129
-  type: http
-  server: 149.36.51.129
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: leilaomi_🇯🇵 [415.8ms +/-4ms] vless-2072560859
+  type: vless
+  server: 172.237.14.142
   port: 443
+  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
+  udp: true
   tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: leilaomi_[807.4ms +/-14ms] http-84.17.47.148
-  type: http
-  server: 84.17.47.148
-  port: 9002
+  reality-opts:
+    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
+    short-id: 6093f81a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇯🇵 [417.5ms +/-73ms] vless-2041509435
+  type: vless
+  server: 172.105.203.15
+  port: 443
+  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
+  udp: true
   tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: leilaomi_[379.5ms +/-1ms] 4FreeIran-72fcdb4eaf
+  reality-opts:
+    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
+    short-id: 0784b134
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇯🇵 [423.0ms +/-112ms] vless-2041509454
+  type: vless
+  server: 139.162.91.232
+  port: 443
+  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
+    short-id: dee2fdee
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_🇯🇵 [394.0ms +/-2ms] vless-2073631587
   type: vless
   server: 139.162.91.228
   port: 443
@@ -4878,26 +4884,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[554.0ms +/-2ms] 4Kian-9029702243
-  type: vless
-  server: 139.162.20.241
-  port: 443
-  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
-    short-id: 640c807d
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[558.5ms +/-1ms] 4Nika-8256689567
+- name: leilaomi_🇸🇬 [599.5ms +/-1ms] vless-2041509381
   type: vless
   server: 172.104.186.205
   port: 443
@@ -4916,56 +4903,36 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[905.1ms +/-4ms] http-193.176.84.24
-  type: http
-  server: 193.176.84.24
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[866.4ms +/-71ms] http-146.70.123.98
-  type: http
-  server: 146.70.123.98
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[922.6ms +/-20ms] http-193.176.84.31
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[935.6ms +/-12ms] http-193.176.84.36
-  type: http
-  server: 193.176.84.36
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[409.9ms +/-1ms] 4Mohsen-a033b80977
+- name: leilaomi_🇸🇬 [600.2ms +/-0ms] vless-2036330858
   type: vless
-  server: 179.255.137.204
-  port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  udp: true
-  tls: true
-  servername: senflarelink-node-xfcyh2.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-xfcyh2.pages.dev
-- name: leilaomi_[620.3ms +/-0ms] 4Jadi-7eecf289d7
-  type: vless
-  server: 172.104.48.194
+  server: 139.162.20.241
   port: 443
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
   udp: true
   tls: true
   servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: b0af872e
+    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
+    short-id: 640c807d
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers: {}
+- name: leilaomi_🇯🇵 [435.2ms +/-157ms] vless-2041509420
+  type: vless
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: ws
@@ -4973,81 +4940,40 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[1037.1ms +/-2ms] http-152.233.16.174
+- name: leilaomi_[609.6ms +/-2ms] http-34.249.214.108
   type: http
-  server: 152.233.16.174
-  port: 9443
-  tls: true
-  skip-cert-verify: true
-- name: leilaomi_[578.9ms +/-1ms] 4Mohsen-a9a9908167
-  type: vless
-  server: 199.181.197.99
+  server: 34.249.214.108
   port: 443
-  uuid: 70756c73-0000-4000-8000-650000000000
-  udp: true
   tls: true
-  servername: parsa-panel-u48we.wotic15356.workers.dev
   skip-cert-verify: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pulsefp=chrome
-    headers:
-      Host: parsa-panel-u48we.wotic15356.workers.dev
-- name: leilaomi_🇮🇹 [612.5ms +/-1ms] 🇮🇹
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_🇮🇹 [613.0ms +/-3ms] 🇮🇹
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_🇮🇹 [620.6ms +/-0ms] 🇮🇹
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_🇮🇹 [631.5ms +/-2ms] ⚜️𝗝𝗼𝗶𝗻
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: leilaomi_[1114.3ms +/-2ms] http-87.98.174.157
+- name: leilaomi_[650.4ms +/-0ms] http-149.36.50.1
   type: http
-  server: 87.98.174.157
-  port: 6103
+  server: 149.36.50.1
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: leilaomi_[558.0ms +/-1ms] 4Nika-b0df173571
-  type: vless
-  server: 172.104.48.162
+- name: leilaomi_[291.9ms +/-4ms] 4FreeIran-31e3af6e5d
+  type: hysteria2
+  server: 209.33.172.176
   port: 443
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
+  password: f9a14d86-0df3-430b-a130-d3b1e7dbc90d
+  sni: depotrule.cleanfoodshop.org
+  skip-cert-verify: true
+- name: leilaomi_🇨🇦 [446.6ms +/-0ms] vless-2074696696
+  type: vless
+  server: 66.70.179.198
+  port: 2053
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
   udp: true
   tls: true
-  servername: itunes.apple.com
+  servername: www.google.com
   skip-cert-verify: true
   reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: 9360f0d0
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
     support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: leilaomi_[700.1ms +/-1ms] 4Mohsen-6bab5db77a
+- name: leilaomi_🇯🇵 [713.2ms +/-3ms] vless-2071499544
   type: vless
   server: 172.237.27.143
   port: 443
@@ -5066,7 +4992,78 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[618.6ms +/-0ms] 4Nika-2b342f3f27
+- name: leilaomi_[691.7ms +/-0ms] http-212.102.63.31
+  type: http
+  server: 212.102.63.31
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[653.9ms +/-4ms] http-158.173.154.4
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[655.0ms +/-7ms] http-158.173.154.5
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[665.8ms +/-9ms] http-158.173.154.1
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[676.5ms +/-5ms] http-84.17.47.148
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[683.7ms +/-2ms] http-84.17.47.125
+  type: http
+  server: 84.17.47.125
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[683.4ms +/-6ms] http-84.17.47.124
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇸🇬 [743.0ms +/-0ms] vless-2041509455
+  type: vless
+  server: 172.104.48.194
+  port: 443
+  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
+    short-id: b0af872e
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_[759.7ms +/-2ms] http-18.200.158.139
+  type: http
+  server: 18.200.158.139
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_🇸🇬 [601.1ms +/-2ms] vless-2071499541
   type: vless
   server: 172.104.186.185
   port: 443
@@ -5085,25 +5082,54 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: leilaomi_[802.6ms +/-13ms] 4Sarina-71c3e6a0fa
-  type: hysteria2
-  server: 94.249.225.71
-  port: 443
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  sni: nl2.nuvoryxdata.com
-  skip-cert-verify: true
-- name: leilaomi_[795.4ms +/-5ms] 4Nika-fec58c49b2
-  type: vless
-  server: 48.102.139.171
-  port: 443
-  uuid: d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e
-  udp: true
-  flow: xtls-rprx-vision
+- name: leilaomi_[717.0ms +/-13ms] http-84.17.47.149
+  type: http
+  server: 84.17.47.149
+  port: 9002
   tls: true
-  servername: swe-one.shtormovoy.online
+  skip-cert-verify: true
+- name: leilaomi_🇸🇬 [601.1ms +/-6ms] vless-2071499556
+  type: vless
+  server: 172.104.48.162
+  port: 443
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
+  udp: true
+  tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
   reality-opts:
-    public-key: PamDI45iRlLo7v3uhGl_7Uu2M3ougSZrBWV2KgsCcEo
-    short-id: 85aa61bb16f3d4c0
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: 9360f0d0
     support-x25519mlkem768: true
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: leilaomi_[762.2ms +/-2ms] http-84.17.47.123
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[800.5ms +/-0ms] http-149.36.51.129
+  type: http
+  server: 149.36.51.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[806.9ms +/-3ms] http-146.70.123.98
+  type: http
+  server: 146.70.123.98
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: leilaomi_[817.2ms +/-0ms] http-84.17.47.147
+  type: http
+  server: 84.17.47.147
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true

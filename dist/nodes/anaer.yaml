@@ -1,7 +1,32 @@
-# clash-source 自动生成 —— 源 anaer，共 25 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 anaer，共 34 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/anaer.yaml）
 proxies:
+- name: 俄罗斯联邦-001
+  type: vless
+  server: 201.51.12.98
+  port: 443
+  network: grpc
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  servername: vps3.nemnogogo.com
+  tls: true
+  udp: true
+  client-fingerprint: firefox
 - name: 其他-001
+  type: vless
+  server: 104.26.14.111
+  port: 443
+  network: ws
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=chrome
+  client-fingerprint: chrome
+- name: 其他-002
   type: vless
   server: 104.19.52.70
   port: 8443
@@ -15,7 +40,7 @@ proxies:
     headers:
       Host: edge-fef90023.pages.dev
     path: /fp=chrome
-- name: 其他-002
+- name: 其他-003
   type: vless
   server: ns2.irts.lol
   port: 443
@@ -29,21 +54,52 @@ proxies:
       Host: ns2.irts.lol
     path: /
   client-fingerprint: chrome
-- name: 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: 哈萨克斯坦-001
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 哈萨克斯坦-002
+  type: vless
+  server: 196.198.111.181
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.35
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.17
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-002 |1.4MB/s
+- name: 罗马尼亚-003 |1.4MB/s
   type: http
   server: 193.176.84.27
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-003 |1.3MB/s
+- name: 罗马尼亚-004 |1.3MB/s
   type: http
   server: 193.176.84.36
   port: 9002
@@ -51,9 +107,9 @@ proxies:
   tls: true
   udp: true
   sni: www.bing.com
-- name: 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: 罗马尼亚-005 |1.2MB/s
   type: http
-  server: 193.176.84.30
+  server: 193.176.84.32
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -65,96 +121,135 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-007 |1.0MB/s
+- name: 罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-009 |1.0MB/s
   type: http
   server: 193.176.84.23
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-009 |1020KB/s
+- name: 罗马尼亚-010 |1020KB/s
   type: http
   server: 193.176.84.22
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-010 |968KB/s
+- name: 罗马尼亚-011 |968KB/s
   type: http
   server: 193.176.84.37
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-011 |943KB/s
+- name: 罗马尼亚-012 |943KB/s
   type: http
   server: 193.176.84.34
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-013 |768KB/s
+- name: 罗马尼亚-014 |768KB/s
   type: http
   server: 193.176.84.24
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-014 |731KB/s
-  type: http
-  server: 193.176.84.19
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-015 |639KB/s
+- name: 罗马尼亚-016 |639KB/s
   type: http
   server: 193.176.84.20
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-016 |622KB/s
+- name: 罗马尼亚-017 |622KB/s
   type: http
   server: 193.176.84.21
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-017 |586KB/s
+- name: 罗马尼亚-018 |586KB/s
   type: http
   server: 193.176.84.25
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-018 |557KB/s
+- name: 罗马尼亚-019 |557KB/s
   type: http
   server: 193.176.84.39
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-019 |554KB/s
+- name: 罗马尼亚-020 |554KB/s
   type: http
   server: 193.176.84.38
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: 美国-001
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: 美国-002
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: 美国-003
+  type: vmess
+  server: 107.172.18.132
+  port: 52080
+  network: http
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 138.199.35.215
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 38.28.193.188
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 美国-003 |1.0MB/s|TK-US|GPT⁺-US
+- name: 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  type: http
+  server: 209.148.53.153
+  port: 8090
+  skip-cert-verify: true
+  tls: true
+- name: 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   type: http
   server: 138.199.35.198
   port: 9002
