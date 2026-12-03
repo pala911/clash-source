@@ -1,6 +1,6 @@
 # clash-source 运行报告
 
-- 生成时间：2026-12-03 07:21:52（UTC 记录：2026-12-03T07:21:52Z）
+- 生成时间：2026-12-03 08:38:46（UTC 记录：2026-12-03T08:38:46Z）
 - AI 模式：`http`
 - 订阅入口：`https://pala911.github.io/clash-source/profile.yaml`
 - 备用入口（github.io 不达时）：`https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/profile.yaml`
@@ -13,7 +13,7 @@
 | AUTO | 参与自动竞速 | ruk1ng001、anaer、zhuhaiuk、passcro |
 | 备用 | 不自动竞速，手动切 | ssrsub、leilaomi、wzmfree |
 | 观察 | 本机实测不达标 | - |
-| 视频 | 本机实测高带宽（手动切） | 4 节点（≥ 0.6 MB/s） |
+| 视频 | 本机实测高带宽（手动切） | 5 节点（≥ 0.6 MB/s） |
 
 排序依据是**国内口径**（本机全量探针的多轮均值）。美国 CI 口径不用来排序 —— 实测 Spearman rho 仅 0.48，排名不可信。
 
@@ -36,10 +36,10 @@
 | zhuhaiuk | 37 | 36 | 0 节点 | 否 | auto | - |
 | ssrsub | 467 | 435 | 0 节点 | 否 | 备用 | 跨源去重 -19 |
 | ruk1ng001 | 35 | 32 | 0 节点 | 否 | auto | - |
-| leilaomi | 47 | 38 | 0 节点 | 否 | 备用 | 跨源去重 -5 |
+| leilaomi | 30 | 24 | 0 节点 | 否 | 备用 | 跨源去重 -6 |
 | wzmfree | 49 | 22 | 0 节点 | 否 | 备用 | 跨源去重 -19 |
 
-合计产出 **624** 节点（合并池 624；跨源内容去重剔除 48）。
+合计产出 **610** 节点（合并池 610；跨源内容去重剔除 49）。
 
 > 注意：节点数 ≠ 可用性。真实质量门禁是 **youtube/generate_204 探针**（手机/PC 侧 mihomo 自己跑）；CI 在美国机，连通性检查只能删明显死的。
 
