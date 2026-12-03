@@ -102,10 +102,15 @@ provider、约 1060~1150 个节点；按 120 节点 46.5 MB / 5700 节点 95 MB 
   `relegated` 标、保持 `enabled: false`，同样要赢在册末位 +5pp 才入册
 - 排名只用国内口径（美国 CI rho=0.48 不可排序）；scope=ci 的探针文件会被
   league 拒绝消费
+- 0 节点源按 0 分排名、不冻结联赛：探针里 `nodes==0` 且未 settled，或构建
+  `dist/manifest.json` 确认 `kept==0`（典型：与更优源 100% 内容重复、本轮
+  不挂载，连 `dist/nodes` 文件都不写）→ 按 `(0.0, 0.0)` 参与排名；只有
+  `nodes>0` 未 settled（探针时间盒没测完）才按「缺速率」整轮 hold，避免
+  把好源误判成末位
 - 退出码：0=已换位，2=拒绝写入，3=本轮无换位（调用方不得产生空提交）
 
-门禁：`tools/test_league.py`（决策/防抖/alive 门槛/通道与回归两条写入路径/
-换位对账/cap 守恒）。
+门禁：`tools/test_league.py`（决策/防抖/alive 门槛/通道样本门槛/通道与回归
+两条写入路径/换位对账/cap 守恒/0 节点与未挂载源不冻结联赛）。
 
 ---
 
@@ -488,7 +493,7 @@ python tools\test_report_ai.py        # AI 留痕链：生产端键名 ↔ 报�
 python tools\test_ci_workflow.py      # CI 推送必须带重试、失败不许染红（连带 skip 下游）
 python tools\test_hardening.py        # 硬化回归：dist 残留清理 / raw 快照原貌 / TPM 闸门不死循环 / review_source 源级合同
 python tools\test_refill.py           # 自动补员：cap/节流/排重/选优/命名/损坏/停用/dry-run + append-only 子序列断言
-python tools\test_league.py           # 末位淘汰：决策/防抖/alive 门槛/通道样本门槛/通道与回归两条写入路径/换位对账/cap 守恒
+python tools\test_league.py           # 末位淘汰：决策/防抖/alive 门槛/通道样本门槛/通道与回归两条写入路径/换位对账/cap 守恒/0 节点与未挂载源不冻结联赛
 python tools\test_mobile_profile.py   # 移动端精简版：单 provider / 120 节点上限 / 首选源不足时其余源补满 / 源间去重 / 只含 select+url-test（Karing 兼容）/ 规则集全 lazy
 python tools\test_speed_test.py       # 带宽测速抽样：每源一半快+一半随机 / 跨源指纹去重 / 排除 mobile 与 --flaky / 按源轮转 / 分档统计 / 单节点硬截止
 python tools\test_video_group.py      # 视频组：测速档案缺失/损坏/过期/非本机口径都跳过 / 阈值与上限 / 指纹关联 / provider+组+PROXY / video.yaml 生命周期 / iOS 不新增组

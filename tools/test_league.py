@@ -299,6 +299,7 @@ print("=" * 68)
 print("场景 H：0 节点未 settled 源按 0 分参与排名（死源不冻结联赛）")
 print("=" * 68)
 old_probe = league.PROBE_LATEST
+old_manifest = league.MANIFEST
 tmp_probe_dir = tempfile.mkdtemp(prefix="league_probe_")
 tmp_probe = os.path.join(tmp_probe_dir, "probe_latest.json")
 with io.open(tmp_probe, "w", encoding="utf-8") as f:
@@ -314,11 +315,16 @@ with io.open(tmp_probe, "w", encoding="utf-8") as f:
         "good--flaky": {"nodes": 3, "tested": 3, "alive": 1, "rate": 33.0,
                         "settled": True},
     }}, f)
+tmp_manifest_empty = os.path.join(tmp_probe_dir, "manifest_empty.json")
+with io.open(tmp_manifest_empty, "w", encoding="utf-8") as f:
+    json.dump({"sources": []}, f)
 league.PROBE_LATEST = tmp_probe
+league.MANIFEST = tmp_manifest_empty
 try:
     rates = league.load_local_rates()
 finally:
     league.PROBE_LATEST = old_probe
+    league.MANIFEST = old_manifest
 check("0 节点未 settled 源按 (0,0) 入榜",
       rates is not None and rates.get("dead") == (0.0, 0.0))
 check("nodes>0 未 settled 源仍按缺速率排除",
@@ -329,6 +335,34 @@ check("--flaky 不入榜", rates is not None and "good--flaky" not in rates)
 act, out_n, in_n, why = league.decide(rates, {"ch": (21.4, 6)}, 3)
 check("死源可被挑战者换掉（不再整轮 hold）",
       act == "swap" and out_n == "dead" and in_n == "ch", why)
+
+# 场景 H2：探针里连行都没有 + manifest 确认 kept=0（100% 重复未挂载，
+# dist/nodes 里连空文件都不写）—— 2026-11-29 wzmfree 实踩的冻结形态。
+tmp_manifest_zero = os.path.join(tmp_probe_dir, "manifest_zero.json")
+with io.open(tmp_manifest_zero, "w", encoding="utf-8") as f:
+    json.dump({"sources": [
+        {"name": "unmounted", "kept": 0, "dup_removed": 50},
+        {"name": "fresh", "kept": 40, "dup_removed": 0},
+        {"name": "unknown", "kept": None},
+    ]}, f)
+league.PROBE_LATEST = tmp_probe
+league.MANIFEST = tmp_manifest_zero
+try:
+    rates2 = league.load_local_rates()
+finally:
+    league.PROBE_LATEST = old_probe
+    league.MANIFEST = old_manifest
+check("manifest kept=0 且 probe 无行的源按 (0,0) 入榜（100% 重复未挂载）",
+      rates2 is not None and rates2.get("unmounted") == (0.0, 0.0))
+check("manifest kept>0 但 probe 无行（未测）仍按缺速率排除",
+      rates2 is not None and "fresh" not in rates2)
+check("manifest kept 缺失不当作 0 分",
+      rates2 is not None and "unknown" not in rates2)
+act2, out2, in2, why2 = league.decide(
+    {"unmounted": rates2["unmounted"], "good": rates2["good"]},
+    {"ch": (21.4, 6)}, 2)
+check("未挂载源可被挑战者换掉（联赛解冻）",
+      act2 == "swap" and out2 == "unmounted" and in2 == "ch", why2)
 
 print("")
 print("结果：%s" % ("全部通过" if ok else "有失败项"))

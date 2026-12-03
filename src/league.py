@@ -45,6 +45,7 @@ import refill                                   # noqa: E402  (TARGET_CAP/_plain
 
 SOURCES = os.path.join(HERE, "sources.yaml")
 PROBE_LATEST = os.path.join(ROOT, "state", "probe_latest.json")
+MANIFEST = os.path.join(ROOT, "dist", "manifest.json")
 VERDICTS = os.path.join(ROOT, "data", "eval_verdicts.json")
 STATE = os.path.join(ROOT, "state", "league_last.json")
 
@@ -134,6 +135,36 @@ def decide(enabled_rates, challenger_rates, cap, margin_pp=MARGIN_PP):
 # ---------------------------------------------------------------------------
 # 数据读取
 # ---------------------------------------------------------------------------
+def zero_kept_sources():
+    """构建层已确认「本轮 0 节点」的源名集合（manifest.sources[].kept == 0）。
+
+    ⚠ 必须用 manifest，不能只看 dist/nodes/*.yaml 是否存在：100% 内容重复的
+    源会被 run.py 从 per_source 里移除，连空文件都不写（2026-11-29 wzmfree
+    实踩：kept=0 / dup_removed=50 / 「本轮不挂载该源」），探针完全看不到它，
+    probe_latest.json 里也没有行。只看文件会把这种「已启用但确定不产出」的
+    源当成「未测」，联赛就永远 hold，死锁无法自解。
+    """
+    try:
+        d = json.load(open(MANIFEST, encoding="utf-8"))
+    except Exception as e:                          # noqa: BLE001
+        warn("dist/manifest.json 读不了，无法识别 0 节点源：%r" % e)
+        return set()
+    zero = set()
+    for s in d.get("sources") or []:
+        if not isinstance(s, dict):
+            continue
+        name = s.get("name")
+        if not name or str(name).endswith("--flaky"):
+            continue
+        kept = s.get("kept")
+        # kept 缺失/非数字 = 构建层没有结论，不能当成 0（避免误杀新源）
+        if isinstance(kept, bool) or not isinstance(kept, (int, float)):
+            continue
+        if kept <= 0:
+            zero.add(name)
+    return zero
+
+
 def load_local_rates():
     """probe_latest.json 必须是 scope=local 且 settled 的每源 rate（国内口径）。
 
@@ -162,6 +193,12 @@ def load_local_rates():
                 out[name] = (0.0, 0.0)
             continue
         out[name] = (fnum(row.get("rate")), fnum(row.get("alive") or 0))
+    # 探针里连行都没有、但构建层 manifest 已确认 kept=0 的源（典型：100% 内容
+    # 重复 -> 本轮不挂载，dist/nodes 里没有文件）同样按 0 分入榜，否则「已启用
+    # 但永远不产出」的源会让联赛永久 hold（2026-11-29 wzmfree 实踩）。
+    # 仅靠 manifest 结论：文件/条目都没有的源（还没构建过）仍按缺速率 hold。
+    for name in zero_kept_sources():
+        out.setdefault(name, (0.0, 0.0))
     return out or None
 
 
