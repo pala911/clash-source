@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 leilaomi，共 24 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 leilaomi，共 25 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/leilaomi.yaml）
 proxies:
 - name: 🇨🇦 [322.2ms +/-1ms] vless-2074188243
@@ -34,25 +34,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 [378.5ms +/-1ms] vless-2041509423
-  type: vless
-  server: 172.235.32.253
-  port: 443
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: '[255.1ms +/-2ms] http-172.64.68.89'
   type: http
   server: 172.64.68.89
@@ -64,6 +45,12 @@ proxies:
 - name: '[265.5ms +/-0ms] http-172.64.69.89'
   type: http
   server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[373.6ms +/-4ms] http-206.223.183.13'
+  type: http
+  server: 206.223.183.13
   port: 443
   tls: true
   skip-cert-verify: true
@@ -226,6 +213,12 @@ proxies:
   type: http
   server: 18.200.158.139
   port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[501.0ms +/-0ms] http-158.173.154.4'
+  type: http
+  server: 158.173.154.4
+  port: 9002
   tls: true
   skip-cert-verify: true
 - name: '[504.8ms +/-1ms] http-158.173.154.1'
