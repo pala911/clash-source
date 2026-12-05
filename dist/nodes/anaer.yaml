@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 anaer，共 36 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 anaer，共 37 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/anaer.yaml）
 proxies:
 - name: 俄罗斯联邦-001
@@ -25,6 +25,34 @@ proxies:
     headers:
       Host: cj1-e06.pages.dev
     path: /fp=chrome
+  client-fingerprint: chrome
+- name: 其他-002
+  type: vless
+  server: 104.19.52.70
+  port: 8443
+  network: ws
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  servername: edge-fef90023.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: edge-fef90023.pages.dev
+    path: /fp=chrome
+- name: 其他-003
+  type: vless
+  server: ns2.irts.lol
+  port: 443
+  network: tcp
+  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
+  servername: ns2.irts.lol
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: ns2.irts.lol
+    path: /
   client-fingerprint: chrome
 - name: 哈萨克斯坦-001
   type: vless
@@ -272,10 +300,3 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: '说明-来源: anaer.github.io/Sub'
-  type: trojan
-  server: 127.0.0.1
-  port: 443
-  password: dummy
-  udp: true
-  skip-cert-verify: true
