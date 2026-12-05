@@ -114,9 +114,8 @@ sources:
     note: 2026-10-28 实测 32% 通过(17 活)930ms；automerge 的 verified 二次清洗分支
   - name: wzmfree
     url: https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/freesub/clash.yaml
-    enabled: false
+    enabled: true
     note: 2026-10-28 实测 23% 通过(14 活)1159ms；与 anaer/passcro 同仓的新产物（镜像链按 raw 走）
-    relegated: '2026-12-04'
 
   # ── 自动补员 2026-11-07T04:38:21Z（src/refill.py cap 内补位；excluded 段不动）──
   - name: free-nodes
@@ -139,10 +138,11 @@ sources:
   # ── 自动补员 2026-12-04T04:42:59Z（src/refill.py cap 内补位；excluded 段不动）──
   - name: proxy-pool
     url: https://raw.githubusercontent.com/yongce-liu/proxy-pool/main/clash.yaml
-    enabled: true
+    enabled: false
     max_nodes: 500
     auto_added: true
     note: 补员(单轮结果,照常走降级机制) rate=60.0% alive=3 best=1557ms @2026-11-30T04:38:24Z
+    relegated: '2026-12-05'
 
 # 已评估但未纳入（改 enabled: true 即恢复）
 excluded:
