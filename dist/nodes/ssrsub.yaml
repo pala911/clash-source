@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 ssrsub，共 383 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 ssrsub，共 384 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/ssrsub.yaml）
 proxies:
 - name: 🇩🇪 机场推荐:dafei.de 德国 01
@@ -1084,7 +1084,7 @@ proxies:
   udp: true
 - name: 🇺🇸 机场推荐:dafei.de 美国 116
   type: vmess
-  server: www.shopify.com
+  server: 172.64.145.93
   port: 443
   alterId: 0
   cipher: auto
@@ -1099,18 +1099,20 @@ proxies:
   servername: guanwang.awsno.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 117
   type: vmess
-  server: 172.64.145.93
+  server: 104.18.42.163
   port: 443
-  alterId: 0
+  alterId: '0'
   cipher: auto
   network: ws
+  skip-cert-verify: false
   tls: true
+  udp: true
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   ws-opts:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-  udp: true
+  xudp: true
   servername: guanwang.awsno.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 118
   type: socks5
@@ -2847,6 +2849,23 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇧🇬 机场推荐:dafei.de 保加利亚 04
+  type: vless
+  server: assets2.plumstatic.com
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  tls: true
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /ws
+  xudp: true
+  servername: assets2.plumstatic.com
 - name: 🇦🇺 机场推荐:dafei.de 澳大利亚 01
   type: http
   server: 103.62.50.130
