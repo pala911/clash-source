@@ -115,6 +115,15 @@ proxy-groups:
   interval: 300
   timeout: 5000
   tolerance: 200
+- name: SRC-snakem982
+  type: url-test
+  use:
+  - snakem982
+  url: https://www.youtube.com/generate_204
+  expected-status: 204
+  interval: 300
+  timeout: 5000
+  tolerance: 200
 - name: SRC-leilaomi
   type: url-test
   use:
@@ -127,10 +136,10 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - SRC-anaer
   - SRC-passcro
+  - SRC-anaer
   - SRC-ruk1ng001
-  - SRC-zhuhaiuk
+  - SRC-ssrsub
   url: https://www.youtube.com/generate_204
   expected-status: 204
   interval: 120
@@ -139,10 +148,9 @@ proxy-groups:
 - name: 不稳定
   type: url-test
   use:
-  - SRCFL-anaer
+  - SRCFL-passcro
   - SRCFL-ruk1ng001
   - SRCFL-ssrsub
-  - SRCFL-zhuhaiuk
   url: https://www.youtube.com/generate_204
   expected-status: 204
   interval: 300
@@ -151,7 +159,8 @@ proxy-groups:
 - name: 备用
   type: select
   proxies: &id001
-  - SRC-ssrsub
+  - SRC-snakem982
+  - SRC-zhuhaiuk
   - SRC-leilaomi
   - 不稳定
 - name: 观察
@@ -166,6 +175,7 @@ proxy-groups:
   - SRC-zhuhaiuk
   - SRC-ssrsub
   - SRC-ruk1ng001
+  - SRC-snakem982
   - SRC-leilaomi
   url: https://www.youtube.com/generate_204
   expected-status: 204
@@ -177,6 +187,7 @@ proxy-groups:
   - FAILOVER
   - 家里路由
   - AUTO
+  - 视频
   - 备用
   - 观察
   - SRC-anaer
@@ -184,6 +195,7 @@ proxy-groups:
   - SRC-zhuhaiuk
   - SRC-ssrsub
   - SRC-ruk1ng001
+  - SRC-snakem982
   - SRC-leilaomi
 - name: Claude
   type: select
@@ -193,6 +205,7 @@ proxy-groups:
   - zhuhaiuk
   - ssrsub
   - ruk1ng001
+  - snakem982
   - leilaomi
   proxies:
   - PROXY
@@ -204,9 +217,19 @@ proxy-groups:
   - zhuhaiuk
   - ssrsub
   - ruk1ng001
+  - snakem982
   - leilaomi
   proxies:
   - PROXY
+- name: 视频
+  type: url-test
+  use:
+  - video
+  url: https://www.youtube.com/generate_204
+  expected-status: 204
+  interval: 300
+  timeout: 5000
+  tolerance: 200
 rule-providers:
   LocalAreaNetwork:
     type: http
@@ -486,11 +509,11 @@ rules:
 - RULE-SET,claude,Claude
 - DOMAIN-SUFFIX,claude.com,Claude
 - RULE-SET,gemini,Gemini
-- RULE-SET,YouTube,PROXY
-- RULE-SET,Netflix,PROXY
-- RULE-SET,ProxyMedia,PROXY
-- RULE-SET,Bahamut,PROXY
-- RULE-SET,BilibiliHMT,PROXY
+- RULE-SET,YouTube,视频
+- RULE-SET,Netflix,视频
+- RULE-SET,ProxyMedia,视频
+- RULE-SET,Bahamut,视频
+- RULE-SET,BilibiliHMT,视频
 - RULE-SET,OpenAi,PROXY
 - RULE-SET,GoogleFCM,PROXY
 - RULE-SET,Telegram,PROXY
@@ -566,6 +589,18 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
+  snakem982:
+    type: http
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/snakem982.yaml
+    path: ./providers/snakem982.yaml
+    interval: 3600
+    exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
+    health-check:
+      enable: true
+      url: https://www.youtube.com/generate_204
+      interval: 300
+      timeout: 5000
+      expected-status: 204
   leilaomi:
     type: http
     url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/leilaomi.yaml
@@ -578,10 +613,10 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  SRCFL-anaer:
+  SRCFL-passcro:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/anaer--flaky.yaml
-    path: ./providers/SRCFL-anaer.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/passcro--flaky.yaml
+    path: ./providers/SRCFL-passcro.yaml
     interval: 3600
     exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
     health-check:
@@ -614,12 +649,12 @@ proxy-providers:
       interval: 300
       timeout: 5000
       expected-status: 204
-  SRCFL-zhuhaiuk:
+  video:
     type: http
-    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/zhuhaiuk--flaky.yaml
-    path: ./providers/SRCFL-zhuhaiuk.yaml
+    url: https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/nodes/video.yaml
+    path: ./providers/video.yaml
     interval: 3600
-    exclude-filter: (?i)(推荐|广告|订阅|官网|网址|域名|加群|群|电报|telegram|t\.me|https?://|www\.|一元|试用|试看|购买|续费|到期|过期|剩余|重置|频道|@|🇨🇳CN_[0-9])
+    exclude-filter: ''
     health-check:
       enable: true
       url: https://www.youtube.com/generate_204
