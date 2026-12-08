@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 ssrsub，共 400 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 ssrsub，共 403 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/ssrsub.yaml）
 proxies:
 - name: 🇩🇪 机场推荐:dafei.de 德国 01
@@ -379,7 +379,7 @@ proxies:
   udp: true
 - name: 🇺🇸 机场推荐:dafei.de 美国 12
   type: vmess
-  server: guanwang.awsno.com
+  server: 172.67.190.164
   port: 443
   alterId: '0'
   cipher: auto
@@ -1099,16 +1099,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 111
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  sni: fan.226278.xyz
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 113
+- name: 🇺🇸 机场推荐:dafei.de 美国 110
   type: vmess
-  server: 104.18.42.163
+  server: guanwang.awsno.com
   port: 443
   alterId: '0'
   cipher: auto
@@ -1122,6 +1115,28 @@ proxies:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
   xudp: true
+  servername: guanwang.awsno.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 111
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  sni: fan.226278.xyz
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 113
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  udp: true
   servername: guanwang.awsno.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 114
   type: socks5
@@ -1268,13 +1283,23 @@ proxies:
   type: http
   server: brd.superproxy.io
   port: 44445
-  password: lloe5qsu194c
+  password: vrplcn1125fs
   skip-cert-verify: true
   tls: true
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
   udp: true
   sni: brd.superproxy.io
 - name: 🇺🇸 机场推荐:dafei.de 美国 127
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  password: 7nps29zz4w79
+  skip-cert-verify: true
+  tls: true
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.105.156.247
+  udp: true
+  sni: brd.superproxy.io
+- name: 🇺🇸 机场推荐:dafei.de 美国 128
   type: http
   server: brd.superproxy.io
   port: 44445
@@ -1282,6 +1307,16 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.209.214
+  udp: true
+  sni: brd.superproxy.io
+- name: 🇺🇸 机场推荐:dafei.de 美国 129
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  password: lloe5qsu194c
+  skip-cert-verify: true
+  tls: true
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
   udp: true
   sni: brd.superproxy.io
 - name: 🇳🇱 机场推荐:dafei.de 荷兰 01
@@ -1515,12 +1550,15 @@ proxies:
   type: vless
   server: nl.alpheratzz.org
   port: 8443
+  alpn:
+  - h2
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  skip-cert-verify: false
+  network: tcp
   tls: true
   udp: true
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  network: tcp
+  xudp: true
   servername: api-v1-6b10251e.vmagnum.win
 - name: 🇳🇱 机场推荐:dafei.de 荷兰 31
   type: vless
