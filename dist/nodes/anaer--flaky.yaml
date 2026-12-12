@@ -1,31 +1,52 @@
-# clash-source 自动生成 —— 源 anaer，被稳定性加权移出的 2 个节点
+# clash-source 自动生成 —— 源 anaer，被稳定性加权移出的 4 个节点
 # 历史可用率偏低，不参与 AUTO 自动竞速；需要时可从「备用」组手工切。
 proxies:
-- name: 其他-002
+- name: 俄罗斯联邦-001
   type: vless
-  server: 104.19.52.70
-  port: 8443
+  server: 201.51.12.98
+  port: 443
+  network: grpc
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  servername: vps3.nemnogogo.com
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+- name: 其他-001
+  type: vless
+  server: 104.26.14.111
+  port: 443
   network: ws
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  servername: edge-fef90023.pages.dev
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  servername: cj1-e06.pages.dev
   skip-cert-verify: false
   tls: true
   udp: true
   ws-opts:
     headers:
-      Host: edge-fef90023.pages.dev
+      Host: cj1-e06.pages.dev
     path: /fp=chrome
-- name: 其他-003
+  client-fingerprint: chrome
+- name: 哈萨克斯坦-001
   type: vless
-  server: ns2.irts.lol
-  port: 443
+  server: 196.198.111.166
+  port: 8443
   network: tcp
-  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
-  servername: ns2.irts.lol
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
   tls: true
   udp: true
-  ws-opts:
-    headers:
-      Host: ns2.irts.lol
-    path: /
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 哈萨克斯坦-002
+  type: vless
+  server: 196.198.111.181
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
