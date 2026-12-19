@@ -1,43 +1,16 @@
 # clash-source 自动生成 —— 移动端精简池，共 120 节点
 # 首选源先取样、其余源补满 + 按 server:port 去重；只挂 mobile.yaml 一个 provider
 proxies:
-- name: anaer_美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  type: http
-  server: 38.28.193.188
+- name: anaer_俄罗斯联邦-001
+  type: vless
+  server: 201.51.12.98
   port: 443
-  skip-cert-verify: true
-  tls: true
-- name: passcro_US_speednode_0027
-  type: http
-  server: 172.64.69.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: zhuhaiuk_HK - zhuhai.uk
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: ssrsub_🇨🇳 机场推荐:dafei.de 台湾 02
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  password: exaxgqkKkd0TAMrCxeonWg==
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+  network: grpc
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  servername: vps3.nemnogogo.com
   tls: true
   udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: anaer_荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
-  type: http
-  server: 5.255.118.82
-  port: 443
-  skip-cert-verify: true
-  tls: true
+  client-fingerprint: firefox
 - name: passcro_IT_speednode_0011
   type: ss
   server: 202.50.253.81
@@ -45,19 +18,58 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: zhuhaiuk_TH - zhuhai.uk
-  type: socks5
-  server: 102.129.139.12
-  port: 42000
-  username: 6ymFhLgB
-  password: wJEDdr08
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 01
+- name: ssrsub_🇭🇰 机场推荐:dafei.de 香港 05
+  type: anytls
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  client-fingerprint: chrome
+  password: 2902c46c8493
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  udp: true
+- name: zhuhaiuk_SG - zhuhai.uk
   type: http
-  server: 77.221.136.60
-  port: 8443
+  server: 154.26.138.78
+  port: 443
+  tls: true
+  sni: 154.26.138.78
+  skip-cert-verify: true
+- name: anaer_其他-001
+  type: vless
+  server: 104.26.14.111
+  port: 443
+  network: ws
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=chrome
+  client-fingerprint: chrome
+- name: passcro_IT_speednode_0013
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 74
+  type: http
+  server: 137.175.22.89
+  port: 443
   skip-cert-verify: true
   tls: true
   udp: true
+- name: zhuhaiuk_US - zhuhai.uk
+  type: http
+  server: 138.199.35.201
+  port: 9002
+  tls: true
+  sni: 138.199.35.201
+  skip-cert-verify: true
 - name: anaer_其他-002
   type: vless
   server: 104.19.52.70
@@ -72,30 +84,28 @@ proxies:
     headers:
       Host: edge-fef90023.pages.dev
     path: /fp=chrome
-- name: passcro_BE_speednode_0001
+- name: passcro_GB_speednode_0008
   type: http
-  server: 146.70.123.98
+  server: 212.102.63.31
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_US - zhuhai.uk
+- name: ssrsub_🇭🇰 机场推荐:dafei.de 香港 02
   type: http
-  server: 162.243.146.243
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
-  skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 02
-  type: http
-  server: 176.94.74.21
+  server: 202.85.53.25
   port: 443
   skip-cert-verify: true
-  sni: 176.94.74.21
   tls: true
   udp: true
+- name: zhuhaiuk_US - zhuhai.uk 02
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  sni: fan.365747.xyz
+  skip-cert-verify: true
 - name: anaer_其他-003
   type: vless
   server: ns2.irts.lol
@@ -110,6 +120,43 @@ proxies:
       Host: ns2.irts.lol
     path: /
   client-fingerprint: chrome
+- name: passcro_BE_speednode_0001
+  type: http
+  server: 146.70.123.98
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: ssrsub_🇭🇰 机场推荐:dafei.de 香港 01
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  password: 'null'
+  sni: fan.240104.xyz
+  tls: true
+  udp: true
+  username: 'null'
+- name: zhuhaiuk_US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.215
+  skip-cert-verify: true
+- name: anaer_哈萨克斯坦-001
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: passcro_BR_speednode_0002
   type: http
   server: 152.233.16.174
@@ -118,31 +165,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_CA - zhuhai.uk
-  type: vmess
-  server: 178.93.212.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 03
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 01
   type: http
-  server: 158.173.154.3
-  port: 9002
-  password: 'null'
+  server: 77.221.136.60
+  port: 8443
   skip-cert-verify: true
   tls: true
   udp: true
-  username: 'null'
-- name: anaer_罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: zhuhaiuk_PL - zhuhai.uk
   type: http
-  server: 193.176.84.35
-  port: 9002
-  skip-cert-verify: true
+  server: 151.115.54.133
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: www.bing.com
+  sni: 151.115.54.133
+  skip-cert-verify: true
+- name: anaer_哈萨克斯坦-002
+  type: vless
+  server: 196.198.111.181
+  port: 8443
+  network: tcp
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: passcro_DE_speednode_0003
   type: http
   server: 149.36.50.1
@@ -151,24 +201,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_US - zhuhai.uk 02
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 02
   type: http
-  server: 172.64.68.89
+  server: 176.94.74.21
   port: 443
-  tls: true
   skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 04
-  type: http
-  server: 167.172.172.190
-  port: 443
-  password: e4b72b531a2d10900519
-  skip-cert-verify: true
+  sni: 176.94.74.21
   tls: true
   udp: true
-  username: testuser1
-- name: anaer_罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+- name: zhuhaiuk_US - zhuhai.uk 04
   type: http
-  server: 193.176.84.17
+  server: 138.199.35.203
+  port: 9002
+  tls: true
+  sni: 138.199.35.203
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.35
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -180,24 +230,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_CA - zhuhai.uk 02
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 05
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 03
   type: http
-  server: 158.173.154.5
+  server: 158.173.154.3
   port: 9002
   password: 'null'
   skip-cert-verify: true
   tls: true
   udp: true
   username: 'null'
-- name: anaer_罗马尼亚-003 |1.4MB/s
+- name: zhuhaiuk_US - zhuhai.uk 05
   type: http
-  server: 193.176.84.27
+  server: 198.44.139.43
+  port: 9443
+  tls: true
+  sni: 198.44.139.43
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.17
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -210,14 +261,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_FR - zhuhai.uk
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 04
   type: http
-  server: 82.66.235.221
+  server: 167.172.172.190
   port: 443
-  username: 'null'
-  password: 'null'
+  password: e4b72b531a2d10900519
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: testuser1
+- name: zhuhaiuk_US - zhuhai.uk 07
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-003 |1.4MB/s
+  type: http
+  server: 193.176.84.27
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: passcro_DK_speednode_0006
+  type: http
+  server: 158.173.154.5
+  port: 9002
   tls: true
   skip-cert-verify: true
+  udp: true
 - name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 06
   type: http
   server: 217.92.132.233
@@ -225,6 +298,14 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: zhuhaiuk_NL - zhuhai.uk
+  type: http
+  server: 82.196.9.7
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  skip-cert-verify: true
 - name: anaer_罗马尼亚-004 |1.3MB/s
   type: http
   server: 193.176.84.36
@@ -240,12 +321,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_DE - zhuhai.uk
-  type: http
-  server: 159.69.94.125
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 08
   type: http
   server: 193.233.75.115
@@ -255,41 +330,21 @@ proxies:
   tls: true
   udp: true
   username: 'null'
+- name: zhuhaiuk_NL - zhuhai.uk 02
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 - name: anaer_罗马尼亚-005 |1.2MB/s
   type: http
   server: 193.176.84.32
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: passcro_GB_speednode_0008
-  type: http
-  server: 212.102.63.31
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: zhuhaiuk_GB - zhuhai.uk
-  type: http
-  server: 206.189.118.214
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: cebd76d6.acsnet.co
-  skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 09
-  type: http
-  server: 213.109.163.119
-  port: 443
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: anaer_罗马尼亚-006 |1.1MB/s
-  type: http
-  server: 193.176.84.40
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -301,24 +356,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_TH - zhuhai.uk 02
-  type: socks5
-  server: 103.14.164.126
-  port: 42000
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 11
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 09
   type: http
-  server: 158.173.154.2
-  port: 9002
+  server: 213.109.163.119
+  port: 443
   password: 'null'
   skip-cert-verify: true
   tls: true
-  username: 'null'
   udp: true
-- name: anaer_罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  username: 'null'
+- name: zhuhaiuk_US - zhuhai.uk 08
   type: http
-  server: 193.176.84.30
+  server: 138.199.35.214
+  port: 9002
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-006 |1.1MB/s
+  type: http
+  server: 193.176.84.40
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -330,29 +386,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_ES - zhuhai.uk
-  type: vless
-  server: 93.177.115.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 14
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 11
   type: http
-  server: 152.233.20.206
-  port: 443
-  password: None
+  server: 158.173.154.2
+  port: 9002
+  password: 'null'
   skip-cert-verify: true
   tls: true
+  username: 'null'
   udp: true
-- name: anaer_罗马尼亚-008 |1.0MB/s
+- name: zhuhaiuk_NL - zhuhai.uk 03
   type: http
-  server: 193.176.84.26
+  server: 5.255.118.82
+  port: 443
+  tls: true
+  sni: 5.255.118.82
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.30
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -364,80 +416,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: zhuhaiuk_TH - zhuhai.uk 03
-  type: socks5
-  server: 151.246.109.158
-  port: 42000
-  username: AJ3d9gJw
-  password: 1pB7HV6u
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 15
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 13
   type: http
-  server: 130.17.13.234
-  port: 8443
-  password: ''
+  server: 149.36.50.129
+  port: 443
   skip-cert-verify: true
   tls: true
-  username: ''
   udp: true
-- name: anaer_罗马尼亚-009 |1.0MB/s
+- name: zhuhaiuk_US - zhuhai.uk 09
   type: http
-  server: 193.176.84.23
+  server: 138.199.35.198
   port: 9002
+  tls: true
+  sni: 138.199.35.198
   skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: passcro_IT_speednode_0013
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: zhuhaiuk_US - zhuhai.uk 03
+- name: anaer_罗马尼亚-008 |1.0MB/s
   type: http
-  server: fan.365747.xyz
-  port: 443
-  tls: true
-  sni: fan.365747.xyz
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 18
-  type: http
-  server: 213.177.229.161
-  port: 9443
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: anaer_罗马尼亚-010 |1020KB/s
-  type: http
-  server: 193.176.84.22
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: passcro_NL_speednode_0014
-  type: http
-  server: 149.36.51.129
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: zhuhaiuk_IT - zhuhai.uk
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 19
-  type: http
-  server: 79.127.156.177
-  port: 443
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
-- name: anaer_罗马尼亚-011 |968KB/s
-  type: http
-  server: 193.176.84.37
+  server: 193.176.84.26
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -451,25 +446,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_US - zhuhai.uk 04
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 14
   type: http
-  server: 23.133.176.14
+  server: 152.233.20.206
+  port: 443
+  password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: zhuhaiuk_US - zhuhai.uk 10
+  type: http
+  server: 38.28.193.122
   port: 443
   tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 20
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  client-fingerprint: chrome
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  udp: true
-- name: anaer_罗马尼亚-012 |943KB/s
+- name: anaer_罗马尼亚-009 |1.0MB/s
   type: http
-  server: 193.176.84.34
+  server: 193.176.84.23
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -483,22 +477,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_TH - zhuhai.uk 04
-  type: socks5
-  server: 87.84.49.245
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 21
-  type: ss
-  server: 47.254.183.65
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: anaer_罗马尼亚-013 |891KB/s
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 15
   type: http
-  server: 193.176.84.31
+  server: 130.17.13.234
+  port: 8443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  username: ''
+  udp: true
+- name: zhuhaiuk_US - zhuhai.uk 11
+  type: http
+  server: 138.199.35.199
+  port: 9002
+  tls: true
+  sni: 138.199.35.199
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-010 |1020KB/s
+  type: http
+  server: 193.176.84.22
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -512,23 +509,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_TH - zhuhai.uk 05
-  type: socks5
-  server: 87.83.236.228
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 24
-  type: anytls
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  skip-cert-verify: true
-  udp: true
-  sni: de004.fjolskylduoryggisverndar.com
-- name: anaer_罗马尼亚-014 |768KB/s
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 16
   type: http
-  server: 193.176.84.24
+  server: 87.249.132.97
+  port: 9443
+  password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: zhuhaiuk_TW - zhuhai.uk
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-011 |968KB/s
+  type: http
+  server: 193.176.84.37
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -541,22 +539,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_MX - zhuhai.uk
-  type: socks5
-  server: 144.225.47.68
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 25
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: anaer_罗马尼亚-015 |731KB/s
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 17
   type: http
-  server: 193.176.84.19
+  server: 149.36.50.157
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: zhuhaiuk_US - zhuhai.uk 12
+  type: http
+  server: 138.199.35.217
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-012 |943KB/s
+  type: http
+  server: 193.176.84.34
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -569,29 +569,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_US - zhuhai.uk 05
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 18
   type: http
-  server: 71.43.26.234
-  port: 443
-  tls: true
+  server: 213.177.229.161
+  port: 9443
   skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 26
-  type: vless
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
-  client-fingerprint: firefox
-  network: grpc
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
   tls: true
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  xudp: true
-  servername: c2a3fcg.de27.hopnode.icu
-- name: anaer_罗马尼亚-016 |639KB/s
+- name: zhuhaiuk_NL - zhuhai.uk 04
   type: http
-  server: 193.176.84.20
+  server: 46.229.243.211
+  port: 443
+  tls: true
+  sni: 46.229.243.211
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-013 |891KB/s
+  type: http
+  server: 193.176.84.31
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -603,60 +597,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: zhuhaiuk_US - zhuhai.uk 06
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 19
   type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
+  server: 79.127.156.177
+  port: 443
   password: None
-  tls: true
   skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 27
+  tls: true
+  udp: true
+  username: ''
+- name: zhuhaiuk_ES - zhuhai.uk
   type: vless
-  server: 71b840t.de7.h1clayd.click
-  port: 443
-  client-fingerprint: chrome
+  server: 93.177.115.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  network: tcp
-  servername: 71b840t.de7.h1clayd.click
-- name: anaer_罗马尼亚-017 |622KB/s
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: anaer_罗马尼亚-014 |768KB/s
   type: http
-  server: 193.176.84.21
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: passcro_NN_speednode_0023
-  type: http
-  server: usgp1-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  udp: true
-- name: zhuhaiuk_TW - zhuhai.uk
-  type: anytls
-  server: a54ge.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 28
-  type: ss
-  server: 47.254.148.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: anaer_罗马尼亚-018 |586KB/s
-  type: http
-  server: 193.176.84.25
+  server: 193.176.84.24
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -668,30 +632,27 @@ proxies:
   cipher: aes-256-gcm
   password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
   udp: true
-- name: zhuhaiuk_JP - zhuhai.uk
-  type: socks5
-  server: 101.36.104.46
-  port: 10808
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 29
-  type: vless
-  server: 109.224.231.4
-  port: 443
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 20
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
   client-fingerprint: chrome
-  encryption: none
-  network: ws
-  tls: true
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  skip-cert-verify: false
+  sni: hk.catxstar.com
   udp: true
-  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
-  ws-opts:
-    headers:
-      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-      User-Agent: Mozilla/5.0 (Unknown; Linux) AppleWebKit/538.1 (KHTML, like Gecko) Chrome/v1.0.0 Safari/538.1
-    path: /vless
-  xudp: true
-  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
-- name: anaer_罗马尼亚-019 |557KB/s
+- name: zhuhaiuk_TW - zhuhai.uk 02
+  type: anytls
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-015 |731KB/s
   type: http
-  server: 193.176.84.39
+  server: 193.176.84.19
   port: 9002
   skip-cert-verify: true
   tls: true
@@ -711,101 +672,151 @@ proxies:
     short-id: fa514b83
   network: tcp
   udp: true
-- name: zhuhaiuk_JP - zhuhai.uk 02
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 30
-  type: vless
-  server: wallweb-c24d-3e0d-2uwfg2.cranl.net
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 21
+  type: ss
+  server: 47.254.183.65
   port: 443
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  tls: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
+- name: zhuhaiuk_GB - zhuhai.uk
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  skip-cert-verify: true
+  network: ws
   ws-opts:
+    path: /cdn-cgi/ws
     headers:
-      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /vless
-  xudp: true
-  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
-- name: anaer_罗马尼亚-020 |554KB/s
+      Host: uk1.connectsuite.org
+- name: anaer_罗马尼亚-016 |639KB/s
   type: http
-  server: 193.176.84.38
+  server: 193.176.84.20
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: zhuhaiuk_KR - zhuhai.uk
-  type: anytls
-  server: h1.woyaosongwaimai.top
-  port: 55014
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  udp: true
+- name: passcro_US_speednode_0027
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
   skip-cert-verify: true
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 31
+  udp: true
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 22
   type: vless
-  server: 45.86.158.205
+  server: 212.17.225.65
   port: 443
   client-fingerprint: chrome
-  encryption: none
-  network: grpc
-  reality-opts:
-    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
-    short-id: c65dcdc7948e0259
-  tls: true
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  xudp: true
-  servername: c624e4g.de22.hopnode.icu
-- name: anaer_美国-002
-  type: vmess
-  server: 172.245.106.236
-  port: 23567
-  network: http
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  skip-cert-verify: true
-  tls: false
-  udp: true
-  alterId: 0
-  cipher: auto
-- name: zhuhaiuk_SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 32
-  type: vless
-  server: 136.234.36.211
-  port: 443
-  client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
   network: tcp
   reality-opts:
-    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
-    short-id: a9dc98a7dc87a7dc
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
   tls: true
   udp: true
-  uuid: 5d843631-b0ee-4620-924d-edf15ef07345
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   xudp: true
-  servername: pawuk.belka.tv
-- name: ruk1ng001_C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_9840a946
+  servername: ger10.starmy.store
+- name: zhuhaiuk_SG - zhuhai.uk 02
+  type: http
+  server: 154.26.138.166
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: anaer_罗马尼亚-017 |622KB/s
+  type: http
+  server: 193.176.84.21
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 23
   type: ss
-  server: 43.160.157.206
-  port: 18888
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
-  skip-cert-verify: false
-  tls: false
+  server: 107.151.141.97
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: snakem982_🇧🇪 比利时 | BEL
+- name: zhuhaiuk_HK - zhuhai.uk
+  type: vless
+  server: 104.26.1.117
+  port: 443
+  uuid: bdde0eb9-62c6-4d30-ac96-ab10d8eb7939
+  tls: true
+  servername: erupencompanypdr.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ISoOMY675XVPxHG4
+    headers:
+      Host: erupencompanypdr.pages.dev
+- name: anaer_罗马尼亚-018 |586KB/s
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 24
+  type: anytls
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  skip-cert-verify: true
+  udp: true
+  sni: de004.fjolskylduoryggisverndar.com
+- name: zhuhaiuk_JP - zhuhai.uk
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: anaer_罗马尼亚-019 |557KB/s
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: ssrsub_🇩🇪 机场推荐:dafei.de 德国 25
+  type: ss
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: zhuhaiuk_JP - zhuhai.uk 02
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  username: tB4vN7qP
+  password: J5rM2xL9
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f08c300c
+  type: http
+  server: 172.64.68.89
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: leilaomi_🇺🇸 [275.8ms +/-5ms] vless-2178248670
+  type: vless
+  server: 40.27.216.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: snakem982_🇺🇸 美国 | USA
   type: vmess
-  server: 82.152.192.108
+  server: 173.232.182.168
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -813,38 +824,45 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: ruk1ng001_D🔴🇹🇭hos_dokng.com_f6281f71
-  type: socks5
-  server: 103.13.213.185
-  port: 42000
-  password: 7b2958
-  username: usercd7b
-- name: snakem982_🇨🇦 加拿大 | CAN
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: ruk1ng001_A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_8844a8e1
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
+- name: ruk1ng001_C🟠🇳🇱hos[🤖💬🔮🎮]_dokng.com_fea872d5
+  type: vless
+  server: 212.2.39.52
   port: 443
-  password: 2902c46c8493
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
   tls: true
-- name: snakem982_🇨🇦 加拿大 | CAN 2
-  type: ss
-  server: 178.93.212.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+- name: leilaomi_🇺🇸 [261.3ms +/-2ms] vless-2177093866
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: snakem982_🇧🇪 比利时 | BEL
+  type: vless
+  server: 188.191.111.47
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ruk1ng001_D🔴🇰🇷hos[📺]_dokng.com_f7be86c8
   type: socks5
   server: 121.169.46.116
@@ -852,17 +870,33 @@ proxies:
   password: ''
   skip-cert-verify: true
   username: ''
-- name: snakem982_🇨🇦 加拿大 | CAN 3
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+- name: leilaomi_🇺🇸 [263.1ms +/-2ms] vless-2180858545
+  type: vless
+  server: 40.27.216.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: snakem982_🇧🇪 比利时 | BEL 2
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ruk1ng001_U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_3492d5f7
   type: vless
   server: 187.55.160.3
@@ -874,16 +908,24 @@ proxies:
   servername: heron-glade.cdn.cachefleet.com
   tls: true
   uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
-- name: snakem982_🇨🇭 瑞士 | CHE
+- name: leilaomi_🇨🇦 [269.4ms +/-3ms] shadowsocks-2176857901
+  type: ss
+  server: 178.93.212.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: snakem982_🇨🇦 加拿大 | CAN 2
   type: vmess
-  server: 186.190.215.237
-  port: 1270
+  server: 178.93.212.168
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+  udp: true
 - name: ruk1ng001_D🔴🇨🇳hos_dokng.com_0dbed526
   type: vmess
   server: 39.108.113.127
@@ -893,32 +935,26 @@ proxies:
   network: ws
   udp: true
   uuid: c2739007-0b45-4799-8c8f-63265965d926
-- name: snakem982_🇨🇭 瑞士 | CHE 2
+- name: leilaomi_🇨🇦 [273.2ms +/-2ms] shadowsocks-2175423709
   type: ss
-  server: 178.94.213.18
+  server: 178.93.212.216
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_U⚪🇹🇼ukn[🤖💬🧩📺]_dokng.com_e811e61f
-  type: anytls
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
+  udp: true
+- name: snakem982_🇨🇭 瑞士 | CHE
+  type: vless
+  server: 178.83.209.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-- name: snakem982_🇨🇭 瑞士 | CHE 3
-  type: vmess
-  server: 178.83.209.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ruk1ng001_U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_8092ee63
   type: vless
   server: 187.55.160.9
@@ -928,67 +964,76 @@ proxies:
   servername: alder-fen.cdn.cachefleet.com
   tls: true
   uuid: d2ef6158-cbfc-4821-aac7-c162b536077a
-- name: snakem982_🇨🇭 瑞士 | CHE 4
-  type: vmess
-  server: 186.190.215.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: leilaomi_🇨🇦 [265.4ms +/-11ms] shadowsocks-2175422990
+  type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: snakem982_🇨🇭 瑞士 | CHE 2
+  type: vless
+  server: 178.83.209.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ruk1ng001_D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_093f48e2
   type: ss
   server: 3.251.64.206
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: snakem982_🇨🇭 瑞士 | CHE 5
+- name: leilaomi_🇺🇸 [305.8ms +/-1ms] vless-2184079228
+  type: vless
+  server: 173.232.182.160
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: snakem982_🇨🇭 瑞士 | CHE 3
   type: vmess
-  server: 186.190.215.48
-  port: 1270
+  server: 82.153.233.42
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: ruk1ng001_U⚪🏳️ukn[🤖💬🧩🎵]_dokng.com_443aedf1
+- name: ruk1ng001_C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_9840a946
+  type: ss
+  server: 43.160.157.206
+  port: 18888
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+  skip-cert-verify: false
+  tls: false
+  udp: true
+- name: leilaomi_🇨🇦 [331.8ms +/-2ms] vless-2176678184
   type: vless
-  server: 176.126.194.7
+  server: 178.93.212.52
   port: 52014
-  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
   flow: xtls-rprx-vision
-  network: tcp
+  tls: true
+  servername: cloudflare.com
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: snakem982_🇩🇪 德国 | DEU
-  type: ss
-  server: 151.242.31.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇱🇺hos[🤖💬🧩📺]_dokng.com_e54a67f8
-  type: vless
-  server: lu3-pool-rw.hpdata.click
-  port: 443
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU
-    short-id: 47627d90f0ae48eb
-  servername: wargaming.net
-  tls: true
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-- name: snakem982_🇩🇪 德国 | DEU 2
-  type: ss
-  server: 64.204.147.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
