@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 ssrsub，共 641 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 ssrsub，共 798 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/ssrsub.yaml）
 proxies:
 - name: 🇺🇸 机场推荐:dafei.de 美国 01
@@ -27,6 +27,13 @@ proxies:
   udp: true
 - name: 🇺🇸 机场推荐:dafei.de 美国 04
   type: http
+  server: 162.244.227.36
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 05
+  type: http
   server: dl1-us.freeconnect.link
   port: 9251
   password: freeuser1
@@ -34,13 +41,6 @@ proxies:
   tls: true
   udp: true
   username: freeuser1
-- name: 🇺🇸 机场推荐:dafei.de 美国 05
-  type: http
-  server: 162.244.227.36
-  port: 443
-  skip-cert-verify: true
-  tls: true
-  udp: true
 - name: 🇺🇸 机场推荐:dafei.de 美国 07
   type: http
   server: 24.225.10.211
@@ -199,23 +199,6 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: 🇺🇸 机场推荐:dafei.de 美国 27
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  alterId: '0'
-  cipher: auto
-  network: ws
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  xudp: true
-  servername: guanwang.awsno.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 28
   type: http
   server: 198.44.135.27
@@ -230,6 +213,22 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 30
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  network: ws
+  tls: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  udp: true
+  servername: guanwang.awsno.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 31
   type: http
   server: 68.235.56.51
@@ -247,29 +246,13 @@ proxies:
   udp: true
 - name: 🇺🇸 机场推荐:dafei.de 美国 34
   type: http
-  server: 138.199.35.216
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇺🇸 机场推荐:dafei.de 美国 35
-  type: http
-  server: 50.76.211.251
-  port: 8090
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 36
-  type: http
   server: 162.191.87.112
   port: 8443
   skip-cert-verify: true
   sni: 162.191.87.112
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 37
+- name: 🇺🇸 机场推荐:dafei.de 美国 35
   type: vmess
   server: 173.232.182.168
   port: 11371
@@ -281,7 +264,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 39
+- name: 🇺🇸 机场推荐:dafei.de 美国 37
   type: vmess
   server: 173.232.182.123
   port: 11371
@@ -293,14 +276,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 40
+- name: 🇺🇸 机场推荐:dafei.de 美国 38
   type: http
   server: fan.226278.xyz
   port: 443
   sni: fan.226278.xyz
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 41
+- name: 🇺🇸 机场推荐:dafei.de 美国 39
   type: http
   server: 50.184.176.222
   port: 8090
@@ -308,7 +291,7 @@ proxies:
   sni: 50.184.176.222
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 42
+- name: 🇺🇸 机场推荐:dafei.de 美国 40
   type: http
   server: 38.28.193.188
   port: 443
@@ -317,34 +300,32 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: 🇺🇸 机场推荐:dafei.de 美国 43
+- name: 🇺🇸 机场推荐:dafei.de 美国 41
   type: ss
   server: 76.9.109.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 44
+- name: 🇺🇸 机场推荐:dafei.de 美国 42
   type: ss
   server: 158.173.6.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 45
+- name: 🇺🇸 机场推荐:dafei.de 美国 43
   type: vmess
   server: 173.232.182.33
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: raw
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 46
+  network: tcp
+- name: 🇺🇸 机场推荐:dafei.de 美国 44
   type: vmess
   server: 76.9.109.17
   port: 1270
@@ -357,7 +338,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 47
+- name: 🇺🇸 机场推荐:dafei.de 美国 45
   type: vmess
   server: 185.155.103.6
   port: 11371
@@ -370,36 +351,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 48
-  type: http
-  server: 138.199.35.219
-  port: 9002
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇺🇸 机场推荐:dafei.de 美国 50
-  type: http
-  server: 38.28.193.39
-  port: 443
-  skip-cert-verify: true
-  sni: 38.28.193.39
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 52
-  type: http
-  server: 38.28.193.71
-  port: 443
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 54
-  type: socks5
-  server: 45.61.188.134
-  port: 44499
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 55
+- name: 🇺🇸 机场推荐:dafei.de 美国 49
   type: vless
   server: 173.232.182.160
   port: 52014
@@ -414,7 +366,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 56
+- name: 🇺🇸 机场推荐:dafei.de 美国 50
   type: ss
   server: 76.9.109.18
   port: 19999
@@ -423,34 +375,33 @@ proxies:
   skip-cert-verify: false
   tls: false
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 57
+- name: 🇺🇸 机场推荐:dafei.de 美国 51
   type: vless
   server: 76.9.109.79
   port: 52014
   client-fingerprint: random
   flow: xtls-rprx-vision
-  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 58
+- name: 🇺🇸 机场推荐:dafei.de 美国 52
   type: vmess
   server: 40.27.216.17
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 59
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 53
   type: vmess
   server: 173.232.182.161
   port: 1270
@@ -462,59 +413,35 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 60
-  type: http
-  server: 38.28.193.1
-  port: 443
-  skip-cert-verify: true
-  sni: 38.28.193.1
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 61
-  type: http
-  server: 138.199.35.203
-  port: 9002
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
-- name: 🇺🇸 机场推荐:dafei.de 美国 62
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 63
+- name: 🇺🇸 机场推荐:dafei.de 美国 55
   type: ss
   server: 158.173.4.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 64
+- name: 🇺🇸 机场推荐:dafei.de 美国 56
   type: ss
   server: 76.9.109.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 65
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
   type: ss
   server: 76.9.109.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 66
+- name: 🇺🇸 机场推荐:dafei.de 美国 58
   type: ss
   server: 62.169.132.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 67
+- name: 🇺🇸 机场推荐:dafei.de 美国 59
   type: vmess
   server: 40.27.216.26
   port: 1270
@@ -527,14 +454,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 68
+- name: 🇺🇸 机场推荐:dafei.de 美国 60
   type: ss
   server: 40.27.216.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 69
+- name: 🇺🇸 机场推荐:dafei.de 美国 61
   type: vmess
   server: 158.173.4.208
   port: 1270
@@ -546,20 +473,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 70
+- name: 🇺🇸 机场推荐:dafei.de 美国 62
   type: vmess
   server: 173.232.182.87
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 71
+- name: 🇺🇸 机场推荐:dafei.de 美国 63
   type: vmess
   server: 173.232.182.96
   port: 11371
@@ -567,36 +493,34 @@ proxies:
   cipher: auto
   skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
   network: tcp
-- name: 🇺🇸 机场推荐:dafei.de 美国 72
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 64
   type: vmess
   server: 173.232.182.143
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 73
+  network: tcp
+- name: 🇺🇸 机场推荐:dafei.de 美国 65
   type: vmess
   server: 173.232.182.150
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 74
+- name: 🇺🇸 机场推荐:dafei.de 美国 66
   type: vmess
   server: 173.232.182.132
   port: 11371
@@ -608,28 +532,28 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 75
+- name: 🇺🇸 机场推荐:dafei.de 美国 67
   type: ss
   server: 158.173.6.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 76
+- name: 🇺🇸 机场推荐:dafei.de 美国 68
   type: ss
   server: 76.9.109.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 77
+- name: 🇺🇸 机场推荐:dafei.de 美国 69
   type: ss
   server: 76.9.109.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 78
+- name: 🇺🇸 机场推荐:dafei.de 美国 70
   type: vmess
   server: 76.9.109.33
   port: 11371
@@ -642,60 +566,58 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 79
+- name: 🇺🇸 机场推荐:dafei.de 美国 71
   type: ss
   server: 40.27.216.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 80
+- name: 🇺🇸 机场推荐:dafei.de 美国 72
   type: ss
   server: 40.27.216.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 81
+- name: 🇺🇸 机场推荐:dafei.de 美国 73
   type: ss
   server: 40.27.216.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 82
+- name: 🇺🇸 机场推荐:dafei.de 美国 74
   type: ss
   server: 40.27.216.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 83
+- name: 🇺🇸 机场推荐:dafei.de 美国 75
   type: vmess
   server: 40.27.216.6
   port: 11371
   alterId: 0
   cipher: auto
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 84
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 76
   type: vmess
   server: 40.27.216.53
   port: 1270
   alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 85
+- name: 🇺🇸 机场推荐:dafei.de 美国 77
   type: vmess
   server: 40.27.216.78
   port: 11371
@@ -708,7 +630,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 86
+- name: 🇺🇸 机场推荐:dafei.de 美国 78
   type: vmess
   server: 176.126.194.15
   port: 11371
@@ -720,7 +642,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 87
+- name: 🇺🇸 机场推荐:dafei.de 美国 79
   type: vmess
   server: 176.126.194.17
   port: 1270
@@ -732,19 +654,20 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 88
+- name: 🇺🇸 机场推荐:dafei.de 美国 80
   type: vmess
   server: 176.126.194.6
   port: 11371
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
   network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 89
+- name: 🇺🇸 机场推荐:dafei.de 美国 81
   type: vmess
   server: 176.126.194.33
   port: 11371
@@ -756,29 +679,29 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 90
+- name: 🇺🇸 机场推荐:dafei.de 美国 82
   type: vless
   server: 173.232.182.97
   port: 52014
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 91
+- name: 🇺🇸 机场推荐:dafei.de 美国 83
   type: http
   server: 209.148.53.153
   port: 8090
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 92
+- name: 🇺🇸 机场推荐:dafei.de 美国 84
   type: vless
   server: 173.232.182.115
   port: 52014
@@ -793,68 +716,52 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 93
-  type: vless
-  server: 173.232.182.16
-  port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 94
+- name: 🇺🇸 机场推荐:dafei.de 美国 85
   type: vless
   server: 176.126.194.16
   port: 52014
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 95
+- name: 🇺🇸 机场推荐:dafei.de 美国 86
   type: vless
   server: 40.27.216.34
   port: 52014
-  client-fingerprint: chrome
-  encryption: none
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 96
+- name: 🇺🇸 机场推荐:dafei.de 美国 87
   type: vless
   server: 40.27.216.43
   port: 52014
   client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 97
+- name: 🇺🇸 机场推荐:dafei.de 美国 88
   type: vless
   server: 40.27.216.70
   port: 52014
@@ -870,7 +777,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 98
+- name: 🇺🇸 机场推荐:dafei.de 美国 89
   type: vless
   server: 40.27.216.79
   port: 52014
@@ -886,19 +793,18 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 99
+- name: 🇺🇸 机场推荐:dafei.de 美国 90
   type: vmess
   server: 40.27.216.69
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 100
+- name: 🇺🇸 机场推荐:dafei.de 美国 91
   type: vmess
   server: 158.173.4.8
   port: 1270
@@ -910,14 +816,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 101
+- name: 🇺🇸 机场推荐:dafei.de 美国 92
   type: ss
   server: 185.155.103.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 103
+- name: 🇺🇸 机场推荐:dafei.de 美国 94
   type: vless
   server: 173.232.182.169
   port: 52014
@@ -931,7 +837,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 104
+- name: 🇺🇸 机场推荐:dafei.de 美国 95
   type: vless
   server: 173.232.182.52
   port: 52014
@@ -946,28 +852,29 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 105
+- name: 🇺🇸 机场推荐:dafei.de 美国 96
   type: vless
   server: 173.232.182.43
   port: 52014
   client-fingerprint: random
   flow: xtls-rprx-vision
-  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 106
+- name: 🇺🇸 机场推荐:dafei.de 美国 97
   type: vless
   server: 173.232.182.34
   port: 52014
   client-fingerprint: random
+  encryption: none
   flow: xtls-rprx-vision
-  network: raw
+  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
@@ -976,43 +883,43 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 107
+- name: 🇺🇸 机场推荐:dafei.de 美国 98
   type: vless
   server: 173.232.182.88
   port: 52014
   client-fingerprint: random
   flow: xtls-rprx-vision
-  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 108
+- name: 🇺🇸 机场推荐:dafei.de 美国 99
   type: ss
   server: 185.122.130.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 109
+- name: 🇺🇸 机场推荐:dafei.de 美国 100
   type: ss
   server: 185.155.103.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 110
+- name: 🇺🇸 机场推荐:dafei.de 美国 101
   type: ss
   server: 76.9.109.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 111
+- name: 🇺🇸 机场推荐:dafei.de 美国 102
   type: vmess
   server: 173.232.182.116
   port: 1270
@@ -1024,7 +931,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 112
+- name: 🇺🇸 机场推荐:dafei.de 美国 103
   type: vmess
   server: 173.232.182.159
   port: 11371
@@ -1032,11 +939,10 @@ proxies:
   cipher: auto
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 113
+- name: 🇺🇸 机场推荐:dafei.de 美国 104
   type: vmess
   server: 62.169.132.8
   port: 1270
@@ -1049,7 +955,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 114
+- name: 🇺🇸 机场推荐:dafei.de 美国 105
   type: vmess
   server: 76.9.109.53
   port: 1270
@@ -1061,7 +967,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 115
+- name: 🇺🇸 机场推荐:dafei.de 美国 106
   type: vmess
   server: 173.232.182.179
   port: 1270
@@ -1074,19 +980,20 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 116
+- name: 🇺🇸 机场推荐:dafei.de 美国 107
   type: vmess
   server: 76.9.109.69
   port: 11371
   alterId: 0
   cipher: auto
-  skip-cert-verify: true
+  network: tcp
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 117
+- name: 🇺🇸 机场推荐:dafei.de 美国 108
   type: vless
   server: 173.232.182.25
   port: 52014
@@ -1101,22 +1008,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 118
+- name: 🇺🇸 机场推荐:dafei.de 美国 109
   type: vless
   server: 176.126.194.34
   port: 52014
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+  xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 119
+- name: 🇺🇸 机场推荐:dafei.de 美国 110
   type: vless
   server: 173.232.182.61
   port: 52014
@@ -1132,7 +1039,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 120
+- name: 🇺🇸 机场推荐:dafei.de 美国 111
   type: vless
   server: 173.232.182.7
   port: 52014
@@ -1147,7 +1054,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 121
+- name: 🇺🇸 机场推荐:dafei.de 美国 112
   type: vmess
   server: 76.9.109.78
   port: 11371
@@ -1163,7 +1070,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 122
+- name: 🇺🇸 机场推荐:dafei.de 美国 113
   type: vmess
   server: 173.232.182.152
   port: 1270
@@ -1176,7 +1083,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 123
+- name: 🇺🇸 机场推荐:dafei.de 美国 114
   type: vmess
   server: 173.232.182.51
   port: 11371
@@ -1189,7 +1096,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 124
+- name: 🇺🇸 机场推荐:dafei.de 美国 115
   type: ss
   server: 40.27.216.18
   port: 19999
@@ -1198,7 +1105,7 @@ proxies:
   skip-cert-verify: true
   tls: false
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 125
+- name: 🇺🇸 机场推荐:dafei.de 美国 116
   type: vmess
   server: 76.9.109.6
   port: 11371
@@ -1211,20 +1118,18 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 126
+- name: 🇺🇸 机场推荐:dafei.de 美国 117
   type: vmess
   server: 173.232.182.105
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 127
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 118
   type: vless
   server: 185.122.130.16
   port: 52014
@@ -1238,7 +1143,22 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 128
+- name: 🇺🇸 机场推荐:dafei.de 美国 119
+  type: vless
+  server: 185.122.130.25
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 120
   type: vless
   server: 40.27.216.25
   port: 52014
@@ -1252,7 +1172,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 129
+- name: 🇺🇸 机场推荐:dafei.de 美国 121
   type: vmess
   server: 40.27.216.60
   port: 11371
@@ -1265,30 +1185,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 130
-  type: http
-  server: 38.95.111.226
-  port: 9443
-  password: ''
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
-- name: 🇺🇸 机场推荐:dafei.de 美国 131
+- name: 🇺🇸 机场推荐:dafei.de 美国 123
   type: http
   server: 45.150.164.18
   port: 8443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 132
+- name: 🇺🇸 机场推荐:dafei.de 美国 124
   type: ss
   server: 40.27.216.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 133
+- name: 🇺🇸 机场推荐:dafei.de 美国 125
   type: vless
   server: 76.9.109.25
   port: 52014
@@ -1304,69 +1215,65 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 134
+- name: 🇺🇸 机场推荐:dafei.de 美国 126
   type: vmess
   server: 76.9.109.71
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 135
+- name: 🇺🇸 机场推荐:dafei.de 美国 127
   type: vmess
   server: 173.232.182.26
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 136
+- name: 🇺🇸 机场推荐:dafei.de 美国 128
   type: vmess
   server: 173.232.182.15
   port: 11371
   alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 137
+- name: 🇺🇸 机场推荐:dafei.de 美国 129
   type: ss
   server: 76.9.109.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 138
+- name: 🇺🇸 机场推荐:dafei.de 美国 130
   type: vless
   server: 173.232.182.79
   port: 52014
   client-fingerprint: random
-  encryption: none
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 139
+- name: 🇺🇸 机场推荐:dafei.de 美国 131
   type: vless
   server: 173.232.182.178
   port: 52014
@@ -1381,7 +1288,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 140
+- name: 🇺🇸 机场推荐:dafei.de 美国 132
   type: vless
   server: 185.155.103.207
   port: 52014
@@ -1396,7 +1303,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 141
+- name: 🇺🇸 机场推荐:dafei.de 美国 133
   type: vless
   server: 173.232.182.133
   port: 52014
@@ -1411,7 +1318,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 142
+- name: 🇺🇸 机场推荐:dafei.de 美国 134
   type: vless
   server: 40.27.216.7
   port: 52014
@@ -1426,11 +1333,106 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 143
+- name: 🇺🇸 机场推荐:dafei.de 美国 135
   type: vmess
   server: 173.232.182.98
   port: 1270
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 136
+  type: vmess
+  server: 173.232.182.78
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 137
+  type: vmess
+  server: 173.232.182.60
+  port: 11371
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+- name: 🇺🇸 机场推荐:dafei.de 美国 138
+  type: vmess
+  server: 173.232.182.6
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 139
+  type: vmess
+  server: 76.9.109.15
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 140
+  type: vmess
+  server: 193.151.160.15
+  port: 11371
   alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 141
+  type: vmess
+  server: 76.9.109.60
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 142
+  type: vmess
+  server: 139.64.165.128
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 143
+  type: vmess
+  server: 158.173.6.208
+  port: 1270
+  alterId: 0
   cipher: auto
   network: tcp
   skip-cert-verify: false
@@ -1441,186 +1443,93 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 144
   type: vmess
-  server: 173.232.182.78
-  port: 11371
-  alterId: 0
+  server: 62.169.132.208
+  port: 1270
+  alterId: '0'
   cipher: auto
-  skip-cert-verify: true
+  network: tcp
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 145
   type: vmess
-  server: 173.232.182.60
+  server: 173.232.182.42
   port: 11371
   alterId: 0
   cipher: auto
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
 - name: 🇺🇸 机场推荐:dafei.de 美国 146
-  type: vmess
-  server: 173.232.182.6
-  port: 11371
-  alterId: 0
-  cipher: auto
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 147
-  type: vmess
-  server: 76.9.109.15
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 148
-  type: vmess
-  server: 193.151.160.15
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 149
-  type: vmess
-  server: 76.9.109.60
-  port: 11371
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 150
-  type: vmess
-  server: 139.64.165.128
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 151
-  type: vmess
-  server: 158.173.6.208
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 152
-  type: vmess
-  server: 62.169.132.208
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 153
-  type: vmess
-  server: 173.232.182.42
-  port: 11371
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 154
   type: vmess
   server: 173.232.182.62
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 155
+- name: 🇺🇸 机场推荐:dafei.de 美国 147
   type: vmess
   server: 40.27.216.33
   port: 11371
   alterId: 0
   cipher: auto
-  skip-cert-verify: true
+  network: tcp
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 156
+- name: 🇺🇸 机场推荐:dafei.de 美国 148
   type: vmess
   server: 173.232.182.107
   port: 1270
   alterId: 0
   cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
   network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 157
+- name: 🇺🇸 机场推荐:dafei.de 美国 149
   type: vmess
   server: 40.27.216.24
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 158
+- name: 🇺🇸 机场推荐:dafei.de 美国 150
   type: vmess
   server: 76.9.109.62
   port: 1270
   alterId: 0
   cipher: auto
-  skip-cert-verify: true
+  network: tcp
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 159
+- name: 🇺🇸 机场推荐:dafei.de 美国 151
   type: vless
   server: 76.9.109.61
   port: 52014
@@ -1635,23 +1544,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 160
+- name: 🇺🇸 机场推荐:dafei.de 美国 152
   type: vless
   server: 40.27.216.16
   port: 52014
   client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 161
+- name: 🇺🇸 机场推荐:dafei.de 美国 153
   type: vless
   server: 173.232.182.151
   port: 52014
@@ -1667,49 +1575,32 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 165
+- name: 🇺🇸 机场推荐:dafei.de 美国 156
   type: vmess
   server: 173.232.182.69
   port: 11371
   alterId: '0'
   cipher: auto
-  network: tcp
+  network: raw
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 166
+- name: 🇺🇸 机场推荐:dafei.de 美国 157
   type: vmess
   server: 76.9.109.26
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  udp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 167
-  type: http
-  server: 173.42.49.102
-  port: 8090
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 168
-  type: http
-  server: 149.22.88.65
-  port: 443
-  password: None
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 169
+- name: 🇺🇸 机场推荐:dafei.de 美国 158
   type: vless
   server: 76.9.109.52
   port: 52014
@@ -1723,42 +1614,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 170
-  type: vless
-  server: 76.9.109.34
-  port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 171
-  type: vless
-  server: u9.0k0.ccwu.cc
-  port: 443
-  alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  tls: true
-  udp: true
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  xudp: true
-  servername: u9.0k0.ccwu.cc
-- name: 🇺🇸 机场推荐:dafei.de 美国 172
-  type: ss
-  server: 69.10.173.62
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 机场推荐:dafei.de 美国 173
+- name: 🇺🇸 机场推荐:dafei.de 美国 159
   type: vless
   server: 185.155.103.7
   port: 52014
@@ -1773,7 +1629,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 174
+- name: 🇺🇸 机场推荐:dafei.de 美国 160
   type: vless
   server: 76.9.109.16
   port: 52014
@@ -1789,7 +1645,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 175
+- name: 🇺🇸 机场推荐:dafei.de 美国 161
   type: vless
   server: 76.9.109.43
   port: 52014
@@ -1805,7 +1661,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 176
+- name: 🇺🇸 机场推荐:dafei.de 美国 162
   type: vless
   server: 173.232.182.142
   port: 52014
@@ -1820,7 +1676,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇺🇸 机场推荐:dafei.de 美国 177
+- name: 🇺🇸 机场推荐:dafei.de 美国 163
   type: vless
   server: 72.56.41.129
   port: 443
@@ -1835,7 +1691,7 @@ proxies:
   uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
   xudp: true
   servername: usa4.nfnpx.online
-- name: 🇺🇸 机场推荐:dafei.de 美国 178
+- name: 🇺🇸 机场推荐:dafei.de 美国 164
   type: vmess
   server: 173.232.182.141
   port: 11371
@@ -1846,17 +1702,453 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
-- name: 🇺🇸 机场推荐:dafei.de 美国 179
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 165
   type: vmess
   server: 173.232.182.134
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 机场推荐:dafei.de 美国 167
+  type: ss
+  server: 40.27.216.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 168
+  type: vmess
+  server: 76.9.109.44
+  port: 1270
+  alterId: 0
+  cipher: auto
   network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 169
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 170
+  type: anytls
+  server: taiji.lol
+  port: 27456
+  alpn:
+  - h2
+  - http/1.1
+  password: 06def026-5c0e-4161-b983-54c1d700964b
+  skip-cert-verify: true
+  udp: true
+  sni: taiji.lol
+- name: 🇺🇸 机场推荐:dafei.de 美国 171
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 172
+  type: http
+  server: 138.199.35.207
+  port: 9002
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: 🇺🇸 机场推荐:dafei.de 美国 173
+  type: http
+  server: 138.199.35.220
+  port: 9002
+  skip-cert-verify: true
+  sni: 138.199.35.220
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 174
+  type: http
+  server: 138.199.35.197
+  port: 9002
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: 🇺🇸 机场推荐:dafei.de 美国 175
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  password: 'null'
+  sni: fan.365747.xyz
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 176
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  password: 75bPoRcB
+  username: JzufiJ62
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 177
+  type: socks5
+  server: 23.230.200.136
+  port: 62000
+  password: tta09q3b
+  username: uqywawrz
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 178
+  type: http
+  server: fan.596189.xyz
+  port: 443
+  sni: fan.596189.xyz
+  tls: true
+  udp: true
+  username: bnVsbDpudWxs
+- name: 🇺🇸 机场推荐:dafei.de 美国 179
+  type: vmess
+  server: 176.126.194.26
+  port: 1270
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 180
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 181
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 182
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 183
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  alterId: '0'
+  cipher: auto
+  network: ws
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  xudp: true
+  servername: guanwang.awsno.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 184
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 185
+  type: vless
+  server: bbbbbb.1111-08.ccwu.cc
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  servername: bbbbbb.1111-08.ccwu.cc
+- name: 🇺🇸 机场推荐:dafei.de 美国 186
+  type: http
+  server: 149.22.88.65
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 187
+  type: http
+  server: 138.199.35.217
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 188
+  type: vless
+  server: bb.1111-08.ccwu.cc
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xudp: true
+  servername: bb.1111-08.ccwu.cc
+- name: 🇺🇸 机场推荐:dafei.de 美国 189
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇺🇸 机场推荐:dafei.de 美国 190
+  type: vless
+  server: rrr.260920-006.ccwu.cc
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  servername: rrr.260920-006.ccwu.cc
+- name: 🇺🇸 机场推荐:dafei.de 美国 191
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇺🇸 机场推荐:dafei.de 美国 192
+  type: vless
+  server: ssss.22299999.xyz
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  encryption: none
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xudp: true
+  servername: ssss.22299999.xyz
+- name: 🇺🇸 机场推荐:dafei.de 美国 193
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇺🇸 机场推荐:dafei.de 美国 194
+  type: http
+  server: 38.28.185.166
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 195
+  type: vless
+  server: r.r0-4.cc.cd
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  servername: r.r0-4.cc.cd
+- name: 🇺🇸 机场推荐:dafei.de 美国 196
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 197
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 198
+  type: vless
+  server: 76.9.109.70
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 199
+  type: vmess
+  server: 40.27.216.42
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 200
+  type: vmess
+  server: 40.27.216.15
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 201
+  type: vmess
+  server: 50.3.39.42
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 202
+  type: vless
+  server: 173.232.182.70
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 203
+  type: vmess
+  server: 40.27.216.8
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 204
+  type: vless
+  server: 173.232.182.124
+  port: 52014
+  client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇺🇸 机场推荐:dafei.de 美国 205
+  type: vless
+  server: 76.9.109.7
+  port: 52014
+  client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - name: 🇫🇷 机场推荐:dafei.de 法国 01
   type: http
   server: 217.181.201.254
@@ -1901,10 +2193,10 @@ proxies:
   server: fr012.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: fr012.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
 - name: 🇫🇷 机场推荐:dafei.de 法国 08
   type: http
   server: 103.82.101.43
@@ -1929,36 +2221,28 @@ proxies:
   udp: true
 - name: 🇫🇷 机场推荐:dafei.de 法国 11
   type: http
-  server: 141.94.16.4
-  port: 443
-  skip-cert-verify: true
-  sni: 141.94.16.4
-  tls: true
-  udp: true
-- name: 🇫🇷 机场推荐:dafei.de 法国 12
-  type: http
   server: 84.235.228.156
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇫🇷 机场推荐:dafei.de 法国 13
+- name: 🇫🇷 机场推荐:dafei.de 法国 12
   type: http
   server: 213.139.9.142
   port: 9443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇫🇷 机场推荐:dafei.de 法国 14
+- name: 🇫🇷 机场推荐:dafei.de 法国 13
   type: http
   server: fr007.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: fr007.freeconnect.link
-- name: 🇫🇷 机场推荐:dafei.de 法国 17
+  tls: true
+  udp: true
+  username: freeuser1
+- name: 🇫🇷 机场推荐:dafei.de 法国 16
   type: http
   server: 103.82.101.44
   port: 443
@@ -1966,24 +2250,16 @@ proxies:
   sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
   tls: true
   udp: true
-- name: 🇫🇷 机场推荐:dafei.de 法国 19
+- name: 🇫🇷 机场推荐:dafei.de 法国 18
   type: http
   server: fr003.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: fr003.freeconnect.link
-- name: 🇫🇷 机场推荐:dafei.de 法国 20
-  type: http
-  server: 80.15.99.54
-  port: 8090
-  skip-cert-verify: true
-  sni: 80.15.99.54
   tls: true
   udp: true
-- name: 🇫🇷 机场推荐:dafei.de 法国 22
+  username: freeuser1
+- name: 🇫🇷 机场推荐:dafei.de 法国 20
   type: http
   server: 82.66.235.221
   port: 443
@@ -1992,7 +2268,7 @@ proxies:
   tls: true
   udp: true
   username: 'null'
-- name: 🇫🇷 机场推荐:dafei.de 法国 23
+- name: 🇫🇷 机场推荐:dafei.de 法国 21
   type: http
   server: 83.206.1.225
   port: 8090
@@ -2001,6 +2277,29 @@ proxies:
   tls: true
   udp: true
   username: 'null'
+- name: 🇫🇷 机场推荐:dafei.de 法国 22
+  type: socks5
+  server: 144.56.22.78
+  port: 42000
+  password: Zn5mR7vA
+  username: L8wP3kQx
+  udp: true
+- name: 🇫🇷 机场推荐:dafei.de 法国 23
+  type: http
+  server: fr017.freeconnect.link
+  port: 9251
+  password: freeuser1
+  tls: true
+  username: freeuser1
+  udp: true
+  sni: fr017.freeconnect.link
+- name: 🇫🇷 机场推荐:dafei.de 法国 24
+  type: http
+  server: 82.64.255.151
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
 - name: 🇸🇬 机场推荐:dafei.de 新加坡 01
   type: http
   server: 154.26.139.24
@@ -2008,6 +2307,15 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 02
+  type: http
+  server: 149.88.99.209
+  port: 9443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
 - name: 🇸🇬 机场推荐:dafei.de 新加坡 03
   type: http
   server: 156.146.56.97
@@ -2086,14 +2394,59 @@ proxies:
   type: vmess
   server: 155.117.141.17
   port: 1270
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  skip-cert-verify: true
+  network: tcp
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 13
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  password: c0a34a
+  username: usereb7d
+  udp: true
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 14
+  type: http
+  server: 154.26.138.78
+  port: 443
+  skip-cert-verify: true
+  sni: 154.26.138.78
+  tls: true
+  udp: true
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 15
+  type: http
+  server: 154.26.138.233
+  port: 443
+  skip-cert-verify: true
+  sni: 154.26.138.233
+  tls: true
+  udp: true
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 16
+  type: http
+  server: 154.26.139.27
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇸🇬 机场推荐:dafei.de 新加坡 17
+  type: vless
+  server: 84.32.23.68
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE
+    short-id: 737ab25e7b629964
+  tls: true
+  udp: true
+  uuid: 432a6c28-d3f3-4738-9324-a94141ae01f4
+  servername: erast-gold.ru
 - name: 🇳🇱 机场推荐:dafei.de 荷兰 01
   type: http
   server: 185.246.153.42
@@ -2107,10 +2460,10 @@ proxies:
   server: nl228.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: nl228.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
 - name: 🇳🇱 机场推荐:dafei.de 荷兰 03
   type: http
   server: 185.140.209.235
@@ -2168,16 +2521,14 @@ proxies:
   server: 164.5.225.144
   port: 443
   client-fingerprint: firefox
-  encryption: none
-  network: xhttp
   reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
   tls: true
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
-  servername: ba59b8x.nl9.hopnode.icu
+  network: tcp
+  servername: 55661dt.nl9.hopnode.icu
 - name: 🇳🇱 机场推荐:dafei.de 荷兰 10
   type: http
   server: 103.97.88.154
@@ -2186,22 +2537,21 @@ proxies:
   sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
   tls: true
   udp: true
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 12
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 11
   type: vless
   server: 164.5.225.125
   port: 443
   client-fingerprint: firefox
-  encryption: none
-  network: tcp
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
+  network: tcp
   servername: 55661dt.nl9.hopnode.icu
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 13
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 12
   type: vless
   server: 15b171g.nl7.h1clayd.click
   port: 443
@@ -2210,27 +2560,19 @@ proxies:
   reality-opts:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
+  skip-cert-verify: false
   tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   servername: 15b171g.nl7.h1clayd.click
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 14
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 13
   type: http
   server: 51.158.243.91
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 15
-  type: http
-  server: 51.159.225.197
-  port: 19362
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 16
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 14
   type: http
   server: 5.2.73.112
   port: 443
@@ -2239,14 +2581,7 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 17
-  type: http
-  server: 89.150.35.94
-  port: 443
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 18
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 15
   type: vless
   server: 199.19.77.87
   port: 443
@@ -2255,27 +2590,12 @@ proxies:
   reality-opts:
     public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
     short-id: fc8e5fe34703dbb7
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   servername: a5f590g.nl26.hopnode.icu
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 19
-  type: vless
-  server: 178.217.98.139
-  port: 443
-  client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  tls: true
-  udp: true
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  xudp: true
-  servername: dzen.ru
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 20
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 16
   type: vless
   server: 194.58.71.127
   port: 3746
@@ -2291,20 +2611,102 @@ proxies:
   uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
   xudp: true
   servername: e1.vertexcdn.top
-- name: 🇳🇱 机场推荐:dafei.de 荷兰 22
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 17
   type: vless
-  server: 138.16.177.10
-  port: 3746
-  client-fingerprint: edge
+  server: 13.141.51.162
+  port: 443
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  network: tcp
+  servername: 55661dt.nl9.hopnode.icu
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 18
+  type: http
+  server: 161.129.60.66
+  port: 9443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 23
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 24
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 25
+  type: vless
+  server: 216.24.57.1
+  port: 2095
+  network: ws
+  tls: false
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  ws-opts:
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    path: /
+    v2ray-http-upgrade: true
+  udp: true
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 26
+  type: http
+  server: 51.159.225.196
+  port: 23856
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 27
+  type: http
+  server: 51.159.225.197
+  port: 19362
+  password: 'null'
+  skip-cert-verify: true
+  sni: 51.159.225.197
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 28
+  type: http
+  server: 84.17.47.150
+  port: 9002
+  skip-cert-verify: true
+  sni: 84.17.47.150
+  tls: true
+  udp: true
+- name: 🇳🇱 机场推荐:dafei.de 荷兰 29
+  type: vless
+  server: 185.113.10.135
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
   network: tcp
   reality-opts:
-    public-key: llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU
-    short-id: 389af57d691b338b
+    public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
+    short-id: '58'
+    support-x25519mlkem768: true
   tls: true
   udp: true
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  servername: e3.vertexcdn.top
+  uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae
+  xudp: true
+  servername: g.co
 - name: 🇷🇺 机场推荐:dafei.de 俄罗斯 01
   type: http
   server: 178.219.43.226
@@ -2320,13 +2722,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 机场推荐:dafei.de 意大利 04
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 05
   type: http
   server: 185.183.105.146
   port: 443
@@ -2334,7 +2729,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 06
+- name: 🇮🇹 机场推荐:dafei.de 意大利 05
   type: http
   server: 185.183.105.130
   port: 443
@@ -2342,35 +2737,35 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 07
+- name: 🇮🇹 机场推荐:dafei.de 意大利 06
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 08
+- name: 🇮🇹 机场推荐:dafei.de 意大利 07
   type: ss
   server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 09
+- name: 🇮🇹 机场推荐:dafei.de 意大利 08
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 10
+- name: 🇮🇹 机场推荐:dafei.de 意大利 09
   type: ss
   server: 202.50.253.27
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 11
+- name: 🇮🇹 机场推荐:dafei.de 意大利 10
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -2379,93 +2774,57 @@ proxies:
   skip-cert-verify: false
   tls: false
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 12
+- name: 🇮🇹 机场推荐:dafei.de 意大利 11
   type: http
   server: 93.42.177.250
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 13
-  type: vless
-  server: 202.50.253.106
-  port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  servername: cloudflare.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 14
+- name: 🇮🇹 机场推荐:dafei.de 意大利 12
   type: ss
   server: 202.50.253.54
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 15
+- name: 🇮🇹 机场推荐:dafei.de 意大利 13
   type: ss
   server: 202.50.253.18
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 16
-  type: ss
-  server: 202.50.253.108
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 17
+- name: 🇮🇹 机场推荐:dafei.de 意大利 14
   type: vmess
   server: 202.50.253.6
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 18
+- name: 🇮🇹 机场推荐:dafei.de 意大利 15
   type: vmess
   server: 202.50.253.42
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 19
+- name: 🇮🇹 机场推荐:dafei.de 意大利 16
   type: vless
   server: 202.50.253.25
   port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  servername: cloudflare.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 20
-  type: vless
-  server: 202.50.253.133
-  port: 52014
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  network: tcp
+  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
@@ -2474,7 +2833,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 21
+- name: 🇮🇹 机场推荐:dafei.de 意大利 17
+  type: vless
+  server: 202.50.253.133
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  servername: cloudflare.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 18
   type: vmess
   server: 202.50.253.132
   port: 11371
@@ -2487,52 +2861,38 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 22
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 23
-  type: ss
-  server: 202.50.253.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 24
+- name: 🇮🇹 机场推荐:dafei.de 意大利 19
   type: vmess
   server: 202.50.253.15
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 25
+- name: 🇮🇹 机场推荐:dafei.de 意大利 20
   type: vmess
   server: 202.50.253.105
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 26
+- name: 🇮🇹 机场推荐:dafei.de 意大利 21
   type: ss
   server: 202.50.253.47
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 机场推荐:dafei.de 意大利 27
+- name: 🇮🇹 机场推荐:dafei.de 意大利 22
   type: vless
   server: 202.50.253.16
   port: 52014
@@ -2547,7 +2907,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 28
+- name: 🇮🇹 机场推荐:dafei.de 意大利 23
   type: vless
   server: 202.50.253.7
   port: 52014
@@ -2562,7 +2922,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇮🇹 机场推荐:dafei.de 意大利 29
+- name: 🇮🇹 机场推荐:dafei.de 意大利 24
   type: vless
   server: 202.50.253.142
   port: 52014
@@ -2577,15 +2937,200 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 25
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 26
+  type: ss
+  server: 202.50.253.36
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 28
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 29
+  type: vmess
+  server: 185.164.175.51
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 30
+  type: vmess
+  server: 202.50.253.24
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 31
+  type: vmess
+  server: 202.50.253.141
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 32
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 33
+  type: vmess
+  server: 202.50.253.33
+  port: 11371
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 34
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 35
+  type: vmess
+  server: 185.164.175.144
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 36
+  type: ss
+  server: 91.201.65.122
+  port: 9039
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 37
+  type: ss
+  server: 91.201.65.122
+  port: 9050
+  cipher: aes-256-cfb
+  password: FG5ddLsMPbV5CutE
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 38
+  type: ss
+  server: 91.201.65.122
+  port: 9053
+  cipher: aes-256-cfb
+  password: SBM7R883jBmnqe6C
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 39
+  type: ss
+  server: 91.201.65.122
+  port: 9074
+  cipher: aes-256-cfb
+  password: p5wSkb2uM3pKSS3j
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 40
+  type: ss
+  server: 91.201.65.122
+  port: 9059
+  cipher: aes-256-cfb
+  password: 9XwYyZsK8SNzQDtY
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 41
+  type: ss
+  server: 91.201.65.122
+  port: 9092
+  cipher: aes-256-cfb
+  password: TyNkGmp9hs6eGpDK
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 42
+  type: ss
+  server: 91.201.65.122
+  port: 9002
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 43
+  type: ss
+  server: 91.201.65.122
+  port: 9097
+  cipher: aes-256-cfb
+  password: Sn5B7jTqr76aCJT8
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 44
+  type: vless
+  server: 202.50.253.43
+  port: 52014
+  client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇮🇹 机场推荐:dafei.de 意大利 45
+  type: ss
+  server: 202.50.253.144
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 机场推荐:dafei.de 意大利 46
+  type: ss
+  server: 202.50.253.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇷 机场推荐:dafei.de 土耳其 01
   type: http
   server: br4-tr.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: br4-tr.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
 - name: 🇹🇷 机场推荐:dafei.de 土耳其 02
   type: http
   server: br3-tr.freeconnect.link
@@ -2625,7 +3170,6 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
@@ -2636,10 +3180,10 @@ proxies:
   server: ma1-gb.freeconnect.link
   port: 9251
   password: freeuser1
-  tls: true
-  username: freeuser1
-  udp: true
   sni: ma1-gb.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
 - name: 🇬🇧 机场推荐:dafei.de 英国 02
   type: http
   server: 185.164.138.156
@@ -2693,6 +3237,13 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇬🇧 机场推荐:dafei.de 英国 09
+  type: http
+  server: 37.120.233.18
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
 - name: 🇬🇧 机场推荐:dafei.de 英国 11
   type: http
   server: 212.102.63.1
@@ -2702,25 +3253,30 @@ proxies:
   tls: true
   udp: true
 - name: 🇬🇧 机场推荐:dafei.de 英国 12
-  type: http
-  server: 206.189.118.214
-  port: 443
-  password: e4b72b531a2d10900519
-  sni: cebd76d6.acsnet.co
-  tls: true
-  udp: true
-  username: testuser1
-- name: 🇬🇧 机场推荐:dafei.de 英国 13
   type: ss
   server: 158.173.134.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇬🇧 机场推荐:dafei.de 英国 13
+  type: vmess
+  server: 87.83.1.33
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - name: 🇬🇧 机场推荐:dafei.de 英国 14
   type: http
   server: 37.120.233.50
   port: 443
+  password: None
   skip-cert-verify: true
   tls: true
   udp: true
@@ -2840,13 +3396,6 @@ proxies:
   udp: true
 - name: 🇩🇪 机场推荐:dafei.de 德国 15
   type: ss
-  server: 64.204.147.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 16
-  type: ss
   server: 64.204.147.225
   port: 19999
   cipher: aes-256-gcm
@@ -2854,22 +3403,13 @@ proxies:
   udp: true
 - name: 🇩🇪 机场推荐:dafei.de 德国 17
   type: http
-  server: 158.173.154.5
-  port: 9002
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇩🇪 机场推荐:dafei.de 德国 18
-  type: http
   server: 176.94.74.21
   port: 443
   skip-cert-verify: true
   sni: 176.94.74.21
   tls: true
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 19
+- name: 🇩🇪 机场推荐:dafei.de 德国 18
   type: ss
   server: 82.153.62.154
   port: 19999
@@ -2878,7 +3418,7 @@ proxies:
   skip-cert-verify: false
   tls: false
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 20
+- name: 🇩🇪 机场推荐:dafei.de 德国 19
   type: ss
   server: 82.153.62.117
   port: 19999
@@ -2887,7 +3427,7 @@ proxies:
   skip-cert-verify: false
   tls: false
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 21
+- name: 🇩🇪 机场推荐:dafei.de 德国 20
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -2901,7 +3441,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 22
+- name: 🇩🇪 机场推荐:dafei.de 德国 21
   type: vmess
   server: 82.153.62.96
   port: 11371
@@ -2914,14 +3454,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 23
+- name: 🇩🇪 机场推荐:dafei.de 德国 22
   type: http
   server: 217.92.132.233
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 24
+- name: 🇩🇪 机场推荐:dafei.de 德国 23
   type: vmess
   server: 151.242.31.197
   port: 1270
@@ -2932,14 +3472,14 @@ proxies:
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 25
+- name: 🇩🇪 机场推荐:dafei.de 德国 24
   type: ss
   server: 151.242.31.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 26
+- name: 🇩🇪 机场推荐:dafei.de 德国 25
   type: vmess
   server: 64.204.147.51
   port: 11371
@@ -2950,7 +3490,7 @@ proxies:
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 27
+- name: 🇩🇪 机场推荐:dafei.de 德国 26
   type: vless
   server: 151.242.31.115
   port: 52014
@@ -2966,7 +3506,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 28
+- name: 🇩🇪 机场推荐:dafei.de 德国 27
   type: vless
   server: 151.242.31.142
   port: 52014
@@ -2981,7 +3521,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 29
+- name: 🇩🇪 机场推荐:dafei.de 德国 28
   type: vmess
   server: 64.204.147.177
   port: 11371
@@ -2994,7 +3534,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 30
+- name: 🇩🇪 机场推荐:dafei.de 德国 29
   type: vmess
   server: 64.204.147.215
   port: 1270
@@ -3006,35 +3546,28 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 31
+- name: 🇩🇪 机场推荐:dafei.de 德国 30
   type: ss
   server: 82.153.62.163
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 32
+- name: 🇩🇪 机场推荐:dafei.de 德国 31
   type: ss
   server: 151.242.31.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 32
+  type: ss
+  server: leviko-gb7137.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇩🇪 机场推荐:dafei.de 德国 33
-  type: ss
-  server: 82.153.62.190
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 34
-  type: ss
-  server: 82.153.62.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 35
   type: vmess
   server: 151.242.31.123
   port: 11371
@@ -3047,7 +3580,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 36
+- name: 🇩🇪 机场推荐:dafei.de 德国 34
   type: vmess
   server: 82.153.62.114
   port: 11371
@@ -3060,54 +3593,50 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 37
+- name: 🇩🇪 机场推荐:dafei.de 德国 35
   type: ss
   server: 82.153.62.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 38
+- name: 🇩🇪 机场推荐:dafei.de 德国 36
   type: vmess
   server: 64.204.147.206
   port: 1270
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 39
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 37
   type: vmess
   server: 64.204.147.6
   port: 11371
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 41
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 39
   type: ss
   server: 158.173.140.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 42
+- name: 🇩🇪 机场推荐:dafei.de 德国 40
   type: ss
   server: 82.153.62.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 43
+- name: 🇩🇪 机场推荐:dafei.de 德国 41
   type: vmess
   server: 82.153.62.187
   port: 11371
@@ -3120,7 +3649,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 44
+- name: 🇩🇪 机场推荐:dafei.de 德国 42
   type: vmess
   server: 158.173.140.8
   port: 1270
@@ -3133,7 +3662,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 45
+- name: 🇩🇪 机场推荐:dafei.de 德国 43
   type: vmess
   server: 82.153.62.62
   port: 1270
@@ -3146,22 +3675,79 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 46
+- name: 🇩🇪 机场推荐:dafei.de 德国 44
   type: vmess
-  server: 82.153.62.105
-  port: 11371
+  server: 158.173.140.208
+  port: 1270
   alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: true
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 45
+  type: ss
+  server: 64.204.147.252
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 46
+  type: ss
+  server: 64.204.147.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇩🇪 机场推荐:dafei.de 德国 47
+  type: ss
+  server: 64.204.147.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 48
+  type: ss
+  server: 64.204.147.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 49
+  type: ss
+  server: 64.204.147.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 50
+  type: ss
+  server: 64.204.147.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 51
+  type: ss
+  server: 64.204.147.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 52
+  type: ss
+  server: 64.204.147.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 53
   type: vmess
-  server: 158.173.140.208
+  server: 64.204.147.188
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   skip-cert-verify: false
@@ -3170,81 +3756,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 48
-  type: ss
-  server: 64.204.147.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 49
-  type: ss
-  server: 64.204.147.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 50
-  type: ss
-  server: 64.204.147.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 51
-  type: ss
-  server: 64.204.147.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 52
-  type: ss
-  server: 64.204.147.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 53
-  type: ss
-  server: 64.204.147.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇩🇪 机场推荐:dafei.de 德国 54
-  type: ss
-  server: 82.153.62.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 55
-  type: ss
-  server: 64.204.147.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 56
-  type: ss
-  server: 64.204.147.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 57
-  type: vmess
-  server: 64.204.147.188
-  port: 1270
-  alterId: 0
-  cipher: auto
-  network: tcp
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 58
   type: vmess
   server: 64.204.147.60
   port: 11371
@@ -3256,19 +3768,19 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 59
+- name: 🇩🇪 机场推荐:dafei.de 德国 55
   type: vmess
   server: 64.204.147.125
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 60
+- name: 🇩🇪 机场推荐:dafei.de 德国 56
   type: vless
   server: 151.242.31.178
   port: 52014
@@ -3283,18 +3795,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 61
+- name: 🇩🇪 机场推荐:dafei.de 德国 57
   type: vmess
   server: 82.153.62.33
   port: 11371
   alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 62
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 58
   type: vmess
   server: 151.242.31.60
   port: 11371
@@ -3306,7 +3819,7 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 63
+- name: 🇩🇪 机场推荐:dafei.de 德国 59
   type: vless
   server: 82.153.62.106
   port: 52014
@@ -3320,7 +3833,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 64
+- name: 🇩🇪 机场推荐:dafei.de 德国 60
   type: vless
   server: 82.153.62.188
   port: 52014
@@ -3336,7 +3849,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 65
+- name: 🇩🇪 机场推荐:dafei.de 德国 61
   type: vless
   server: 82.153.62.16
   port: 52014
@@ -3352,20 +3865,18 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 66
+- name: 🇩🇪 机场推荐:dafei.de 德国 62
   type: vmess
   server: 82.153.62.89
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 67
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 63
   type: http
   server: 167.172.172.190
   port: 443
@@ -3374,7 +3885,7 @@ proxies:
   tls: true
   udp: true
   username: testuser1
-- name: 🇩🇪 机场推荐:dafei.de 德国 68
+- name: 🇩🇪 机场推荐:dafei.de 德国 64
   type: http
   server: 79.127.156.177
   port: 443
@@ -3383,20 +3894,32 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: 🇩🇪 机场推荐:dafei.de 德国 69
+- name: 🇩🇪 机场推荐:dafei.de 德国 65
   type: vmess
   server: 82.153.62.178
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 70
+  network: tcp
+- name: 🇩🇪 机场推荐:dafei.de 德国 66
+  type: vless
+  server: 64.204.147.178
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 67
   type: vless
   server: 151.242.31.169
   port: 52014
@@ -3410,7 +3933,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 71
+- name: 🇩🇪 机场推荐:dafei.de 德国 68
+  type: vless
+  server: 64.204.147.151
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: raw
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 69
   type: vless
   server: 64.204.147.16
   port: 52014
@@ -3426,7 +3964,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 72
+- name: 🇩🇪 机场推荐:dafei.de 德国 70
   type: vless
   server: 82.153.62.152
   port: 52014
@@ -3441,7 +3979,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 73
+- name: 🇩🇪 机场推荐:dafei.de 德国 71
   type: vless
   server: 170.62.194.102
   port: 443
@@ -3457,20 +3995,7 @@ proxies:
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   xudp: true
   servername: anytype.io
-- name: 🇩🇪 机场推荐:dafei.de 德国 74
-  type: vmess
-  server: 64.204.147.195
-  port: 11371
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 75
+- name: 🇩🇪 机场推荐:dafei.de 德国 72
   type: vmess
   server: 64.204.147.213
   port: 11371
@@ -3482,7 +4007,7 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 76
+- name: 🇩🇪 机场推荐:dafei.de 德国 73
   type: vless
   server: 82.153.62.79
   port: 52014
@@ -3497,7 +4022,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 77
+- name: 🇩🇪 机场推荐:dafei.de 德国 74
   type: vless
   server: 82.153.62.52
   port: 52014
@@ -3513,39 +4038,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 78
+- name: 🇩🇪 机场推荐:dafei.de 德国 75
   type: vless
   server: 64.204.147.79
   port: 52014
   client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  network: tcp
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 79
-  type: vless
-  server: 64.204.147.187
-  port: 52014
-  client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
   network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 80
+- name: 🇩🇪 机场推荐:dafei.de 德国 76
   type: vless
   server: 82.153.62.170
   port: 52014
@@ -3560,7 +4068,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 81
+- name: 🇩🇪 机场推荐:dafei.de 德国 77
   type: vless
   server: 64.204.147.106
   port: 52014
@@ -3576,7 +4084,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 82
+- name: 🇩🇪 机场推荐:dafei.de 德国 78
   type: vless
   server: 170.62.194.104
   port: 443
@@ -3592,7 +4100,7 @@ proxies:
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   xudp: true
   servername: anytype.io
-- name: 🇩🇪 机场推荐:dafei.de 德国 83
+- name: 🇩🇪 机场推荐:dafei.de 德国 79
   type: vless
   server: 170.62.194.101
   port: 443
@@ -3608,45 +4116,43 @@ proxies:
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   xudp: true
   servername: anytype.io
-- name: 🇩🇪 机场推荐:dafei.de 德国 84
+- name: 🇩🇪 机场推荐:dafei.de 德国 80
   type: ss
   server: 64.204.147.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 85
+- name: 🇩🇪 机场推荐:dafei.de 德国 81
   type: ss
   server: 151.242.31.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 86
+- name: 🇩🇪 机场推荐:dafei.de 德国 82
   type: vmess
   server: 64.204.147.33
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 87
+- name: 🇩🇪 机场推荐:dafei.de 德国 83
   type: vmess
   server: 82.153.62.144
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 88
+- name: 🇩🇪 机场推荐:dafei.de 德国 84
   type: vmess
   server: 151.242.31.195
   port: 11371
@@ -3659,27 +4165,25 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 89
+- name: 🇩🇪 机场推荐:dafei.de 德国 85
   type: ss
   server: 151.242.31.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 90
+- name: 🇩🇪 机场推荐:dafei.de 德国 86
   type: vmess
   server: 82.153.62.116
   port: 1270
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 91
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 87
   type: vless
   server: 64.204.147.34
   port: 52014
@@ -3694,7 +4198,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 92
+- name: 🇩🇪 机场推荐:dafei.de 德国 88
   type: vless
   server: 151.242.31.43
   port: 52014
@@ -3709,30 +4213,21 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 93
-  type: vmess
-  server: 82.153.62.135
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 94
+- name: 🇩🇪 机场推荐:dafei.de 德国 89
   type: vless
-  server: 89.169.90.10
+  server: 196.196.148.187
   port: 443
-  client-fingerprint: firefox
-  network: xhttp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
   tls: true
   udp: true
-  uuid: 0762d8b1-f5b3-4637-a816-9355c040d25e
-  xudp: true
-  servername: mws-nl.usel.pro
-- name: 🇩🇪 机场推荐:dafei.de 德国 95
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  servername: 33999at.de22.hopnode.icu
+- name: 🇩🇪 机场推荐:dafei.de 德国 90
   type: vless
   server: 64.204.147.124
   port: 52014
@@ -3746,14 +4241,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 96
+- name: 🇩🇪 机场推荐:dafei.de 德国 91
   type: ss
   server: 151.242.31.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 97
+- name: 🇩🇪 机场推荐:dafei.de 德国 92
   type: vless
   server: 82.153.62.161
   port: 52014
@@ -3767,14 +4262,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 98
+- name: 🇩🇪 机场推荐:dafei.de 德国 93
   type: ss
   server: 82.153.62.172
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 99
+- name: 🇩🇪 机场推荐:dafei.de 德国 94
   type: vless
   server: 82.153.62.43
   port: 52014
@@ -3789,7 +4284,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 100
+- name: 🇩🇪 机场推荐:dafei.de 德国 95
   type: vless
   server: 82.153.62.143
   port: 52014
@@ -3804,20 +4299,18 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 101
+- name: 🇩🇪 机场推荐:dafei.de 德国 96
   type: vmess
   server: 64.204.147.222
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 102
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 97
   type: vmess
   server: 64.204.147.224
   port: 1270
@@ -3830,7 +4323,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 103
+- name: 🇩🇪 机场推荐:dafei.de 德国 98
   type: vmess
   server: 82.153.62.87
   port: 11371
@@ -3843,7 +4336,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 104
+- name: 🇩🇪 机场推荐:dafei.de 德国 99
   type: vmess
   server: 64.204.147.132
   port: 11371
@@ -3856,7 +4349,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 105
+- name: 🇩🇪 机场推荐:dafei.de 德国 100
   type: vless
   server: 151.242.31.106
   port: 52014
@@ -3870,7 +4363,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 106
+- name: 🇩🇪 机场推荐:dafei.de 德国 101
   type: vmess
   server: 64.204.147.87
   port: 11371
@@ -3883,21 +4376,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 107
+- name: 🇩🇪 机场推荐:dafei.de 德国 102
   type: ss
   server: 64.204.147.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 108
+- name: 🇩🇪 机场推荐:dafei.de 德国 103
   type: ss
   server: 64.204.147.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 109
+- name: 🇩🇪 机场推荐:dafei.de 德国 104
   type: vless
   server: 64.204.147.133
   port: 52014
@@ -3912,7 +4405,22 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 110
+- name: 🇩🇪 机场推荐:dafei.de 德国 105
+  type: vless
+  server: 64.204.147.97
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 106
   type: vmess
   server: 151.242.31.15
   port: 11371
@@ -3925,7 +4433,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 111
+- name: 🇩🇪 机场推荐:dafei.de 德国 107
   type: vmess
   server: 151.242.31.80
   port: 1270
@@ -3938,114 +4446,54 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 112
+- name: 🇩🇪 机场推荐:dafei.de 德国 108
   type: ss
   server: 64.204.147.180
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 113
+- name: 🇩🇪 机场推荐:dafei.de 德国 109
   type: ss
   server: 64.204.147.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 114
+- name: 🇩🇪 机场推荐:dafei.de 德国 110
   type: vmess
   server: 82.153.62.80
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 115
+- name: 🇩🇪 机场推荐:dafei.de 德国 111
   type: ss
   server: 82.153.62.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 116
+- name: 🇩🇪 机场推荐:dafei.de 德国 112
   type: vmess
   server: 64.204.147.197
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 117
+- name: 🇩🇪 机场推荐:dafei.de 德国 113
   type: vmess
   server: 82.153.62.153
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 118
-  type: vmess
-  server: 82.153.62.78
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 119
-  type: vmess
-  server: 151.242.31.186
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 120
-  type: vmess
-  server: 64.204.147.159
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 121
-  type: vmess
-  server: 151.242.31.132
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 122
-  type: vmess
-  server: 64.204.147.143
   port: 1270
   alterId: 0
   cipher: auto
@@ -4056,16 +4504,71 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 123
-  type: vless
-  server: ger5-web.onlineblog.ir
-  port: 40018
-  encryption: mlkem768x25519plus.native.0rtt.fY8z33cAh9Nb0X4JZQ0IK19FkjA-F_z2NeJNUGWAwBs
-  network: http
+- name: 🇩🇪 机场推荐:dafei.de 德国 114
+  type: vmess
+  server: 82.153.62.78
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
   udp: true
-  uuid: 9d2a0f2e-f021-47da-b5ed-f64ad241c06f
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 124
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 115
+  type: vmess
+  server: 151.242.31.186
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 116
+  type: vmess
+  server: 64.204.147.159
+  port: 11371
+  alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  network: tcp
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 117
+  type: vmess
+  server: 151.242.31.132
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 118
+  type: vmess
+  server: 64.204.147.143
+  port: 1270
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 119
   type: vmess
   server: 151.242.31.69
   port: 11371
@@ -4078,76 +4581,60 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 125
+- name: 🇩🇪 机场推荐:dafei.de 德国 120
   type: vmess
   server: 64.204.147.114
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 126
+- name: 🇩🇪 机场推荐:dafei.de 德国 121
   type: ss
   server: 151.242.31.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 127
+- name: 🇩🇪 机场推荐:dafei.de 德国 122
   type: vmess
   server: 64.204.147.78
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 128
+- name: 🇩🇪 机场推荐:dafei.de 德国 123
   type: vless
-  server: 82.153.62.70
-  port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  network: tcp
+  server: f91debx.de22.hopnode.icu
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: Ec-GopW1W4FlyQ6pbqn_gXe1QK1tbOR4wQjybIAteVk
+    short-id: 050da5bc376038b7
   tls: true
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   xudp: true
-  servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 129
+  servername: f91debx.de22.hopnode.icu
+- name: 🇩🇪 机场推荐:dafei.de 德国 124
   type: ss
   server: 151.242.31.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 机场推荐:dafei.de 德国 130
-  type: vless
-  server: htwonexusge.windowsmain.com.de
-  port: 2443
-  alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  tls: true
-  udp: true
-  uuid: 56786b9a-a2fd-45b8-99ff-d98bb0d39c83
-  xudp: true
-  servername: htwonexusge.windowsmain.com.de
-- name: 🇩🇪 机场推荐:dafei.de 德国 131
+- name: 🇩🇪 机场推荐:dafei.de 德国 125
   type: vless
   server: 64.204.147.223
   port: 52014
@@ -4162,7 +4649,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 132
+- name: 🇩🇪 机场推荐:dafei.de 德国 126
   type: vless
   server: 151.242.31.52
   port: 52014
@@ -4176,7 +4663,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇩🇪 机场推荐:dafei.de 德国 133
+- name: 🇩🇪 机场推荐:dafei.de 德国 127
   type: vless
   server: 151.242.31.61
   port: 52014
@@ -4190,6 +4677,571 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 128
+  type: ss
+  server: 64.204.147.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 129
+  type: ss
+  server: 151.242.31.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 130
+  type: ss
+  server: 151.242.31.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 131
+  type: ss
+  server: 82.153.62.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 132
+  type: vmess
+  server: 82.153.62.133
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 133
+  type: vmess
+  server: 64.204.147.150
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 134
+  type: vmess
+  server: 82.153.62.151
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 135
+  type: vmess
+  server: 82.153.62.105
+  port: 11371
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 136
+  type: vmess
+  server: 151.242.31.42
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 137
+  type: ss
+  server: 151.242.31.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 138
+  type: vmess
+  server: 82.153.62.60
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 139
+  type: vmess
+  server: 151.242.31.168
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 140
+  type: vmess
+  server: 64.204.147.179
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 142
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 158.173.154.4
+  tls: true
+  udp: true
+  username: 'null'
+- name: 🇩🇪 机场推荐:dafei.de 德国 143
+  type: ss
+  server: 64.204.147.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 144
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 145
+  type: ss
+  server: 82.153.62.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 146
+  type: ss
+  server: 82.153.62.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 147
+  type: ss
+  server: 64.204.147.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 148
+  type: ss
+  server: 64.204.147.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 149
+  type: ss
+  server: 64.204.147.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 150
+  type: ss
+  server: 64.204.147.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 151
+  type: ss
+  server: 82.153.62.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 152
+  type: ss
+  server: 151.242.31.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 153
+  type: vless
+  server: 64.204.147.241
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 154
+  type: vless
+  server: 64.204.147.70
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 155
+  type: vless
+  server: 82.153.62.25
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 156
+  type: vless
+  server: 64.204.147.250
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 157
+  type: vmess
+  server: 151.242.31.150
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 158
+  type: vmess
+  server: 82.153.62.6
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 159
+  type: vless
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  tls: true
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  ws-opts:
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /vless
+  xudp: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- name: 🇩🇪 机场推荐:dafei.de 德国 160
+  type: vmess
+  server: 82.153.62.53
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 161
+  type: vmess
+  server: 82.153.62.135
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 162
+  type: vmess
+  server: 64.204.147.195
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 163
+  type: vmess
+  server: 151.242.31.78
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 164
+  type: vless
+  server: 151.242.31.97
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 165
+  type: vless
+  server: 64.204.147.214
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 166
+  type: vless
+  server: 151.242.31.160
+  port: 52014
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 167
+  type: vless
+  server: bsay.de
+  port: 443
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
+  network: ws
+  tls: true
+  udp: true
+  uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
+  ws-opts:
+    headers:
+      Host: botw.ircloud.space
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /ss
+  xudp: true
+  servername: bsay.de
+- name: 🇩🇪 机场推荐:dafei.de 德国 168
+  type: vmess
+  server: 64.204.147.141
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 169
+  type: vmess
+  server: 64.204.147.44
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 170
+  type: vmess
+  server: 151.242.31.51
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 171
+  type: vmess
+  server: 64.204.147.26
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 172
+  type: vless
+  server: 64.204.147.115
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 173
+  type: vless
+  server: 151.242.31.7
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 174
+  type: vless
+  server: 45.150.36.56
+  port: 8443
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: nCJFRlIrId9N0S4RY5ju3gXPdX1CZTvJ72IfvGpzZiY
+    short-id: 4341d6b057e99954
+  tls: true
+  udp: true
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  xudp: true
+  servername: dzen.ru
+- name: 🇩🇪 机场推荐:dafei.de 德国 175
+  type: vless
+  server: 151.242.31.151
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇩🇪 机场推荐:dafei.de 德国 176
+  type: vless
+  server: 91.107.240.24
+  port: 8080
+  encryption: none
+  network: http
+  udp: true
+  uuid: faa08775-2a08-4631-8de5-a3f510275c4d
+  xudp: true
+- name: 🇩🇪 机场推荐:dafei.de 德国 177
+  type: vmess
+  server: 151.242.31.114
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - name: 🇧🇦 机场推荐:dafei.de 波斯尼亚和黑塞哥维那 01
   type: http
   server: 185.164.35.16
@@ -4232,24 +5284,26 @@ proxies:
   type: http
   server: 151.115.54.133
   port: 443
-  password: None
+  password: 'null'
   skip-cert-verify: true
+  sni: 151.115.54.133
   tls: true
   udp: true
+  username: 'null'
 - name: 🇵🇱 机场推荐:dafei.de 波兰 04
   type: vless
-  server: dc56f0g.pl6.hopnode.icu
-  port: 443
+  server: r52eed005a3085a38.valzema.ir
+  port: 2096
+  alpn:
+  - http/1.1
   client-fingerprint: chrome
-  network: grpc
-  reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
+  encryption: none
+  network: http
   tls: true
   udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: 7b7eb5c3-dc0c-48c4-ac34-1aabea0cbe30
   xudp: true
-  servername: dc56f0g.pl6.hopnode.icu
+  servername: r9b98f8977dfbeb5.valzema.ir
 - name: 🇨🇿 机场推荐:dafei.de 捷克 01
   type: http
   server: 185.216.35.66
@@ -4273,15 +5327,6 @@ proxies:
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   sni: twmoon1-cdn-route.couldflare-cdn.com
-- name: 🇹🇼 机场推荐:dafei.de 台湾 02
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  udp: true
-  username: 2902c46c8493
 - name: 🇹🇼 机场推荐:dafei.de 台湾 03
   type: anytls
   server: a54ge.df6h451rh.xin
@@ -4305,7 +5350,6 @@ proxies:
   port: 443
   client-fingerprint: chrome
   password: 0324fbc29561
-  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   udp: true
@@ -4317,6 +5361,13 @@ proxies:
   sni: tw4-cdn-route.couldflare-cdn.com
   tls: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 01
+  type: http
+  server: 130.195.250.18
+  port: 443
+  skip-cert-verify: true
+  tls: true
   udp: true
 - name: 🇪🇸 机场推荐:dafei.de 西班牙 02
   type: http
@@ -4446,19 +5497,12 @@ proxies:
   udp: true
 - name: 🇪🇸 机场推荐:dafei.de 西班牙 16
   type: ss
-  server: 93.177.115.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 17
-  type: ss
   server: 93.177.115.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 18
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 17
   type: vmess
   server: 93.177.115.24
   port: 11371
@@ -4471,14 +5515,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 19
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 18
   type: ss
   server: 93.177.115.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 20
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 19
   type: vless
   server: 93.177.115.25
   port: 52014
@@ -4493,7 +5537,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 21
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 20
   type: vmess
   server: 93.177.115.60
   port: 11371
@@ -4506,7 +5550,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 22
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 21
   type: vless
   server: 93.177.115.70
   port: 52014
@@ -4521,7 +5565,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 23
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 22
   type: vmess
   server: 93.177.115.33
   port: 11371
@@ -4534,19 +5578,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 24
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 23
   type: vmess
   server: 93.177.115.15
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 25
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 24
   type: vless
   server: 93.177.115.88
   port: 52014
@@ -4562,14 +5606,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 26
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 25
   type: http
   server: 80.24.34.107
   port: 8090
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 27
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 26
   type: vless
   server: 93.177.115.34
   port: 52014
@@ -4584,7 +5628,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 28
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 27
   type: vless
   server: 93.177.115.79
   port: 52014
@@ -4599,9 +5643,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 29
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 28
   type: vmess
-  server: 93.177.115.42
+  server: 93.177.115.51
   port: 11371
   alterId: 0
   cipher: auto
@@ -4612,31 +5656,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 30
-  type: vmess
-  server: 93.177.115.51
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 31
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 29
   type: vmess
   server: 93.177.115.87
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 32
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 30
   type: vless
   server: 93.177.115.97
   port: 52014
@@ -4651,7 +5683,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 33
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 31
   type: vless
   server: es1.efv.me
   port: 443
@@ -4663,7 +5695,7 @@ proxies:
   uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   xudp: true
   servername: es1.efv.me
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 34
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 32
   type: vless
   server: 93.177.115.16
   port: 52014
@@ -4677,31 +5709,17 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 35
-  type: vless
-  server: 93.177.115.52
-  port: 52014
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  servername: cloudflare.com
-- name: 🇪🇸 机场推荐:dafei.de 西班牙 36
+- name: 🇪🇸 机场推荐:dafei.de 西班牙 33
   type: vmess
   server: 93.177.115.6
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
 - name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 01
   type: http
   server: 169.150.199.1
@@ -4729,13 +5747,12 @@ proxies:
   username: ''
 - name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 04
   type: http
-  server: 193.176.84.16
+  server: 193.176.84.23
   port: 9002
-  password: ''
+  password: None
   skip-cert-verify: true
   tls: true
   udp: true
-  username: ''
 - name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 05
   type: http
   server: 193.176.84.34
@@ -4746,15 +5763,115 @@ proxies:
   udp: true
 - name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 06
   type: http
-  server: 193.176.84.23
+  server: 193.176.84.24
   port: 9002
-  password: None
   skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 07
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 09
+  type: http
+  server: 193.176.84.35
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 10
+  type: http
+  server: 193.176.84.27
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 11
+  type: http
+  server: 193.176.84.32
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 12
+  type: http
+  server: 193.176.84.33
+  port: 9002
+  password: 'null'
+  skip-cert-verify: true
+  sni: 193.176.84.33
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 13
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 14
+  type: http
+  server: 193.176.84.38
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 15
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 16
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 17
+  type: http
+  server: 193.176.84.20
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: 🇷🇴 机场推荐:dafei.de 罗马尼亚 18
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   udp: true
 - name: 🇮🇱 机场推荐:dafei.de 以色列 01
   type: http
   server: 169.150.248.17
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇮🇱 机场推荐:dafei.de 以色列 02
+  type: http
+  server: 62.90.77.30
   port: 443
   skip-cert-verify: true
   tls: true
@@ -4890,15 +6007,13 @@ proxies:
   type: vmess
   server: 178.93.212.71
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: raw
-  skip-cert-verify: false
+  network: tcp
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇨🇦 机场推荐:dafei.de 加拿大 16
   type: vmess
   server: 178.93.212.78
@@ -4938,40 +6053,14 @@ proxies:
   type: vmess
   server: 178.93.212.116
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: raw
-  skip-cert-verify: false
+  network: tcp
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇨🇦 机场推荐:dafei.de 加拿大 20
-  type: vmess
-  server: 178.93.212.141
-  port: 11371
-  alterId: 0
-  cipher: auto
-  network: tcp
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 21
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  alterId: 0
-  cipher: auto
-  network: tcp
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 22
   type: vmess
   server: 178.93.212.170
   port: 1270
@@ -4984,7 +6073,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 23
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 21
   type: vmess
   server: 178.93.212.222
   port: 11371
@@ -4996,7 +6085,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 24
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 22
   type: vmess
   server: 178.93.212.224
   port: 1270
@@ -5009,7 +6098,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 25
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 23
   type: vmess
   server: 178.93.212.107
   port: 1270
@@ -5022,7 +6111,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 26
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 24
   type: vmess
   server: 178.93.212.125
   port: 1270
@@ -5034,7 +6123,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 27
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 25
   type: vmess
   server: 178.93.212.195
   port: 11371
@@ -5047,7 +6136,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 28
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 26
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 27
   type: vmess
   server: 178.93.212.123
   port: 11371
@@ -5059,7 +6160,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 29
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 28
   type: vmess
   server: 178.93.212.105
   port: 11371
@@ -5071,20 +6172,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 30
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  alterId: '0'
-  cipher: auto
-  network: raw
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 31
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 29
   type: vmess
   server: 178.93.212.98
   port: 1270
@@ -5095,7 +6183,7 @@ proxies:
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 32
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 30
   type: vmess
   server: 178.93.212.231
   port: 11371
@@ -5108,7 +6196,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 33
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 31
   type: vmess
   server: 178.93.212.161
   port: 1270
@@ -5121,9 +6209,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 34
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 32
   type: vmess
-  server: 178.93.212.159
+  server: 178.93.212.168
   port: 11371
   alterId: '0'
   cipher: auto
@@ -5134,7 +6222,18 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 35
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 33
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 34
   type: vmess
   server: 178.93.212.132
   port: 11371
@@ -5145,27 +6244,26 @@ proxies:
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 36
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 35
   type: http
   server: 142.44.210.129
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 37
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 36
   type: vmess
   server: 178.93.212.134
   port: 1270
   alterId: 0
   cipher: auto
-  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  network: tcp
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 38
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 37
   type: vmess
   server: 178.93.212.233
   port: 1270
@@ -5178,7 +6276,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 39
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 38
   type: vless
   server: 178.93.212.124
   port: 52014
@@ -5192,123 +6290,104 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 40
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 39
   type: ss
   server: 178.93.212.216
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 41
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 40
   type: vless
   server: 178.93.212.52
   port: 52014
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
-  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: false
   tls: true
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  network: tcp
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 42
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 41
   type: ss
   server: 178.93.212.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 43
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 42
   type: ss
   server: 178.93.212.108
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 44
-  type: ss
-  server: 178.93.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 45
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 43
   type: ss
   server: 178.93.212.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 46
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 44
   type: ss
   server: 178.93.212.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 47
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 45
   type: ss
   server: 178.93.212.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 48
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 46
   type: ss
   server: 178.93.212.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 49
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 47
   type: ss
   server: 178.93.212.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 50
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 48
   type: ss
   server: 178.93.212.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 51
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 49
   type: ss
   server: 178.93.212.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 52
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 50
   type: vmess
   server: 178.93.212.42
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: false
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 53
-  type: vmess
-  server: 178.93.212.177
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 54
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 51
   type: vmess
   server: 178.93.212.35
   port: 1270
@@ -5321,7 +6400,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 55
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 52
   type: vmess
   server: 178.93.212.6
   port: 11371
@@ -5333,28 +6412,28 @@ proxies:
   udp: true
   network: tcp
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 56
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 53
   type: ss
   server: 178.93.212.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 57
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 54
   type: ss
   server: 178.93.212.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 58
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 55
   type: ss
   server: 178.93.212.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 59
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 56
   type: vless
   server: 178.93.212.142
   port: 52014
@@ -5370,7 +6449,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 60
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 57
   type: vless
   server: 178.93.212.160
   port: 52014
@@ -5386,14 +6465,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 61
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 58
   type: ss
   server: 178.93.212.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 62
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 59
   type: vless
   server: 178.93.212.43
   port: 52014
@@ -5409,14 +6488,13 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 63
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 60
   type: vless
   server: 178.93.212.187
   port: 52014
   client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  network: tcp
+  network: raw
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
@@ -5425,7 +6503,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 65
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 61
+  type: vmess
+  server: 178.93.212.177
+  port: 11371
+  alterId: 0
+  cipher: auto
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 62
   type: ss
   server: 178.93.212.135
   port: 19999
@@ -5434,7 +6524,7 @@ proxies:
   skip-cert-verify: true
   tls: false
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 66
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 63
   type: vmess
   server: 178.93.212.204
   port: 11371
@@ -5447,7 +6537,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 67
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 64
   type: vless
   server: 178.93.212.16
   port: 52014
@@ -5461,14 +6551,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 68
-  type: ss
-  server: 178.93.212.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 69
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 65
   type: vmess
   server: 178.93.212.89
   port: 1270
@@ -5481,14 +6564,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 70
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 66
   type: ss
   server: 178.93.212.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 71
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 67
   type: vless
   server: 178.93.212.97
   port: 52014
@@ -5503,19 +6586,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 72
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 68
   type: vmess
   server: 178.93.212.62
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 73
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 69
   type: vless
   server: 178.93.212.79
   port: 52014
@@ -5530,7 +6613,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 74
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 70
   type: vless
   server: 178.93.212.61
   port: 52014
@@ -5545,7 +6628,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 75
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 71
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 72
   type: vless
   server: 178.93.212.223
   port: 52014
@@ -5560,7 +6655,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 76
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 73
+  type: http
+  server: 149.88.98.81
+  port: 9443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 74
   type: vmess
   server: 178.93.212.60
   port: 11371
@@ -5573,7 +6675,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 77
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 75
   type: vless
   server: 178.93.212.115
   port: 52014
@@ -5588,12 +6690,106 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇦 机场推荐:dafei.de 加拿大 78
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 76
   type: vless
   server: 178.93.212.88
   port: 52014
   client-fingerprint: random
   encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 77
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 78
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 79
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 80
+  type: vmess
+  server: 178.93.212.188
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 81
+  type: vmess
+  server: 178.93.212.213
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 82
+  type: vless
+  server: 178.93.212.7
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 83
+  type: ss
+  server: 158.173.16.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 84
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 85
+  type: vless
+  server: 178.93.212.34
+  port: 52014
+  client-fingerprint: random
   flow: xtls-rprx-vision
   network: tcp
   reality-opts:
@@ -5764,48 +6960,44 @@ proxies:
   port: 11371
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
 - name: 🇨🇭 机场推荐:dafei.de 瑞士 15
   type: vmess
   server: 82.153.233.35
   port: 1270
   alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  network: tcp
 - name: 🇨🇭 机场推荐:dafei.de 瑞士 16
   type: vmess
   server: 82.153.233.51
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇨🇭 机场推荐:dafei.de 瑞士 17
   type: vmess
   server: 82.153.233.17
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
 - name: 🇨🇭 机场推荐:dafei.de 瑞士 18
   type: vmess
   server: 82.153.233.6
@@ -5832,39 +7024,28 @@ proxies:
   port: 1270
   alterId: 0
   cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
   network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
   servername: xmfhlpy.com
 - name: 🇨🇭 机场推荐:dafei.de 瑞士 21
-  type: vmess
-  server: 178.83.209.105
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇨🇭 机场推荐:dafei.de 瑞士 22
   type: ss
   server: 82.153.233.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 机场推荐:dafei.de 瑞士 23
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 22
   type: http
   server: 149.88.27.33
   port: 9443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇨🇭 机场推荐:dafei.de 瑞士 24
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 23
   type: vless
   server: 82.153.233.61
   port: 52014
@@ -5879,14 +7060,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇨🇭 机场推荐:dafei.de 瑞士 25
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 24
   type: ss
   server: 82.153.233.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 机场推荐:dafei.de 瑞士 26
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 25
   type: vless
   server: 82.153.233.16
   port: 52014
@@ -5899,6 +7080,46 @@ proxies:
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  servername: cloudflare.com
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 26
+  type: vless
+  server: 82.153.233.43
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 27
+  type: vless
+  server: public.external.exit51.eclipsecore.is
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  tls: true
+  udp: true
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  xudp: true
+  servername: public.external.exit51.eclipsecore.is
+- name: 🇨🇭 机场推荐:dafei.de 瑞士 28
+  type: vless
+  server: 82.153.233.79
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   servername: cloudflare.com
 - name: 🇮🇸 机场推荐:dafei.de 冰岛 01
   type: http
@@ -6006,12 +7227,10 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇸🇪 机场推荐:dafei.de 瑞典 06
   type: ss
   server: 151.247.88.54
@@ -6125,12 +7344,10 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇸🇪 机场推荐:dafei.de 瑞典 16
   type: ss
   server: 151.247.88.81
@@ -6145,12 +7362,10 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇸🇪 机场推荐:dafei.de 瑞典 18
   type: vmess
   server: 151.247.88.60
@@ -6208,26 +7423,24 @@ proxies:
   type: vmess
   server: 151.247.88.69
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇸🇪 机场推荐:dafei.de 瑞典 23
   type: vmess
   server: 151.247.88.89
   port: 1270
   alterId: 0
   cipher: auto
+  network: tcp
   skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
 - name: 🇸🇪 机场推荐:dafei.de 瑞典 24
   type: ss
@@ -6236,6 +7449,49 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇪 机场推荐:dafei.de 瑞典 25
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 机场推荐:dafei.de 瑞典 26
+  type: ss
+  server: 151.247.88.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 机场推荐:dafei.de 瑞典 27
+  type: vmess
+  server: 151.247.88.80
+  port: 1270
+  alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  network: tcp
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 机场推荐:dafei.de 瑞典 28
+  type: vless
+  server: 151.247.88.43
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 01
   type: http
   server: 95.153.32.2
@@ -6266,6 +7522,13 @@ proxies:
   server: 146.70.221.34
   port: 443
   password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇷🇸 机场推荐:dafei.de 塞尔维亚 02
+  type: http
+  server: 146.70.221.18
+  port: 443
   skip-cert-verify: true
   tls: true
   udp: true
@@ -6327,9 +7590,7 @@ proxies:
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
-  client-fingerprint: chrome
   password: 0324fbc29561
-  servername: images.ctfassets.net
   skip-cert-verify: true
   sni: images.ctfassets.net
   udp: true
@@ -6348,6 +7609,30 @@ proxies:
   password: 2902c46c8493
   skip-cert-verify: true
   sni: docs.microsoft.com
+  udp: true
+- name: 🇭🇰 机场推荐:dafei.de 香港 05
+  type: anytls
+  server: 56481.df6h451rh.xin
+  port: 443
+  client-fingerprint: chrome
+  password: 2902c46c8493
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  udp: true
+- name: 🇭🇰 机场推荐:dafei.de 香港 06
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  username: socks
+  udp: true
+- name: 🇭🇰 机场推荐:dafei.de 香港 07
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  skip-cert-verify: true
+  sni: fan.240104.xyz
+  tls: true
   udp: true
 - name: 🇱🇻 机场推荐:dafei.de 拉脱维亚 01
   type: http
@@ -6379,12 +7664,10 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇧🇪 机场推荐:dafei.de 比利时 04
   type: ss
   server: 188.191.111.39
@@ -6459,27 +7742,24 @@ proxies:
   type: vmess
   server: 188.191.111.56
   port: 11371
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  network: tcp
 - name: 🇧🇪 机场推荐:dafei.de 比利时 12
   type: vmess
   server: 188.191.111.48
   port: 1270
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  network: tcp
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  udp: true
+  network: tcp
   servername: xmfhlpy.com
 - name: 🇧🇪 机场推荐:dafei.de 比利时 13
   type: vless
@@ -6498,8 +7778,8 @@ proxies:
   servername: cloudflare.com
 - name: 🇧🇪 机场推荐:dafei.de 比利时 14
   type: vmess
-  server: 82.152.192.153
-  port: 1270
+  server: 188.191.111.16
+  port: 11371
   alterId: 0
   cipher: auto
   skip-cert-verify: true
@@ -6509,21 +7789,16 @@ proxies:
   network: tcp
   servername: xmfhlpy.com
 - name: 🇧🇪 机场推荐:dafei.de 比利时 15
-  type: vless
-  server: leviko-be1196.shopingggg.ir
-  port: 52014
-  client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
+  type: vmess
+  server: 188.191.111.36
+  port: 11371
+  alterId: 0
+  cipher: auto
   network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  skip-cert-verify: true
   tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - name: 🇬🇷 机场推荐:dafei.de 希腊 01
   type: http
   server: 149.22.85.65
@@ -6563,6 +7838,15 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇲🇾 机场推荐:dafei.de 马来 01
+  type: http
+  server: 152.233.3.14
+  port: 9443
+  password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
 - name: 🇦🇺 机场推荐:dafei.de 澳大利亚 01
   type: http
   server: 103.1.212.242
@@ -6585,6 +7869,31 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇺 机场推荐:dafei.de 澳大利亚 04
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇦🇺 机场推荐:dafei.de 澳大利亚 05
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
 - name: 🇻🇳 机场推荐:dafei.de 越南 01
   type: http
   server: 14.225.71.128
@@ -6592,23 +7901,42 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇯🇵 机场推荐:dafei.de 日本 01
-  type: socks5
-  server: 103.248.150.66
-  port: 42000
-  password: EGJDy5Kg
-  username: paZFN3JA
-  udp: true
-- name: 🇯🇵 机场推荐:dafei.de 日本 02
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  password: ''
+- name: 🇻🇳 机场推荐:dafei.de 越南 02
+  type: anytls
+  server: see.dongliyun.click
+  port: 12344
+  password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
   skip-cert-verify: true
-  sni: fan.571589.xyz
+  udp: true
+  sni: see.dongliyun.click
+- name: 🇻🇳 机场推荐:dafei.de 越南 03
+  type: socks5
+  server: 103.184.113.164
+  port: 62000
+  password: jHsK2gqs
+  username: qT46DZLv
+  udp: true
+- name: 🇻🇳 机场推荐:dafei.de 越南 04
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  password: 480w0Yy4
+  username: KUs4xRXd
+  udp: true
+- name: 🇻🇳 机场推荐:dafei.de 越南 05
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  password: 480w0Yy4
+  username: KUs4xRXd
+  udp: true
+- name: 🇭🇺 机场推荐:dafei.de 匈牙利 01
+  type: http
+  server: 146.70.203.18
+  port: 443
+  skip-cert-verify: true
   tls: true
   udp: true
-  username: ''
 - name: 🇮🇩 机场推荐:dafei.de 印尼 01
   type: http
   server: 103.86.117.202
@@ -6617,14 +7945,19 @@ proxies:
   tls: true
   udp: true
 - name: 🇮🇩 机场推荐:dafei.de 印尼 02
-  type: http
-  server: 178.248.73.58
-  port: 443
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
+  type: socks5
+  server: 198.87.102.86
+  port: 62000
+  password: KzL82W3E
+  username: Q7rN4d2S
   udp: true
-  username: 'null'
+- name: 🇮🇩 机场推荐:dafei.de 印尼 03
+  type: socks5
+  server: 202.155.99.222
+  port: 62000
+  password: APJ7RmY9
+  username: gebHTLF6
+  udp: true
 - name: 🇿🇦 机场推荐:dafei.de 南非 01
   type: http
   server: 197.242.159.23
@@ -6663,7 +7996,18 @@ proxies:
   type: vmess
   server: 151.242.20.6
   port: 11371
-  alterId: '0'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 05
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  alterId: 0
   cipher: auto
   network: tcp
   skip-cert-verify: false
@@ -6671,18 +8015,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 机场推荐:dafei.de 墨西哥 05
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
   servername: xmfhlpy.com
 - name: 🇲🇽 机场推荐:dafei.de 墨西哥 06
   type: vless
@@ -6699,6 +8031,56 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 07
+  type: socks5
+  server: 94.194.166.52
+  port: 42000
+  password: KsPAxZGn
+  username: userLRgK
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 08
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+  password: DJy1T0dt
+  username: Tek2x6av
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 09
+  type: socks5
+  server: 144.225.47.82
+  port: 42000
+  password: DJy1T0dt
+  username: Tek2x6av
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 10
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+  password: sZnD8GTz
+  username: DJy1T0dt
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 11
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+  password: VvUAFi2E
+  username: UBXich0K
+  udp: true
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 12
+  type: socks5
+  server: 144.225.47.158
+  port: 42000
+  password: sZnD8GTz
+  skip-cert-verify: true
+  udp: true
+  username: DJy1T0dt
+- name: 🇲🇽 机场推荐:dafei.de 墨西哥 13
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇭 机场推荐:dafei.de 泰国 01
   type: socks5
   server: 151.246.90.253
@@ -6706,38 +8088,119 @@ proxies:
   password: zku3Z7LD
   username: q0LB0jjF
   udp: true
-- name: 🇳🇬 机场推荐:dafei.de 尼日利亚 01
-  type: vmess
-  server: 31.57.98.6
-  port: 11371
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 02
+  type: socks5
+  server: 109.66.136.242
+  port: 62000
+  password: zdnivBaI
+  username: r3ZzP8WW
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇳🇿 机场推荐:dafei.de 新西兰 01
-  type: vmess
-  server: 151.241.36.8
-  port: 1270
-  alterId: 0
-  cipher: auto
-  skip-cert-verify: true
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇹🇭 机场推荐:dafei.de 泰国 03
+  type: socks5
+  server: 87.81.71.89
+  port: 42000
+  password: KsIJdV2U
+  username: user9353
   udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇩🇰 机场推荐:dafei.de 丹麦 01
-  type: http
-  server: 185.245.84.50
-  port: 443
-  password: None
-  skip-cert-verify: true
-  tls: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 04
+  type: socks5
+  server: 151.246.108.69
+  port: 42000
+  password: fAgE2jqK
+  username: h87527jJ
   udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 05
+  type: socks5
+  server: 151.246.109.86
+  port: 42000
+  password: 1pB7HV6u
+  username: AJ3d9gJw
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 06
+  type: socks5
+  server: 109.66.135.179
+  port: 62000
+  password: iPCfwOuw
+  username: BKE6uict
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 07
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  password: wJEDdr08
+  username: 6ymFhLgB
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 08
+  type: socks5
+  server: 109.66.136.194
+  port: 62000
+  password: zdnivBaI
+  username: r3ZzP8WW
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 09
+  type: socks5
+  server: 87.84.49.140
+  port: 62000
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  username: ks878449260d
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 10
+  type: socks5
+  server: 103.14.164.202
+  port: 42000
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 11
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 12
+  type: socks5
+  server: 103.14.164.30
+  port: 42000
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 13
+  type: socks5
+  server: 87.84.49.245
+  port: 62000
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  username: ks878449260d
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 14
+  type: socks5
+  server: 103.13.213.185
+  port: 42000
+  password: 7b2958
+  username: usercd7b
+  udp: true
+- name: 🇹🇭 机场推荐:dafei.de 泰国 15
+  type: socks5
+  server: 151.246.108.20
+  port: 42000
+  password: fAgE2jqK
+  udp: true
+  username: h87527jJ
+- name: 🇹🇭 机场推荐:dafei.de 泰国 16
+  type: socks5
+  server: 82.47.152.44
+  port: 42000
+  password: Ks4Iab43
+  udp: true
+  username: userLjVB
+- name: 🇹🇭 机场推荐:dafei.de 泰国 17
+  type: socks5
+  server: 168.222.8.4
+  port: 42000
+  password: ao3W5ZML
+  skip-cert-verify: true
+  udp: true
+  username: JPjarpW3
 - name: 🇳🇴 机场推荐:dafei.de 挪威 01
   type: http
   server: 146.70.170.210
@@ -6745,3 +8208,79 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 🇦🇷 机场推荐:dafei.de 阿根廷 01
+  type: vmess
+  server: 89.40.166.6
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 机场推荐:dafei.de 日本 01
+  type: hysteria2
+  server: 156.231.116.252
+  port: 10646
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  skip-cert-verify: true
+  udp: true
+- name: 🇯🇵 机场推荐:dafei.de 日本 02
+  type: http
+  server: 14.137.237.91
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇵🇭 机场推荐:dafei.de 菲律宾 01
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  password: jpmqsctc
+  username: um3v8zkl
+  udp: true
+- name: 🇳🇬 机场推荐:dafei.de 尼日利亚 01
+  type: vmess
+  server: 31.57.98.6
+  port: 11371
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇰 机场推荐:dafei.de 丹麦 01
+  type: http
+  server: 185.245.84.50
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇧🇷 机场推荐:dafei.de 巴西 01
+  type: http
+  server: 134.65.17.77
+  port: 443
+  skip-cert-verify: true
+  sni: 134.65.17.77
+  tls: true
+  udp: true
+- name: 🇳🇿 机场推荐:dafei.de 新西兰 01
+  type: vmess
+  server: 151.241.36.8
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  servername: xmfhlpy.com
