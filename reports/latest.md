@@ -1,6 +1,6 @@
 # clash-source 运行报告
 
-- 生成时间：2026-12-23 13:49:14（UTC 记录：2026-12-23T13:49:14Z）
+- 生成时间：2026-12-23 22:56:54（UTC 记录：2026-12-23T22:56:53Z）
 - AI 模式：`http`
 - 订阅入口：`https://pala911.github.io/clash-source/profile.yaml`
 - 备用入口（github.io 不达时）：`https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/profile.yaml`
@@ -13,7 +13,7 @@
 | AUTO | 参与自动竞速 | anaer、passcro、zhuhaiuk、ssrsub |
 | 备用 | 不自动竞速，手动切 | shaoyouvip、ruk1ng001、leilaomi |
 | 观察 | 本机实测不达标 | - |
-| 视频 | 本机实测高带宽（手动切） | 8 节点（≥ 0.6 MB/s） |
+| 视频 | 本机实测高带宽（手动切） | 5 节点（≥ 0.6 MB/s） |
 
 排序依据是**国内口径**（本机全量探针的多轮均值）。美国 CI 口径不用来排序 —— 实测 Spearman rho 仅 0.48，排名不可信。
 
@@ -33,13 +33,13 @@
 |---|---:|---:|---:|---|---|---|
 | anaer | 42 | 38 | 0 节点 | 否 | auto | - |
 | passcro | 32 | 27 | 0 节点 | 否 | auto | 跨源去重 -1 |
-| zhuhaiuk | 26 | 25 | 0 节点 | 否 | auto | 跨源去重 -1 |
-| ssrsub | 260 | 231 | 0 节点 | 否 | auto | 跨源去重 -8 |
+| zhuhaiuk | 30 | 29 | 0 节点 | 否 | auto | - |
+| ssrsub | 260 | 230 | 0 节点 | 否 | auto | 跨源去重 -9 |
 | ruk1ng001 | 362 | 189 | 0 节点 | 否 | 备用 | 跨源去重 -58 |
-| shaoyouvip | 101 | 54 | 0 节点 | 否 | 备用 | 跨源去重 -28 |
-| leilaomi | 6 | 5 | 0 节点 | 否 | 备用 | 跨源去重 -1 |
+| shaoyouvip | 7 | 2 | 0 节点 | 否 | 备用 | 跨源去重 -3 |
+| leilaomi | 8 | 8 | 0 节点 | 否 | 备用 | - |
 
-合计产出 **569** 节点（合并池 569；跨源内容去重剔除 97）。
+合计产出 **523** 节点（合并池 523；跨源内容去重剔除 71）。
 
 > 注意：节点数 ≠ 可用性。真实质量门禁是 **youtube/generate_204 探针**（手机/PC 侧 mihomo 自己跑）；CI 在美国机，连通性检查只能删明显死的。
 
