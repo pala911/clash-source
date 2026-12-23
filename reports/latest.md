@@ -1,6 +1,6 @@
 # clash-source 运行报告
 
-- 生成时间：2026-12-23 06:00:30（UTC 记录：2026-12-23T06:00:29Z）
+- 生成时间：2026-12-23 13:49:14（UTC 记录：2026-12-23T13:49:14Z）
 - AI 模式：`http`
 - 订阅入口：`https://pala911.github.io/clash-source/profile.yaml`
 - 备用入口（github.io 不达时）：`https://gh-proxy.com/raw.githubusercontent.com/pala911/clash-source/gh-pages/profile.yaml`
@@ -33,13 +33,13 @@
 |---|---:|---:|---:|---|---|---|
 | anaer | 42 | 38 | 0 节点 | 否 | auto | - |
 | passcro | 32 | 27 | 0 节点 | 否 | auto | 跨源去重 -1 |
-| zhuhaiuk | 30 | 30 | 0 节点 | 否 | auto | - |
+| zhuhaiuk | 26 | 25 | 0 节点 | 否 | auto | 跨源去重 -1 |
 | ssrsub | 260 | 231 | 0 节点 | 否 | auto | 跨源去重 -8 |
 | ruk1ng001 | 362 | 189 | 0 节点 | 否 | 备用 | 跨源去重 -58 |
 | shaoyouvip | 101 | 54 | 0 节点 | 否 | 备用 | 跨源去重 -28 |
-| leilaomi | 5 | 4 | 0 节点 | 否 | 备用 | 跨源去重 -1 |
+| leilaomi | 6 | 5 | 0 节点 | 否 | 备用 | 跨源去重 -1 |
 
-合计产出 **573** 节点（合并池 573；跨源内容去重剔除 96）。
+合计产出 **569** 节点（合并池 569；跨源内容去重剔除 97）。
 
 > 注意：节点数 ≠ 可用性。真实质量门禁是 **youtube/generate_204 探针**（手机/PC 侧 mihomo 自己跑）；CI 在美国机，连通性检查只能删明显死的。
 
