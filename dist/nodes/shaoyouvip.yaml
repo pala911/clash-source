@@ -1,31 +1,133 @@
-# clash-source 自动生成 —— 源 shaoyouvip，共 3 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 shaoyouvip，共 14 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/shaoyouvip.yaml）
 proxies:
-- name: 🇲🇽MX_1|1.2MB/s
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  alterId: '0'
-  cipher: auto
+- name: 🇩🇪DE_1|1.2MB/s
+  type: vless
+  server: 159.200.231.13
+  port: 443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   network: tcp
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: de01.importmsk.org
+  tls: true
+  udp: true
+  uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
+- name: 🇩🇪DE_2|1.2MB/s
+  type: vmess
+  server: 95.177.109.35
+  port: 1270
+  alterId: 0
+  cipher: auto
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧GB_1|2.1MB/s
+  type: vless
+  server: 178.107.58.14
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: gb01.importmsk.org
+  tls: true
+  udp: true
+  uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
+- name: 🇺🇸US_1|2.5MB/s
+  type: vmess
+  server: 185.215.132.8
+  port: 1270
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 🇵🇱PL_1|1.2MB/s
+- name: 🇫🇮FI_1|1.1MB/s
+  type: ss
+  server: 65.109.214.14
+  port: 3036
+  cipher: chacha20-ietf-poly1305
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+  udp: true
+- name: 🇺🇸US_2|1.4MB/s
   type: http
-  server: 37.120.156.18
+  server: 68.235.56.59
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 🇹🇼TW_1|2.7MB/s
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  password: exaxgqkKkd0TAMrCxeonWg==
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+- name: 🇳🇱NL_1|1.0MB/s
+  type: vmess
+  server: 217.217.212.51
+  port: 11371
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪DE_5|1.3MB/s|K001-260618
+  type: http
+  server: 172.64.68.89
+  port: 443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: ''
+- name: 🇺🇸US_4|1.6MB/s|R002-260618
+  type: http
+  server: 149.22.88.65
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇩🇪DE_6|2.8MB/s
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  skip-cert-verify: true
+  udp: true
+- name: 🇵🇹PT_1|1.2MB/s
+  type: http
+  server: 149.22.86.14
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: 🇩🇪DE_7|1.9MB/s
+  type: vless
+  server: www.chess.com
+  port: 443
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.MZRwhkE-iUWoeuFKtJknfaEu9zust-UqOoof0VJ8JzGlLlg-dbIAZMmEmUim0ta9HQHNgaYxAIRLolahbpwxIWNbLfoD1RpWkml8FGbLIpSHzGcyI_wPEelp9ByMl-tyQdJjA8FhQBYAGWsyEzkfBjp53NRjxee2jTAWx0KTkwMg6dIFQMIp8ZxRNGQFh_KcyaI_B3oFSKpWbDqzrquyRBIMKFmC-DVsaMNvepuDLewRQ-E8Yfl2BdwGH9iwn2yxbFBvlmBpUTdeOkxRf6O5Mos0v3itDut5vPaghqi4nLCOZ0Z1BPcpB7mBZgOSPBNZIzB9PNggRszNVFgxEfNQm2VOilrFqshSH1cJXOGlw9d9gvhY6mOx39DMySaL59IP7ds0w7XJ3ZGmDuS5t6CoMXtThDEXhHwWhHqHNCwP3BJmtPx8A-Q26IBCk6g5IfqekFPJuMsfeLtKBYvBmBzFQqRG8viIAKlFCFOvm3c1VwhPAdS5J6YaXoaoY8tfm5RTJLyXyjIIWuY2D5p1YFejWyUjcrM5DGRTL_hrUjRnnPAKRNFOTAU3KiBkjhomHVBDqnZ1GZMQL7FVWyIsi6BL1iaOkJqUKnqSG0FlEJS4Yfh5IYp5v2iAYGqAJcpbblax6JsmOCOWJsbCA6WeGBBTxMZwjZeT8eRv3ccNSrc9SkycRpKNWUQ4vedfClek8tkUbqBypAMgfbWuSfFvvPku7tRTOUSgpUahMgM-98CufbMueGGVK4A6c7hknAVuRAXGb_W0fpVFbFMYyoZbFUZktbNXZ6w8h0k0QKG_zhwPsLt98uJ9jBWi04OuUte75VRvmMdFh0O7waZ5uWA12cGAzyTFV3m0CgAHVjFYWYGEY-owCkN06IaSO8CjcqIkNoIzICG-ZgF_v8m_Egi2PGAebrkzM1gXsmllFkkG1MsQbUBbCbJ1jwdI0-Gq3hcaBRF45ndDO7pasnx3xJx4FcSk6MxyLxKIj_DMloYcXHhzY_fFv_EWOMmaE_F5tqQ2m2qjvLSWDiizUHmuMvuHdgCEa6BX39md8ZaPpcCHZKZYf-oz_ecNLjAJe1M693R9PCmIRLzL-lTCupCTc0oa6gAfhCCpWlgtycmDA-I1NThZEdi9RgesFMObbaCSlBq3JRtasTSA0NRoZOaKexVtDWSR9PlipGFMdLaCBHhgnURrbFPJUSlrTeJ-dyRkmHg3zZAX5rxHkgsYukYbX7LBo2l8KrzCgneFLbadMrAcluZTQENT1Zdw_-EBdXKHeOHBUotbSwnQGVesCjbCxfeHdHeqcWl1G4bKGnivL_GK3EMIEVtg27NPB8GcLRoc5OhFkmBDukM3BiMVfZWkvME7LCBcRrxoVsdMcwU1SMZewCYiXyJPNWA1A7tMqLcr_ExAgQS8TiVlQNyWdHt7JIQ66pI7Awqky_XExsBVnCZ0OdgusIU06OpxP7dr9FWL-yeJLaRJgoFqqguQS3CwfWKv9hzJAbSbEmqT9XgXp1OKVneDoJZnp3mY7qVre-B26HhpbYMkhZQSp6tBMLpQGXuhL-kacMgmBA888-OS4jP4V0vBFzE
+  network: xhttp
+  servername: family.mouse-moj.site.
+  tls: true
+  udp: true
+  uuid: aec1196f-cc1a-4531-acf7-fd187c5c620e
+  xudp: true
+- name: 🇯🇵JP_1|4.5MB/s
+  type: http
+  server: 18.182.134.122
+  port: 443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  username: ''
+- name: 🇺🇸US_5|1.1MB/s
+  type: http
+  server: 45.33.55.200
+  port: 443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  username: ''
