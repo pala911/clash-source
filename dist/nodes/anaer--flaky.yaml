@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 源 anaer，被稳定性加权移出的 5 个节点
+# clash-source 自动生成 —— 源 anaer，被稳定性加权移出的 7 个节点
 # 历史可用率偏低，不参与 AUTO 自动竞速；需要时可从「备用」组手工切。
 proxies:
 - name: 俄罗斯联邦-001
@@ -50,6 +50,17 @@ proxies:
   udp: true
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 美国-001
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
 - name: 美国-002
   type: vmess
   server: 172.245.106.236
@@ -61,3 +72,10 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
+- name: '说明-来源: anaer.github.io/Sub'
+  type: trojan
+  server: 127.0.0.1
+  port: 443
+  password: dummy
+  udp: true
+  skip-cert-verify: true
