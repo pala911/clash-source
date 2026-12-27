@@ -1,4 +1,4 @@
-# clash-source 自动生成 —— 全源合并，共 730 节点（名字带源前缀）
+# clash-source 自动生成 —— 全源合并，共 740 节点（名字带源前缀）
 # 供多源合并场景使用；profile.yaml 默认按源分文件挂载
 proxies:
 - name: anaer_俄罗斯联邦-001
@@ -2425,6 +2425,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
+- name: zhuhaiuk_FR - zhuhai.uk
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- name: zhuhaiuk_NL - zhuhai.uk
+  type: http
+  server: 84.17.47.150
+  port: 9002
+  tls: true
+  sni: 84.17.47.150
+  skip-cert-verify: true
+- name: zhuhaiuk_FR - zhuhai.uk 02
+  type: vless
+  server: 43.254.164.112
+  port: 8443
+  uuid: 4173ee0d-4633-4ddf-bbda-bf4d0612f8d5
+  tls: true
+  servername: lion-animals-rick-howard.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /4173ee0d-4633-4ddf-bbda-bf4d0612f8d5-vless
+    headers:
+      Host: lion-animals-rick-howard.trycloudflare.com
+- name: zhuhaiuk_AL - zhuhai.uk
+  type: http
+  server: 91.92.250.33
+  port: 443
+  tls: true
+  sni: 91.92.250.33
+  skip-cert-verify: true
+- name: zhuhaiuk_BR - zhuhai.uk
+  type: vless
+  server: 151.244.213.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: zhuhaiuk_US - zhuhai.uk
+  type: socks5
+  server: 23.158.200.158
+  port: 1080
+  username: test123
+  password: test123
+- name: zhuhaiuk_AL - zhuhai.uk 02
+  type: vless
+  server: 11a3aet.al1.safetunn.shop
+  port: 443
+  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 11a3aet.al1.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
+    short-id: 8a554f2a5bffb13f
 - name: zhuhaiuk_SE - zhuhai.uk
   type: vless
   server: 6d0d3ct.se5.h1clayd.shop
@@ -2436,46 +2502,64 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- name: zhuhaiuk_SE - zhuhai.uk 02
-  type: http
-  server: 146.70.242.130
-  port: 443
+- name: zhuhaiuk_BR - zhuhai.uk 02
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: zhuhaiuk_DE - zhuhai.uk
+  type: vmess
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk
+  servername: xmfhlpy.com
+- name: zhuhaiuk_JP - zhuhai.uk
   type: http
-  server: fan.365747.xyz
+  server: fan.571589.xyz
   port: 443
-  username: 'null'
-  password: 'null'
+  username: bnVsbDpudWxs
   tls: true
-  sni: fan.365747.xyz
-- name: zhuhaiuk_US - zhuhai.uk 02
+  sni: fan.571589.xyz
+- name: zhuhaiuk_DE - zhuhai.uk 02
   type: http
-  server: 137.175.22.85
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 03
-  type: http
-  server: 138.199.35.197
+  server: 158.173.154.4
   port: 9002
   tls: true
-  sni: 138.199.35.197
+  sni: 158.173.154.4
   skip-cert-verify: true
-- name: zhuhaiuk_VN - zhuhai.uk
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: zhuhaiuk_US - zhuhai.uk 04
-  type: http
-  server: 23.133.176.14
-  port: 443
+- name: zhuhaiuk_BR - zhuhai.uk 03
+  type: vless
+  server: 151.244.213.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: zhuhaiuk_IT - zhuhai.uk
+  type: hysteria2
+  server: 104.105.95.186
+  port: 52446
+  password: 28b48446ccb714a831ed40b9dbd845e9
+  sni: api.push.apple.com
   skip-cert-verify: true
-- name: zhuhaiuk_BR - zhuhai.uk
+  obfs: salamander
+  obfs-password: 38db7215428a2328ac66f512b3782c7d
+- name: zhuhaiuk_GB - zhuhai.uk
+  type: http
+  server: 37.221.113.178
+  port: 9443
+  tls: true
+  sni: 37.221.113.178
+  skip-cert-verify: true
+- name: zhuhaiuk_BR - zhuhai.uk 04
   type: vless
   server: 151.244.213.25
   port: 52014
@@ -2483,193 +2567,104 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: cloudflare.com
-  skip-cert-verify: true
   client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: zhuhaiuk_US - zhuhai.uk 06
-  type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  sni: 162.217.114.50
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 07
-  type: http
-  server: 23.133.176.14
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 08
-  type: ss
-  server: 54.184.46.71
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: zhuhaiuk_NG - zhuhai.uk
-  type: ss
-  server: 31.57.98.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: zhuhaiuk_RO - zhuhai.uk
-  type: socks5
-  server: 82.152.132.17
-  port: 40000
-- name: zhuhaiuk_US - zhuhai.uk 09
-  type: http
-  server: 162.243.146.243
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 10
-  type: http
-  server: 138.199.35.204
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 11
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-- name: zhuhaiuk_BR - zhuhai.uk 02
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: zhuhaiuk_US - zhuhai.uk 12
-  type: http
-  server: fan.365747.xyz
-  port: 443
-  tls: true
-- name: zhuhaiuk_US - zhuhai.uk 13
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: zhuhaiuk_US - zhuhai.uk 14
-  type: http
-  server: 198.54.133.235
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_HK - zhuhai.uk
-  type: socks5
-  server: 8.210.222.7
-  port: 6666
-  username: '6666'
-  password: '6666'
-- name: zhuhaiuk_HK - zhuhai.uk 02
-  type: http
-  server: 151.242.183.28
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_JP - zhuhai.uk
-  type: vless
-  server: x.jimobenpao.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: x.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: zhuhaiuk_JP - zhuhai.uk 02
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
-- name: zhuhaiuk_KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
 - name: zhuhaiuk_SG - zhuhai.uk
   type: socks5
   server: 66.80.2.252
   port: 62000
   username: usereb7d
   password: c0a34a
-- name: zhuhaiuk_SG - zhuhai.uk 02
-  type: http
-  server: 154.26.138.248
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk_DE - zhuhai.uk 01
+- name: zhuhaiuk_BR - zhuhai.uk 05
   type: ss
-  server: 8.211.31.20
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: zhuhaiuk_DE - zhuhai.uk 06
+  server: 151.244.213.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: zhuhaiuk_BR - zhuhai.uk 06
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: zhuhaiuk_SE - zhuhai.uk 02
   type: vless
-  server: 82.153.62.97
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: zhuhaiuk_NG - zhuhai.uk
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   flow: xtls-rprx-vision
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: da1c91t.es2.hopnode.icu
+  skip-cert-verify: true
+  client-fingerprint: firefox
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: zhuhaiuk_ID - zhuhai.uk 01
-  type: vless
-  server: 168.110.215.172
-  port: 8443
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
-- name: zhuhaiuk_DE - zhuhai.uk 07
-  type: vless
-  server: 135.126.85.18
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+- name: zhuhaiuk_NL - zhuhai.uk 02
+  type: hysteria2
+  server: 172.239.247.105
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: zhuhaiuk_DE - zhuhai.uk 03
+  type: vmess
+  server: 64.204.147.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: zhuhaiuk_US - zhuhai.uk 02
+  type: http
+  server: fan.365747.xyz
   port: 443
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  udp: true
-  network: grpc
+  username: bnVsbDpudWxs
   tls: true
-  servername: quill-harbor.cdn.cachefleet.com
-  client-fingerprint: qq
-- name: zhuhaiuk_FR - zhuhai.uk 01
-  type: vless
-  server: 164.138.2.35
-  port: 8443
-  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: 6ba85179e30d4fc2
+  sni: fan.365747.xyz
+- name: zhuhaiuk_HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: zhuhaiuk_HK - zhuhai.uk 02
+  type: socks5
+  server: 8.210.222.7
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: zhuhaiuk_TH - zhuhai.uk
+  type: socks5
+  server: 87.83.236.160
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: zhuhaiuk_PH - zhuhai.uk
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  username: um3v8zkl
+  password: jpmqsctc
 - name: ssrsub_🇺🇸 机场推荐:dafei.de 美国 02
   type: http
   server: 172.64.68.89
@@ -4262,6 +4257,10 @@ proxies:
   sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: ruk1ng001_D🔴🇰🇷hos_dokng.com_e6634bb5
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
 - name: ruk1ng001_C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1b3e4b8f
   type: hysteria2
   server: 45.132.245.195
@@ -4269,6 +4268,12 @@ proxies:
   password: f50c6965-df53-46fb-8015-bb7633af6835
   skip-cert-verify: true
   sni: qq.edgeo.site
+- name: ruk1ng001_C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  type: http
+  server: 18.182.134.122
+  port: 443
+  skip-cert-verify: true
+  tls: true
 - name: ruk1ng001_D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_2be6dab5
   type: ss
   server: 8.211.19.121
@@ -4969,48 +4974,18 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇮🇩hos_dokng.com_46094f91
-  type: socks5
-  server: 202.155.99.119
-  port: 62000
-  password: APJ7RmY9
-  username: gebHTLF6
 - name: ruk1ng001_A🟢🇧🇷res[🤖💬🧩📺]_dokng.com_9a260be0
   type: ss
   server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_D🔴🇵🇭hos_dokng.com_f17c2085
-  type: socks5
-  server: 103.18.230.166
-  port: 42000
-  password: jpmqsctc
-  username: um3v8zkl
-- name: ruk1ng001_C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_cccd854f
-  type: vmess
-  server: 64.204.147.161
-  port: 1270
-  alterId: 0
-  cipher: auto
-  servername: xmfhlpy.com
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: ruk1ng001_D🔴🇲🇽hos_dokng.com_445b01af
   type: socks5
   server: 144.225.47.8
   port: 42000
   password: DJy1T0dt
   username: Tek2x6av
-- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6bf625b9
-  type: http
-  server: 23.133.176.14
-  port: 443
-  password: 'null'
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  tls: true
-  username: 'null'
 - name: ruk1ng001_C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_623dbcbb
   type: vless
   server: 64.204.147.25
@@ -5058,6 +5033,11 @@ proxies:
   servername: www.cloudflare.com
   tls: true
   uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1188f394
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
 - name: ruk1ng001_A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_96f2a594
   type: vmess
   server: 151.244.213.42
@@ -5099,13 +5079,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: 'null'
-- name: ruk1ng001_D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_568f056a
-  type: http
-  server: 149.34.248.65
-  port: 443
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
 - name: ruk1ng001_D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_22a68b76
   type: vless
   server: 88.216.193.165
@@ -5133,15 +5106,6 @@ proxies:
   password: freeuser1
   tls: true
   username: freeuser1
-- name: ruk1ng001_D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_d97e73a1
-  type: http
-  server: 82.196.9.7
-  port: 443
-  password: e4b72b531a2d10900519
-  skip-cert-verify: true
-  sni: 52c40907.acsnet.co
-  tls: true
-  username: testuser1
 - name: ruk1ng001_D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e3b5dd97
   type: vless
   server: 212.46.33.89
@@ -5311,12 +5275,6 @@ proxies:
   tls: true
   udp: true
   username: ''
-- name: ruk1ng001_A🟢🇹🇭res_dokng.com_e8e87709
-  type: socks5
-  server: 87.83.236.160
-  port: 62000
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  username: ks8783236c597
 - name: ruk1ng001_C🟠🇹🇭hos_dokng.com_43e6f5cc
   type: socks5
   server: 151.246.90.253
@@ -5357,15 +5315,6 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ruk1ng001_U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb
-  type: http
-  server: 149.88.99.209
-  port: 9443
-  password: ''
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: ''
 - name: ruk1ng001_D🔴🇹🇭hos_dokng.com_a8a9e262
   type: socks5
   server: 103.14.164.30
@@ -5388,6 +5337,12 @@ proxies:
   password: freeuser1
   tls: true
   username: freeuser1
+- name: ruk1ng001_B🟡🇻🇳bus_dokng.com_b7fbd102
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  password: 480w0Yy4
+  username: KUs4xRXd
 - name: ruk1ng001_C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_2751d2c6
   type: anytls
   server: de004.fjolskylduoryggisverndar.com
@@ -5439,12 +5394,6 @@ proxies:
   password: freeuser1
   tls: true
   username: freeuser1
-- name: ruk1ng001_A🟢🇹🇭res_dokng.com_b1a55893
-  type: socks5
-  server: 103.14.164.126
-  port: 42000
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  username: route164JIa2CBPxfy
 - name: ruk1ng001_C🟠🇳🇱hos[🤖💬🔮🎵]_dokng.com_809c0073
   type: vless
   server: 717252g.nl8.h1clayd.click
@@ -5646,12 +5595,6 @@ proxies:
   servername: 6d0d3ct.se5.h1clayd.shop
   tls: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: ruk1ng001_D🔴🇲🇽hos_dokng.com_bac8156d
-  type: socks5
-  server: 72.57.228.30
-  port: 62000
-  password: VvUAFi2E
-  username: UBXich0K
 - name: ruk1ng001_U⚪🏳️ukn[🔮🎮✈️🔍]_dokng.com_a68b595b
   type: vless
   server: 196.196.148.227
@@ -5751,56 +5694,7 @@ proxies:
     headers:
       Host: specialforces.asia
     path: /
-- name: snakem982_🇦🇹 奥地利 | AUT
-  type: vless
-  server: 82.110.60.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
 - name: snakem982_🇧🇷 巴西 | BRA
-  type: vless
-  server: 151.244.213.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: snakem982_🇧🇷 巴西 | BRA 4
-  type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: snakem982_🇧🇷 巴西 | BRA 6
-  type: vmess
-  server: 151.244.213.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: snakem982_🇧🇷 巴西 | BRA 7
   type: vmess
   server: 151.244.213.35
   port: 1270
@@ -5811,9 +5705,42 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: snakem982_🇨🇭 瑞士 | CHE
+- name: snakem982_🇧🇷 巴西 | BRA 5
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: snakem982_🇧🇷 巴西 | BRA 7
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: snakem982_🇧🇷 巴西 | BRA 8
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: snakem982_🇧🇷 巴西 | BRA 9
   type: vless
-  server: 178.83.209.160
+  server: 151.244.213.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
@@ -5824,111 +5751,30 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+  udp: true
+- name: snakem982_🇧🇷 巴西 | BRA 10
+  type: vmess
+  server: 151.244.213.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: snakem982_🇧🇷 巴西 | BRA 12
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: snakem982_🇩🇪 德国 | DEU
-  type: vmess
-  server: 151.242.31.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 2
-  type: vless
-  server: 151.242.31.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 3
-  type: vmess
-  server: 64.204.147.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 4
-  type: ss
-  server: 35.158.87.39
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 5
-  type: ss
-  server: 82.153.62.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 6
-  type: vless
-  server: 31.70.206.203
-  port: 443
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-  servername: storage.yandexcloud.net
-  client-fingerprint: edge
-  network: tcp
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 7
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: ios
-  network: xhttp
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 8
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 9
-  type: ss
-  server: 3.72.18.107
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 11
-  type: vless
-  server: dt.toe.qd.je
-  port: 5002
-  uuid: c8894762-a978-4c6f-81e5-3be1348bf9d2
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY
-    short-id: cdba94063c08331c
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 12
   type: vless
   server: r8.pythonmakemigreat.wiki
   port: 8443
@@ -5940,16 +5786,9 @@ proxies:
   client-fingerprint: firefox
   network: xhttp
   udp: true
-- name: snakem982_🇩🇪 德国 | DEU 13
-  type: ss
-  server: 34.245.145.19
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 14
+- name: snakem982_🇩🇪 德国 | DEU 2
   type: vmess
-  server: 151.242.31.8
+  server: 64.204.147.251
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -5958,29 +5797,21 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: snakem982_🇩🇪 德国 | DEU 15
+- name: snakem982_🇩🇪 德国 | DEU 3
   type: vless
-  server: r7.pythonmakemigreat.wiki
+  server: r9.pythonmakemigreat.wiki
   port: 8443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   tls: true
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  servername: cdn.study.golangwikito.cfd
+  servername: stream.study.golangwikito.cfd
   client-fingerprint: safari
   network: xhttp
   udp: true
-- name: snakem982_🇩🇪 德国 | DEU 16
-  type: ss
-  server: 34.247.184.34
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: omCbLzOw74i4g1MkbDZZeSmjPvFbdeSxUzZOsh+sZt4=
-  udp: true
-- name: snakem982_🇩🇪 德国 | DEU 17
+- name: snakem982_🇩🇪 德国 | DEU 4
   type: vmess
-  server: 82.153.62.44
+  server: 151.242.31.170
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -5989,7 +5820,31 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: snakem982_🇩🇪 德国 | DEU 18
+- name: snakem982_🇩🇪 德国 | DEU 7
+  type: vless
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 9
+  type: vmess
+  server: 151.242.31.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 11
   type: vless
   server: ab9f61x.de27.hopnode.icu
   port: 443
@@ -6002,12 +5857,53 @@ proxies:
   client-fingerprint: firefox
   network: xhttp
   udp: true
-- name: snakem982_🇩🇪 德国 | DEU 19
+- name: snakem982_🇩🇪 德国 | DEU 12
+  type: vless
+  server: 167.17.33.127
+  port: 28206
+  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
+  tls: true
+  reality-opts:
+    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
+    short-id: e4dc6b92cfba9bb9
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 13
+  type: vless
+  server: 64.204.147.232
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 14
   type: ss
-  server: 54.246.249.138
+  server: 3.70.112.17
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: yywAuxulgiNO1T6I2RxtGmRPFATLYHfjg+D9a8PIK20=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 17
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: snakem982_🇩🇪 德国 | DEU 18
+  type: ss
+  server: 82.153.62.181
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: snakem982_🇪🇸 西班牙 | ESP
   type: vmess
@@ -6020,90 +5916,55 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: snakem982_🇫🇷 法国 | FRA 2
-  type: anytls
-  server: jx-1.44661573.xyz
-  port: 64082
-  password: 9f2f602f-19f2-4ee9-bd5a-f9038594148d
-  udp: true
-  sni: 9527app.site
-  skip-cert-verify: true
-  alpn:
-  - h2
-  - http/1.1
-- name: snakem982_🇬🇧 英国 | GBR
-  type: ss
-  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
-  port: 65081
-  cipher: 2022-blake3-aes-256-gcm
-  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
-  udp: true
 - name: snakem982_🇭🇰 香港 | HKG
   type: vless
-  server: tm73vmu1e.szf-797q4z0thq1j-node.552213.xyz
-  port: 18105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  server: 103.238.227.211
+  port: 21003
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: eb9539689690d35c
+  servername: www.cloudflare.com
   client-fingerprint: chrome
   network: tcp
   udp: true
 - name: snakem982_🇭🇰 香港 | HKG 2
   type: vless
-  server: vs11ulere.szf-797q4z0thq1j-node.552213.xyz
-  port: 10105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  server: 103.238.227.211
+  port: 21004
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 2f34703f16523c80
+  servername: www.cloudflare.com
   client-fingerprint: chrome
   network: tcp
   udp: true
 - name: snakem982_🇭🇰 香港 | HKG 3
   type: vless
   server: 103.238.227.211
-  port: 21002
+  port: 21001
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
+    short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: snakem982_🇭🇰 香港 | HKG 4
-  type: vless
-  server: d6lhay6se.szf-797q4z0thq1j-node.552213.xyz
-  port: 12105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: snakem982_🇭🇰 香港 | HKG 5
+- name: snakem982_🇮🇱 以色列 | ISR
   type: vless
-  server: omegsd6je.szf-797q4z0thq1j-node.552213.xyz
-  port: 1105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
   client-fingerprint: chrome
   network: tcp
   udp: true
@@ -6121,98 +5982,12 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: snakem982_🇯🇵 日本 | JPN
-  type: vless
-  server: cyhwh07we.szf-797q4z0thq1j-node.552213.xyz
-  port: 3105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: snakem982_🇯🇵 日本 | JPN 2
-  type: vless
-  server: 172.81.96.32
-  port: 443
-  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: snakem982_🇯🇵 日本 | JPN 3
-  type: vless
-  server: gq81b4nbe.szf-797q4z0thq1j-node.552213.xyz
-  port: 15105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: snakem982_🇯🇵 日本 | JPN 4
-  type: vless
-  server: k5s6dzbze.szf-797q4z0thq1j-node.552213.xyz
-  port: 11105
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: snakem982_🇰🇷 韩国 | KOR
-  type: ss
-  server: 13.209.12.182
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
 - name: snakem982_🇰🇿 哈萨克斯坦 | KAZ
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  servername: zhongya.glnyhlgc.com
-  network: ws
-  ws-opts:
-    path: /7788/secret
-  udp: true
-- name: snakem982_🇰🇿 哈萨克斯坦 | KAZ 2
-  type: vless
-  server: 2.27.130.64
-  port: 443
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
-    short-id: 86b80f1e713a33ad
-  servername: kz.pink-service.ru
-  client-fingerprint: firefox
-  network: tcp
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: snakem982_🇲🇽 墨西哥 | MEX
   type: vmess
@@ -6225,47 +6000,50 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- name: snakem982_🇳🇬 尼日利亚 | NGA
+  type: ss
+  server: 31.57.98.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: snakem982_🇳🇱 荷兰 | NLD
   type: vless
-  server: 195.123.217.226
+  server: 13.141.36.33
   port: 443
-  uuid: 6688df19-344d-43a4-a88e-74818287e3d2
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
-    short-id: fbdbf5ffcf9db4f5
-  servername: www.ubuntu.com
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  servername: 80cb66x.nl13.h1clayd.click
   client-fingerprint: chrome
-  network: tcp
+  network: xhttp
   udp: true
-- name: snakem982_🇵🇱 波兰 | POL
+- name: snakem982_🇳🇱 荷兰 | NLD 2
   type: vless
-  server: 109.66.98.170
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  server: 132.243.221.139
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   tls: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
-  servername: 6bab49t.pl4.fernpath.top
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: snakem982_🇵🇱 波兰 | POL 2
-  type: vless
-  server: 82.41.162.158
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  tls: true
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  servername: 5852aax.pl7.fernpath.top
+  servername: nl2.relaysurf.icu
   client-fingerprint: firefox
   network: xhttp
   udp: true
-- name: snakem982_🇵🇱 波兰 | POL 3
+- name: snakem982_🇳🇱 荷兰 | NLD 3
+  type: vless
+  server: 79.182.39.16
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  servername: e60833x.nl7.h1clayd.click
+  client-fingerprint: firefox
+  network: xhttp
+  udp: true
+- name: snakem982_🇵🇱 波兰 | POL
   type: vless
   server: 79.182.72.100
   port: 443
@@ -6278,110 +6056,223 @@ proxies:
   client-fingerprint: firefox
   network: xhttp
   udp: true
-- name: snakem982_🇵🇱 波兰 | POL 4
+- name: snakem982_🇵🇱 波兰 | POL 2
   type: vless
-  server: 82.24.145.26
+  server: 82.41.188.145
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: chrome
+  network: xhttp
   udp: true
-- name: snakem982_🇺🇸 美国 | USA
+- name: snakem982_🇸🇪 瑞典 | SWE
   type: vless
-  server: 45.88.177.132
+  server: 6d0d3ct.se5.h1clayd.shop
   port: 443
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   tls: true
-  servername: usa61.tcpnet.fun
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /ws
-  udp: true
-- name: snakem982_🇺🇸 美国 | USA 2
-  type: vless
-  server: 45.43.206.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
   network: tcp
-- name: snakem982_🇺🇸 美国 | USA 3
-  type: vmess
-  server: uk.vpn.guardxvpn.com
-  port: 22000
-  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vynox-uk-vmess-76d7de1b
-    headers:
-      Host: uk.vpn.guardxvpn.com
   udp: true
-- name: snakem982_🇺🇸 美国 | USA 4
-  type: ss
-  server: 152.233.5.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: snakem982_🇺🇸 美国 | USA 5
-  type: ss
-  server: usa.sorcekade.ir
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: nHIb44zuHhjjcVeRJDqFVWxgX4Ctf62S
+- name: snakem982_🇸🇪 瑞典 | SWE 2
+  type: vless
+  server: 153.56.231.178
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  network: tcp
   udp: true
 - name: snakem982_🇺🇸 美国 | USA 6
-  type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  servername: imaginary-warren.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-  udp: true
-- name: snakem982_🇺🇸 美国 | USA 9
   type: ss
   server: 49.51.39.148
   port: 443
   cipher: chacha20-ietf-poly1305
   password: LCvps-199-168-136-193-bak8443
   udp: true
-- name: snakem982_🇻🇳 越南 | VNM
-  type: vless
-  server: 146.196.67.231
-  port: 443
-  uuid: 1f0815cc-b9e7-4511-ad27-c01c73fcbf91
+- name: shaoyouvip_🇧🇷BR_1|2.1MB/s
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xzoeT1M64Upr5hikGDMBSLOUDUYVt-GZjkMGb9_yNj0
-    short-id: 602f784758e1b5c1
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
-- name: shaoyouvip_🇩🇪DE_1|1.3MB/s
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: shaoyouvip_🇧🇪BE_1|3.5MB/s
+  type: vless
+  server: 82.152.192.192
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: shaoyouvip_🇩🇪DE_1|1.1MB/s
+  type: vmess
+  server: 82.153.62.44
+  port: 1270
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: shaoyouvip_🇩🇪DE_3|2.6MB/s
+  type: ss
+  server: 64.204.147.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shaoyouvip_🇫🇷FR_1|1.3MB/s
+  type: vless
+  server: 82.38.129.56
+  port: 443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+    short-id: ebd1708404ef1393
+  servername: www.ubuntu.com
+  tls: true
+  udp: true
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+- name: shaoyouvip_🇩🇪DE_4|2.6MB/s
+  type: vmess
+  server: 136.176.125.8
+  port: 1270
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: shaoyouvip_🇪🇸ES_1|2.6MB/s
+  type: vless
+  server: 84.75.64.108
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
+    short-id: 44c5c40fa91e2b97
+  servername: bcd707t.es21.hopnode.icu
+  tls: true
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- name: shaoyouvip_🇳🇱NL_1|1.4MB/s
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  servername: bc28780a.ferrin.uk
+  tls: true
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  xudp: true
+- name: shaoyouvip_🇩🇪DE_5|1.3MB/s
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+  servername: storage.yandexcloud.net
+  tls: true
+  udp: true
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  xudp: true
+- name: shaoyouvip_🇺🇸US_3|2.7MB/s
+  type: vless
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  servername: barbered-mattocks.video-streams.org
+  tls: true
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+    path: /ws
+  xudp: true
+- name: shaoyouvip_🇧🇷BR_2|1.5MB/s
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: shaoyouvip_🇩🇪DE_7|3.3MB/s
+  type: vmess
+  server: 151.242.31.62
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: shaoyouvip_🇧🇷BR_4|2.0MB/s
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: shaoyouvip_🇩🇪DE_8|3.3MB/s
   type: vmess
   server: 64.204.147.89
   port: 1270
@@ -6394,7 +6285,24 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: shaoyouvip_🇹🇼TW_1|1.7MB/s
+- name: shaoyouvip_🇧🇷BR_5|3.1MB/s
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: shaoyouvip_🇺🇸US_8|2.1MB/s
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: shaoyouvip_🇹🇼TW_1|4.8MB/s
   type: http
   server: twmoon1-cdn-route.couldflare-cdn.com
   port: 1443
@@ -6403,18 +6311,264 @@ proxies:
   sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: shaoyouvip_🇯🇵JP_1|4.8MB/s
+- name: shaoyouvip_🇷🇴RO_1|2.0MB/s
   type: http
-  server: 18.182.134.122
+  server: 193.176.84.32
+  port: 9002
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  udp: true
+- name: shaoyouvip_🇺🇸US_12|1.8MB/s
+  type: http
+  server: 149.88.21.129
   port: 443
   skip-cert-verify: true
   tls: true
-- name: shaoyouvip_🇩🇪DE_3|1.9MB/s
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  servername: sclass-c2.catcat321.com
+  udp: true
+- name: shaoyouvip_🇨🇭CH_1|2.9MB/s
+  type: vless
+  server: 178.83.209.160
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: shaoyouvip_🇫🇮FI_1|3.1MB/s
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  client-fingerprint: ios
+  network: xhttp
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+- name: shaoyouvip_🇧🇷BR_7|1.7MB/s
+  type: vless
+  server: 151.244.213.52
+  port: 52014
+  client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- name: shaoyouvip_🇮🇩ID_1|2.2MB/s
+  type: socks5
+  server: 202.155.99.119
+  port: 62000
+  password: APJ7RmY9
+  username: gebHTLF6
+- name: shaoyouvip_🇺🇸US_33|3.2MB/s
+  type: http
+  server: 23.133.176.14
+  port: 443
+  password: 'null'
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  tls: true
+  username: 'null'
+- name: shaoyouvip_🇺🇸US_34|3.1MB/s
+  type: http
+  server: 149.34.248.65
+  port: 443
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+- name: shaoyouvip_🇳🇱NL_7|3.6MB/s
+  type: http
+  server: 82.196.9.7
+  port: 443
+  password: e4b72b531a2d10900519
+  skip-cert-verify: true
+  sni: 52c40907.acsnet.co
+  tls: true
+  username: testuser1
+- name: shaoyouvip_🇸🇬SG_2|1.1MB/s
+  type: http
+  server: 149.88.99.209
+  port: 9443
+  password: ''
   skip-cert-verify: true
   tls: true
   udp: true
+  username: ''
+- name: shaoyouvip_🇹🇭TH_1|1.1MB/s
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  username: route164JIa2CBPxfy
+- name: shaoyouvip_🇯🇵JP_1|1.5MB/s
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  password: J5rM2xL9
+  username: tB4vN7qP
+- name: shaoyouvip_🇲🇽MX_1|2.1MB/s
+  type: socks5
+  server: 72.57.228.30
+  port: 62000
+  password: VvUAFi2E
+  username: UBXich0K
+- name: shaoyouvip_🇸🇬SG_3|3.3MB/s
+  type: hysteria2
+  server: 66.42.62.253
+  port: 443
+  down: ''
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  up: ''
+- name: shaoyouvip_🇺🇸US_36|1.4MB/s
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  password: 75bPoRcB
+  skip-cert-verify: true
+  username: JzufiJ62
+- name: shaoyouvip_🇩🇪DE_12|3.1MB/s
+  type: vmess
+  server: 151.242.31.170
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: shaoyouvip_🇦🇹AT_1|3.5MB/s
+  type: vless
+  server: 82.110.60.16
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: shaoyouvip_🇩🇪DE_13|2.1MB/s
+  type: vless
+  server: 82.153.62.97
+  port: 52014
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: shaoyouvip_🇫🇷FR_3|2.9MB/s
+  type: vless
+  server: 164.138.2.35
+  port: 8443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
+  servername: apple.com
+  tls: true
+  udp: true
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+- name: shaoyouvip_🇳🇱NL_8|1.9MB/s
+  type: vless
+  server: 196.240.5.35
+  port: 443
+  client-fingerprint: firefox
+  encryption: none
+  network: xhttp
+  servername: bc28780a.ferrin.uk
+  tls: true
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  xudp: true
+- name: shaoyouvip_🇰🇿KZ_1|1.0MB/s
+  type: http
+  server: 46.8.252.17
+  port: 8123
+  password: ''
+  skip-cert-verify: true
+  username: ''
+- name: shaoyouvip_🇩🇪DE_14|4.1MB/s
+  type: vless
+  server: 151.242.31.25
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- name: shaoyouvip_🇱🇻LV_1|1.3MB/s
+  type: vless
+  server: 302fe5g.lv2.velvetoak.icu
+  port: 443
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  reality-opts:
+    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
+    short-id: 2c7761afdc8e0830
+  servername: 302fe5g.lv2.velvetoak.icu
+  tls: true
+  udp: true
+  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
+  xudp: true
+- name: shaoyouvip_🇺🇸US_39|1.4MB/s
+  type: vless
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /ws
+  xudp: true
+- name: shaoyouvip_🇫🇷FR_4|4.1MB/s
+  type: http
+  server: 82.66.235.221
+  port: 443
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
