@@ -76,8 +76,9 @@ sources:
 
   - name: snakem982
     url: https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml
-    enabled: true
+    enabled: false
     note: 21% 通过率；2026-11-02 7源末位淘汰——T3 已降级，且节点侧封机房 IP（云效 0 活）
+    relegated: '2026-12-31'
 
   - name: nomorewalls
     url: https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml
@@ -152,6 +153,14 @@ sources:
     auto_added: true
     note: 补员(单轮结果,照常走降级机制) rate=42.9% alive=3 best=1118ms @2026-11-01T06:50:34Z
     relegated: '2026-12-16'
+
+  # ── 自动补员 2026-12-31T04:44:05Z（src/refill.py cap 内补位；excluded 段不动）──
+  - name: free-europe-nodes
+    url: https://cdn.jsdelivr.net/gh/wangzihaonick/free-europe-nodes@main/clash.yaml
+    enabled: true
+    max_nodes: 500
+    auto_added: true
+    note: 补员(单轮结果,照常走降级机制) rate=71.4% alive=5 best=889ms @2026-12-31T04:42:32Z
 
 # 已评估但未纳入（改 enabled: true 即恢复）
 excluded:
