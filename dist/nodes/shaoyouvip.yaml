@@ -1,59 +1,109 @@
-# clash-source 自动生成 —— 源 shaoyouvip，共 9 节点（稳定性加权后留在竞速池内的部分）
+# clash-source 自动生成 —— 源 shaoyouvip，共 24 节点（稳定性加权后留在竞速池内的部分）
 # 不要手改；改动会在下次定时任务被覆盖（上游 https://pala911.github.io/clash-source/nodes/shaoyouvip.yaml）
 proxies:
-- name: 🇧🇪BE_1|1.0MB/s
+- name: 🇬🇧GB_1|1.6MB/s
+  type: vless
+  server: 18.239.83.65
+  port: 443
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: xhttp
+  servername: uk.marzex-special.sbs
+  tls: true
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+- name: 🇺🇸US_1|2.8MB/s
+  type: hysteria2
+  server: 198.44.19.125
+  port: 8444
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+  password: 9180a5d0c6d210deafd3
+  skip-cert-verify: true
+  sni: 198-44-19-125.sslip.io
+- name: 🇳🇴NO_1|1.9MB/s
+  type: vless
+  server: 84.75.165.25
+  port: 52014
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- name: 🇳🇱NL_1|1.7MB/s
+  type: vmess
+  server: 82.23.165.33
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇪🇸ES_1|1.6MB/s
+  type: vmess
+  server: 151.247.78.17
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇧🇬BG_1|1.1MB/s
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇳🇱NL_2|2.2MB/s
+  type: vmess
+  server: 95.155.131.132
+  port: 11371
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇺🇸US_2|1.1MB/s
   type: http
-  server: 146.70.123.98
+  server: 45.33.55.200
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: 🇺🇸US_3|2.3MB/s
+  type: http
+  server: 149.88.21.129
   port: 443
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇩🇪DE_1|1.1MB/s
-  type: http
-  server: 172.64.69.89
-  port: 443
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇩🇪DE_2|1.3MB/s|K001-260618
-  type: http
-  server: 172.64.68.89
-  port: 443
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: 'null'
-- name: 🇺🇸US_1|2.6MB/s|K001-260618
-  type: http
-  server: 167.88.60.242
-  port: 443
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇲🇰MK_1|1.1MB/s
-  type: http
-  server: 203.12.28.34
-  port: 9443
-  skip-cert-verify: true
-  tls: true
-- name: 🇳🇱NL_1|2.1MB/s
-  type: http
-  server: 149.36.51.161
-  port: 9443
-  skip-cert-verify: true
-  tls: true
-- name: 🇺🇸US_5|3.0MB/s
-  type: http
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  port: 443
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- name: 🇺🇸US_6|3.1MB/s
+- name: 🇺🇸US_4|2.9MB/s
   type: http
   server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
   port: 5443
@@ -61,11 +111,168 @@ proxies:
   sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
   tls: true
   username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇬🇧GB_2|1.9MB/s
+  type: vless
+  server: 18.239.83.34
+  port: 443
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: xhttp
+  servername: uk.marzex-special.sbs
+  tls: true
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xudp: true
 - name: 🇹🇼TW_1|2.1MB/s
   type: http
   server: twmoon1-cdn-route.couldflare-cdn.com
   port: 1443
   password: exaxgqkKkd0TAMrCxeonWg==
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇨🇿CZ_1|1.0MB/s
+  type: http
+  server: 185.216.35.66
+  port: 443
+  password: ''
+  skip-cert-verify: true
   tls: true
   udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  username: ''
+- name: 🇬🇧GB_3|1.2MB/s
+  type: vless
+  server: 18.239.83.73
+  port: 443
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: xhttp
+  servername: uk.marzex-special.sbs
+  tls: true
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xudp: true
+- name: 🇷🇺RU_1|1.3MB/s
+  type: vless
+  server: 193.111.204.15
+  port: 8444
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  network: xhttp
+  servername: ru-370-ebky.tunel-to-russia.site
+  tls: true
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xudp: true
+- name: 🇬🇧GB_4|1.2MB/s
+  type: vless
+  server: 18.239.83.87
+  port: 443
+  client-fingerprint: chrome
+  network: xhttp
+  servername: uk.marzex-special.sbs
+  tls: true
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xudp: true
+- name: 🇷🇴RO_1|1.4MB/s
+  type: vless
+  server: 82.148.239.211
+  port: 443
+  client-fingerprint: firefox
+  network: ws
+  servername: de10-ru.node.aleque-cdn.net
+  tls: true
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /entry/aleque/de10
+  xudp: true
+- name: 🇳🇱NL_3|1.1MB/s
+  type: vless
+  server: 95.155.131.25
+  port: 52014
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  tls: true
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- name: 🇬🇧GB_5|1.2MB/s
+  type: vless
+  server: 18.239.83.103
+  port: 443
+  client-fingerprint: chrome
+  network: xhttp
+  servername: uk.marzex-special.sbs
+  tls: true
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xudp: true
+- name: 🇳🇱NL_4|1.1MB/s
+  type: vless
+  server: gcgliii.figlimigli.ink
+  port: 8443
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  servername: gcgliii.figlimigli.ink
+  tls: true
+  udp: true
+  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
+  xudp: true
+- name: 🇩🇪DE_2|1.7MB/s
+  type: vless
+  server: 45.147.159.56
+  port: 443
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  servername: mama1a.baklajann.ru
+  tls: true
+  udp: true
+  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
+  xudp: true
+- name: 🇨🇦CA_1|2.4MB/s
+  type: http
+  server: 181.215.52.16
+  port: 9443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  username: ''
+- name: 🇨🇦CA_2|2.0MB/s
+  type: http
+  server: 206.223.183.21
+  port: 443
+  password: ''
+  skip-cert-verify: true
+  tls: true
+  username: ''
+- name: 🇺🇸US_6|1.8MB/s
+  type: http
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  port: 5443
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  skip-cert-verify: true
+  tls: true
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
